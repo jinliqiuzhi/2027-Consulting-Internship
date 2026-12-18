@@ -1,0 +1,3304 @@
+{
+  "updated": "2026-12-18",
+  "from": "2026-11-19",
+  "jobs": [
+    {
+      "id": 1214192,
+      "title": "26/27 Winter intern-Audit-ESG-Beijing",
+      "company": "毕马威",
+      "brand": "毕马威",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/PnyDc3PEGnZ428fBr4ouv7v.png",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/kpmg/74356#/job/509d0130-8173-4819-8376-d2fb0ab01df5",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "咨询/翻译/法律",
+      "subcategory": "咨询/调研",
+      "category_l3": "企业管理咨询",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "专业服务"
+      ],
+      "majors": [
+        "法律英语",
+        "新闻传播学类",
+        "环境科学与工程类",
+        "管理科学与工程类"
+      ],
+      "graduation_requirement": "26/27 Winter intern-Audit-ESG-Beijing\n大学本科或研究生在读",
+      "major_requirement": "中文、新闻、法律、环境、工程、管理类等专业优先考虑，大学本科或研究生在读",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [
+        2026,
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "良好的中/英文听说读写能力",
+        "可持续发展"
+      ],
+      "posted_at": "2026-12-17T09:38:05",
+      "first_seen_at": "2026-12-17T19:49:40.037821",
+      "last_seen_at": "2026-12-17T19:50:16.309602"
+    },
+    {
+      "id": 1213325,
+      "title": "翻译项目管理实习生 - TikTok Shop",
+      "company": "字节跳动",
+      "brand": "字节跳动",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4DiWEy4C2xx52vsNXM2llCPW.ico",
+      "company_tags": [
+        "internet",
+        "unicorn"
+      ],
+      "url": "https://jobs.bytedance.com/campus/position/7720203744214911285/detail",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "咨询/翻译/法律",
+      "subcategory": "翻译",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": "日常实习：面向全体在校生，为符合岗位要求的同学提供为期3个月及以上的项目实践机会。\n1、本科及以上学历在读；",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "中英文表达能力",
+        "英语进行职场沟通",
+        "项目管理",
+        "沟通协调能力"
+      ],
+      "posted_at": "2026-12-17T01:36:43.666000",
+      "first_seen_at": "2026-12-17T19:11:01.081552",
+      "last_seen_at": "2026-12-17T20:35:25.273090"
+    },
+    {
+      "id": 1213407,
+      "title": "Strategy Analyst Intern",
+      "company": "Infineon",
+      "brand": "Infineon",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1EDzkc3sDZNC3Cwr4A3H0Ezk.png",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://jobs.infineon.com/careers/job/563808972532797",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "咨询/翻译/法律",
+      "subcategory": "咨询/调研",
+      "category_l3": "战略咨询",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [
+        "经济学"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "Master’s degree in Business, Economics, or Automotive, Semiconductorfields",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "PowerPoint skills",
+        "fluency in English",
+        "business acumen"
+      ],
+      "posted_at": "2026-12-16T21:40:40",
+      "first_seen_at": "2026-12-17T19:11:55.056934",
+      "last_seen_at": "2026-12-17T19:15:37.435372"
+    },
+    {
+      "id": 1211604,
+      "title": "商业化战略实习生",
+      "company": "哔哩哔哩",
+      "brand": "哔哩哔哩",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4qYxCi2zMBQd2BNVnt48jDJi.png",
+      "company_tags": [
+        "internet",
+        "listed"
+      ],
+      "url": "https://jobs.bilibili.com/campus/positions/31740",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "咨询/翻译/法律",
+      "subcategory": "咨询/调研",
+      "category_l3": "市场调研",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "excel，word和powerpoint操作",
+        "AI agent",
+        "案头研究",
+        "数据分析"
+      ],
+      "posted_at": "2026-12-16T04:17:35",
+      "first_seen_at": "2026-12-16T19:35:15.046577",
+      "last_seen_at": "2026-12-17T19:36:21.263993"
+    },
+    {
+      "id": 1211964,
+      "title": "业务分析咨询类实习生_智营事业部",
+      "company": "亚信科技",
+      "brand": "亚信科技",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://xin.asiainfo.com:19583/webapps/ai-hr-tam-office-web/isLogin/job-details/71883",
+      "status": "open",
+      "cities": [
+        "武汉"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "湖北",
+          "city": "武汉"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "咨询/翻译/法律",
+      "subcategory": "咨询/调研",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "unlimited",
+      "experience_requirement": "不限",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "统计分析",
+        "同环比分析",
+        "趋势分析",
+        "Excel（VLOOKUP、数据透视表、函数嵌套等）",
+        "数据清洗、整合与报表制作",
+        "Word",
+        "PPT"
+      ],
+      "posted_at": "2026-12-16T02:20:01",
+      "first_seen_at": "2026-12-16T20:09:35.475194",
+      "last_seen_at": "2026-12-17T19:30:21.047604"
+    },
+    {
+      "id": 1212489,
+      "title": "战略分析实习生",
+      "company": "网易云音乐",
+      "brand": "网易云音乐",
+      "company_logo_url": null,
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://hr.163.com/job-detail.html?id=80535",
+      "status": "open",
+      "cities": [
+        "杭州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "杭州"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "咨询/翻译/法律",
+      "subcategory": "咨询/调研",
+      "category_l3": "战略咨询",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": "2027年及之后毕业的全日制在校生，近期可入职，实习时间每周5天，保证3个月以上实习期。",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "unlimited",
+      "experience_requirement": "不限",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "分析能力与逻辑思维",
+        "数据敏感度",
+        "结构化思考习惯",
+        "AI工具提升信息处理与分析效率",
+        "沟通能力"
+      ],
+      "posted_at": "2026-12-15T18:26:56",
+      "first_seen_at": "2026-12-16T20:54:20.694102",
+      "last_seen_at": "2026-12-17T20:49:14.864790"
+    },
+    {
+      "id": 1212479,
+      "title": "战略分析实习生",
+      "company": "网易",
+      "brand": "网易",
+      "company_logo_url": null,
+      "company_tags": [
+        "internet",
+        "listed"
+      ],
+      "url": "https://hr.163.com/job-detail.html?id=80535",
+      "status": "open",
+      "cities": [
+        "杭州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "杭州"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "咨询/翻译/法律",
+      "subcategory": "咨询/调研",
+      "category_l3": "战略咨询",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": "2027年及之后毕业的全日制在校生，近期可入职，实习时间每周5天，保证3个月以上实习期。",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "unlimited",
+      "experience_requirement": "不限",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "分析能力与逻辑思维",
+        "数据敏感度和结构化思考习惯",
+        "AI工具",
+        "沟通能力"
+      ],
+      "posted_at": "2026-12-15T18:26:56",
+      "first_seen_at": "2026-12-16T20:53:15.235281",
+      "last_seen_at": "2026-12-17T19:41:14.230131"
+    },
+    {
+      "id": 1211394,
+      "title": "项目助理",
+      "company": "中咨管理顾问有限责任公司",
+      "brand": "中咨管理顾问",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=231683886835303703",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "咨询/翻译/法律",
+      "subcategory": "咨询/调研",
+      "category_l3": "咨询项目管理",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "专业服务"
+      ],
+      "majors": [],
+      "graduation_requirement": "在校生",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "在校生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 100,
+      "salary_max": 200,
+      "skills": [
+        "研究分析能力",
+        "信息检索、数据整理、逻辑分析能力",
+        "商务沟通、跨团队协作能力",
+        "文字功底",
+        "文案撰写和PPT制作能力",
+        "Excel、Word、PPT等办公软件"
+      ],
+      "posted_at": "2026-12-15T16:00:00",
+      "first_seen_at": "2026-12-16T19:19:28.464261",
+      "last_seen_at": "2026-12-17T19:19:22.992252"
+    },
+    {
+      "id": 1211393,
+      "title": "管理咨询实习生（日常实习）",
+      "company": "中咨管理顾问有限责任公司",
+      "brand": "中咨管理顾问",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=231684170252813584",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "咨询/翻译/法律",
+      "subcategory": "咨询/调研",
+      "category_l3": "企业管理咨询",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "专业服务"
+      ],
+      "majors": [
+        "经济学",
+        "金融学",
+        "管理学",
+        "工商管理"
+      ],
+      "graduation_requirement": "出勤要求：在校生需保证每周至少4天到岗，实习期3个月以上；",
+      "major_requirement": "学历背景：本科及以上学历，管理学、经济学、金融学、工商管理等相关专业优先；",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "在校生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 100,
+      "salary_max": 150,
+      "skills": [
+        "逻辑分析能力",
+        "沟通表达能力",
+        "PPT、Excel等办公软件",
+        "报告撰写与方案设计"
+      ],
+      "posted_at": "2026-12-15T16:00:00",
+      "first_seen_at": "2026-12-16T19:19:28.464261",
+      "last_seen_at": "2026-12-17T19:19:22.992252"
+    },
+    {
+      "id": 1211183,
+      "title": "战略规划实习（J107974）",
+      "company": "百度",
+      "brand": "百度",
+      "company_logo_url": "https://www.baidu.com/favicon.ico",
+      "company_tags": [
+        "internet",
+        "listed"
+      ],
+      "url": "https://talent.baidu.com/jobs/detail/INTERN/7d08e87e-1294-4743-be32-6ab6f3926d59",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "咨询/翻译/法律",
+      "subcategory": "咨询/调研",
+      "category_l3": "战略咨询",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "金融学类",
+        "统计学类",
+        "人工智能",
+        "计算机类",
+        "管理学",
+        "管理科学与工程类"
+      ],
+      "graduation_requirement": "国内外高校本科及以上在读",
+      "major_requirement": "国内外高校本科及以上在读，经济、金融、管理、统计、计算机、人工智能或理工科相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "结构化思维",
+        "商业分析",
+        "独立研究能力",
+        "数据分析",
+        "材料撰写能力",
+        "Excel",
+        "PowerPoint",
+        "英文阅读能力",
+        "技术理解能力"
+      ],
+      "posted_at": "2026-12-15T16:00:00",
+      "first_seen_at": "2026-12-16T19:05:07.887108",
+      "last_seen_at": "2026-12-17T19:32:20.928280"
+    },
+    {
+      "id": 1207689,
+      "title": "日常实习-商业分析实习生-网约车平台公司【MJ021039】",
+      "company": "滴滴",
+      "brand": "滴滴",
+      "company_logo_url": null,
+      "company_tags": [
+        "internet",
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/social-recruitment/didiglobal/6222#/job/3ef535db-c89a-460e-9e74-bddb0d6ec79a",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "咨询/翻译/法律",
+      "subcategory": "咨询/调研",
+      "category_l3": "战略咨询",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "经济学"
+      ],
+      "graduation_requirement": "2027届及以后在校生；\n985/211或海外名校教育背景，大三/大四或研究生在读；",
+      "major_requirement": "专业背景以经济/商科/工科优先",
+      "major_status": "unknown",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-14T09:28:49",
+      "first_seen_at": "2026-12-14T20:58:36.327268",
+      "last_seen_at": "2026-12-17T19:33:15.384698"
+    },
+    {
+      "id": 1207699,
+      "title": "Dalian_Translation Intern_683010000286",
+      "company": "大众汽车自动变速器（大连）有限公司",
+      "brand": "大众汽车自动变速器",
+      "company_logo_url": null,
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/vwa/142785#/job/91dd5834-5773-470c-986a-e21b8b821578",
+      "status": "open",
+      "cities": [
+        "大连"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "辽宁",
+          "city": "大连"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "咨询/翻译/法律",
+      "subcategory": "翻译",
+      "category_l3": "英语翻译",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "文学"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "Major in English or related fields; Bachelor’s degree or above (Master’s degree preferred).",
+      "major_status": "required",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "spoken English",
+        "listening and speaking skills",
+        "project coordination skills",
+        "Microsoft Office",
+        "basic Excel functions",
+        "PowerPoint"
+      ],
+      "posted_at": "2026-12-14T03:02:47",
+      "first_seen_at": "2026-12-14T21:00:28.028542",
+      "last_seen_at": "2026-12-17T20:57:01.776147"
+    },
+    {
+      "id": 1207395,
+      "title": "百度移动生态事业群战略规划部 战略分析实习（J107938）",
+      "company": "百度",
+      "brand": "百度",
+      "company_logo_url": "https://www.baidu.com/favicon.ico",
+      "company_tags": [
+        "internet",
+        "listed"
+      ],
+      "url": "https://talent.baidu.com/jobs/detail/INTERN/cbdee63b-b28b-4ee8-9a34-4b54fe23c186",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "咨询/翻译/法律",
+      "subcategory": "咨询/调研",
+      "category_l3": "战略咨询",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "信息搜集能力",
+        "办公软件使用",
+        "PPT",
+        "excel",
+        "逻辑思维与数据分析能力"
+      ],
+      "posted_at": "2026-12-13T16:00:00",
+      "first_seen_at": "2026-12-14T20:28:53.027173",
+      "last_seen_at": "2026-12-17T19:32:20.928280"
+    },
+    {
+      "id": 1207074,
+      "title": "Intern - Engineer",
+      "company": "DEKRA",
+      "brand": "DEKRA",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3JV8Qr2lOGJt3o2ZGn2qKjRS.png",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://careers.dekra.com/job/Shenzhen-Office-Intern-Engineer/1380863455",
+      "status": "open",
+      "cities": [
+        "深圳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "咨询/翻译/法律",
+      "subcategory": "咨询/调研",
+      "category_l3": "IT咨询顾问",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "专业服务"
+      ],
+      "majors": [
+        "工学"
+      ],
+      "graduation_requirement": "Relevant project, internship, or work experience in at least one of the following: AI technology, software development, information security, data governance, or compliance research (outstanding recent graduates are welcome to apply).",
+      "major_requirement": "Bachelor's degree or above in artificial intelligence, computer science, software engineering, information security, data science, law, or another relevant discipline.",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "AI technologies",
+        "software development",
+        "information security",
+        "data governance",
+        "compliance research",
+        "machine learning",
+        "large language models (LLMs)",
+        "AI system development, testing, or evaluation processes",
+        "English reading and writing skills",
+        "basic English communication",
+        "analytical thinking",
+        "writing skills",
+        "communication, coordination, and teamwork skills"
+      ],
+      "posted_at": "2026-12-13T16:00:00",
+      "first_seen_at": "2026-12-14T19:52:39.904684",
+      "last_seen_at": "2026-12-17T20:03:39.522501"
+    },
+    {
+      "id": 1205852,
+      "title": "反垄断与竞争法律实习生",
+      "company": "北京植德律师事务所",
+      "brand": "北京植德律师事务所",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2TVKh4ooHsA4f1tOQ4aJMJr.svg",
+      "company_tags": [],
+      "url": "https://meritsandtree.zhiye.com/campus/detail?jobAdId=85cd5ddf-22b5-4f41-9b7e-c87e8ff788c7",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "咨询/翻译/法律",
+      "subcategory": "律师",
+      "category_l3": "律师助理",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "专业服务"
+      ],
+      "majors": [
+        "法学"
+      ],
+      "graduation_requirement": "在读学生",
+      "major_requirement": "国内外知名法学院研究生优先考虑，有LLM教育经历者优先考虑；",
+      "major_status": "unknown",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": "在读学生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 150,
+      "salary_max": 230,
+      "skills": [
+        "法学理论功底",
+        "法律职业资格考试",
+        "法律分析",
+        "法律检索",
+        "逻辑思维",
+        "学习能力",
+        "英文听、说、读、写能力",
+        "英文作为工作语言"
+      ],
+      "posted_at": "2026-12-11T06:35:21",
+      "first_seen_at": "2026-12-12T04:54:58.358683",
+      "last_seen_at": "2026-12-17T22:04:39.958853"
+    },
+    {
+      "id": 1204724,
+      "title": "26/27 Off-cycle intern-ADV-Transformation-Life Sciences-Beijing",
+      "company": "毕马威",
+      "brand": "毕马威",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/PnyDc3PEGnZ428fBr4ouv7v.png",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/kpmg/74356#/job/a903423b-dd2f-43bf-acde-27b504a46ce2",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "咨询/翻译/法律",
+      "subcategory": "咨询/调研",
+      "category_l3": "战略咨询",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "专业服务"
+      ],
+      "majors": [
+        "医学",
+        "生物医药数据科学"
+      ],
+      "graduation_requirement": "26/27 Off-cycle intern-ADV-Transformation-Life Sciences-Beijing",
+      "major_requirement": "生物医药背景优先",
+      "major_status": "unknown",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [
+        2026,
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "英语交流",
+        "英语读写听能力",
+        "文字表达能力",
+        "沟通能力",
+        "办公软件操作能力",
+        "Excel、PPT等基本office操作工具"
+      ],
+      "posted_at": "2026-12-11T06:25:54",
+      "first_seen_at": "2026-12-11T20:22:48.057916",
+      "last_seen_at": "2026-12-17T19:49:40.037821"
+    },
+    {
+      "id": 1204570,
+      "title": "阿拉伯语翻译审校",
+      "company": "掌阅科技",
+      "brand": "掌阅科技",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/O09fQy55kh2qBIHl27L8Ol.svg",
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://q7w8vltyes.jobs.feishu.cn/zhangyue/position/7717919831157492004/detail",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "咨询/翻译/法律",
+      "subcategory": "翻译",
+      "category_l3": "其他语种翻译",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "阿语专四",
+        "双语互译能力"
+      ],
+      "posted_at": "2026-12-10T21:54:14.934000",
+      "first_seen_at": "2026-12-11T19:55:30.608773",
+      "last_seen_at": "2026-12-17T19:36:21.486285"
+    },
+    {
+      "id": 1202191,
+      "title": "2027 Winter Internship Program - CEO Office Intern",
+      "company": "Allianz Insurance",
+      "brand": "Allianz Insurance",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/JV7gZVIflVJLCdy3iJw2p.ico",
+      "company_tags": [],
+      "url": "https://careers.allianz.com/global/en/job/AISAIPGB111592EXTERNALENGLOBAL/2027-Winter-Internship-Program-CEO-Office-Intern",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "intern",
+      "category": "咨询/翻译/法律",
+      "subcategory": "咨询/调研",
+      "category_l3": "战略咨询",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "经济学"
+      ],
+      "graduation_requirement": "Current undergraduate or graduate students; both local and international students are welcome (international students must obtain a work permit in advance)",
+      "major_requirement": "Majors in Business, Economics, Finance, Actuarial Science, Statistics, Law, Political Science or related fields are preferred",
+      "major_status": "unknown",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 33000,
+      "salary_max": 33000,
+      "skills": [
+        "generative AI tool (e.g. ChatGPT)"
+      ],
+      "posted_at": "2026-12-09T21:36:55",
+      "first_seen_at": "2026-12-10T20:06:11.917647",
+      "last_seen_at": "2026-12-17T20:34:12.383900"
+    },
+    {
+      "id": 1198900,
+      "title": "战略分析实习生 - TikTok Shop",
+      "company": "字节跳动",
+      "brand": "字节跳动",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4DiWEy4C2xx52vsNXM2llCPW.ico",
+      "company_tags": [
+        "internet",
+        "unicorn"
+      ],
+      "url": "https://jobs.bytedance.com/campus/position/7717139771602012421/detail",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "咨询/翻译/法律",
+      "subcategory": "咨询/调研",
+      "category_l3": "战略咨询",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": "日常实习：面向全体在校生，为符合岗位要求的同学提供为期3个月及以上的项目实践机会。\n本科及以上学历在读；",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "案头调研能力",
+        "快速扫描市场",
+        "构建分析框架",
+        "提炼有效信息",
+        "清晰表达分析逻辑和观点",
+        "结构化地撰写文档",
+        "逻辑思维能力"
+      ],
+      "posted_at": "2026-12-08T19:25:55.473000",
+      "first_seen_at": "2026-12-09T19:07:03.471708",
+      "last_seen_at": "2026-12-17T19:11:01.081552"
+    },
+    {
+      "id": 1200051,
+      "title": "战略行研实习生（J107873）",
+      "company": "百度",
+      "brand": "百度",
+      "company_logo_url": "https://www.baidu.com/favicon.ico",
+      "company_tags": [
+        "internet",
+        "listed"
+      ],
+      "url": "https://talent.baidu.com/jobs/detail/INTERN/828bf3d8-407b-406f-913a-4263c5216e98",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "咨询/翻译/法律",
+      "subcategory": "咨询/调研",
+      "category_l3": "市场调研",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "有战略规划、行业研究或业务分析岗位经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "战略规划",
+        "行业研究",
+        "业务分析",
+        "专家访谈纪要",
+        "结构化思维"
+      ],
+      "posted_at": "2026-12-08T16:00:00",
+      "first_seen_at": "2026-12-09T20:15:57.880960",
+      "last_seen_at": "2026-12-17T19:32:20.928280"
+    },
+    {
+      "id": 1200048,
+      "title": "战略分析实习生（J107880）",
+      "company": "百度",
+      "brand": "百度",
+      "company_logo_url": "https://www.baidu.com/favicon.ico",
+      "company_tags": [
+        "internet",
+        "listed"
+      ],
+      "url": "https://talent.baidu.com/jobs/detail/INTERN/04103142-bf10-42f3-84d4-78a500ee6105",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "咨询/翻译/法律",
+      "subcategory": "咨询/调研",
+      "category_l3": "战略咨询",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "桌面调研能力",
+        "访谈纪要整理能力",
+        "调研报告撰写",
+        "PPT 绘制"
+      ],
+      "posted_at": "2026-12-08T16:00:00",
+      "first_seen_at": "2026-12-09T20:15:57.880960",
+      "last_seen_at": "2026-12-17T19:32:20.928280"
+    },
+    {
+      "id": 1198561,
+      "title": "海外商业分析实习生-【海外】",
+      "company": "快手",
+      "brand": "快手",
+      "company_logo_url": null,
+      "company_tags": [
+        "internet",
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://zhaopin.kuaishou.cn#/official/trainee/job-info/33687",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "咨询/翻译/法律",
+      "subcategory": "咨询/调研",
+      "category_l3": "战略咨询",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": "在校学生，可连续全职实习4个月及以上者优先",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "问题拆解与分析能力",
+        "数据分析能力",
+        "SQL",
+        "Excel",
+        "相关数据分析工具",
+        "统计学基础",
+        "英语"
+      ],
+      "posted_at": "2026-12-08T02:57:06",
+      "first_seen_at": "2026-12-08T21:10:51.430924",
+      "last_seen_at": "2026-12-17T19:35:14.967514"
+    },
+    {
+      "id": 1197795,
+      "title": "创新与商业战略实习生-M",
+      "company": "博世(中国)投资有限公司",
+      "brand": "博世",
+      "company_logo_url": null,
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/bosch/75909#/job/1cb95c03-a1f9-4f6b-9977-ef831769108f",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "咨询/翻译/法律",
+      "subcategory": "咨询/调研",
+      "category_l3": "战略咨询",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "金融学类",
+        "管理科学与工程类",
+        "工商管理",
+        "商业人工智能"
+      ],
+      "graduation_requirement": "教育背景：硕士或博士在读，商业、管理、金融、数据分析或相关工科专业优先。",
+      "major_requirement": "教育背景：硕士或博士在读，商业、管理、金融、数据分析或相关工科专业优先。",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "搜集、核验和整理多来源信息",
+        "结构化分析能力",
+        "数据分析及财务测算能力",
+        "Excel",
+        "PowerPoint",
+        "中文和英语口语及书面沟通能力",
+        "商业敏锐度",
+        "结构化思维"
+      ],
+      "posted_at": "2026-12-08T01:41:43",
+      "first_seen_at": "2026-12-08T20:19:54.968783",
+      "last_seen_at": "2026-12-17T21:15:03.565150"
+    },
+    {
+      "id": 1212329,
+      "title": "【实习】AI创新与政策实习生-战略研究中心",
+      "company": "上海人工智能实验室",
+      "brand": "上海人工智能实验室",
+      "company_logo_url": "https://apply-bucket-prod.jinliqiuzhi.com/company-logos/409c95cc5f4bf46ca7dd44ee3c792565e0e22e4e7c65da16fa1feaaf86c0ac83.ico",
+      "company_tags": [],
+      "url": "https://www.shlab.org.cn/joinus/detail/7716581280759269670?mode=campus",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "咨询/翻译/法律",
+      "subcategory": "咨询/调研",
+      "category_l3": "战略咨询",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "经济学",
+        "软件工程",
+        "工商管理",
+        "公共管理类"
+      ],
+      "graduation_requirement": "硕士在读及以上，公共管理、工商管理、科技管理、经济学、情报学、软件工程等相关专业优先。",
+      "major_requirement": "硕士在读及以上，公共管理、工商管理、科技管理、经济学、情报学、软件工程等相关专业优先。",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "英文阅读理解能力",
+        "数据检索能力"
+      ],
+      "posted_at": "2026-12-07T16:00:00",
+      "first_seen_at": "2026-12-16T20:38:43.621994",
+      "last_seen_at": "2026-12-17T21:00:22.606631"
+    },
+    {
+      "id": 1197941,
+      "title": "战略规划实习生（J107852）",
+      "company": "百度",
+      "brand": "百度",
+      "company_logo_url": "https://www.baidu.com/favicon.ico",
+      "company_tags": [
+        "internet",
+        "listed"
+      ],
+      "url": "https://talent.baidu.com/jobs/detail/INTERN/65b11bc0-5d13-46ae-a23c-d8a03b6c17e5",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "咨询/翻译/法律",
+      "subcategory": "咨询/调研",
+      "category_l3": "战略咨询",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": "本科及以上学历在校生",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "行业研究与市场洞察方法论与工具",
+        "市场规模测算逻辑",
+        "大模型",
+        "PPT",
+        "Excel"
+      ],
+      "posted_at": "2026-12-07T16:00:00",
+      "first_seen_at": "2026-12-08T20:24:59.747513",
+      "last_seen_at": "2026-12-17T19:32:20.928280"
+    },
+    {
+      "id": 1195653,
+      "title": "商业分析实习生-网约车平台公司-MJ020988",
+      "company": "滴滴",
+      "brand": "滴滴",
+      "company_logo_url": null,
+      "company_tags": [
+        "internet",
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/social-recruitment/didiglobal/6222#/job/94322b6e-c29c-4e53-8cab-e1a1d6e31f4c",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "咨询/翻译/法律",
+      "subcategory": "咨询/调研",
+      "category_l3": "战略咨询",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "统计学类"
+      ],
+      "graduation_requirement": "大三/大四或研究生在读",
+      "major_requirement": "专业背景以经济/商科/工科优先（商业分析、统计等方向为plus）",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Excel"
+      ],
+      "posted_at": "2026-12-07T10:04:15",
+      "first_seen_at": "2026-12-07T20:43:51.541776",
+      "last_seen_at": "2026-12-17T19:33:15.384698"
+    },
+    {
+      "id": 1195421,
+      "title": "行业分析师咨询类实习生_研究业务二部",
+      "company": "亚信科技",
+      "brand": "亚信科技",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://xin.asiainfo.com:19583/webapps/ai-hr-tam-office-web/isLogin/job-details/71516",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "咨询/翻译/法律",
+      "subcategory": "咨询/调研",
+      "category_l3": "市场调研",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": "本岗位目前仅面向在校生开放，一周至少工作4天，3-6个月。",
+      "major_requirement": "本科及以上学历，不限专业，财务金融，经济管理及理工科类专业优先；",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "unlimited",
+      "experience_requirement": "不限",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "沟通能力",
+        "逻辑思维能力",
+        "学习理解能力"
+      ],
+      "posted_at": "2026-12-06T22:29:47",
+      "first_seen_at": "2026-12-07T20:18:56.807134",
+      "last_seen_at": "2026-12-17T19:30:21.047604"
+    },
+    {
+      "id": 1193474,
+      "title": "项目实习生",
+      "company": "北京植德律师事务所",
+      "brand": "北京植德律师事务所",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2TVKh4ooHsA4f1tOQ4aJMJr.svg",
+      "company_tags": [],
+      "url": "https://meritsandtree.zhiye.com/social/detail?jobAdId=645075f2-3d43-41f5-ae75-28cfc117f198",
+      "status": "open",
+      "cities": [
+        "青岛"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "山东",
+          "city": "青岛"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "咨询/翻译/法律",
+      "subcategory": "律师",
+      "category_l3": "律师助理",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "专业服务"
+      ],
+      "majors": [
+        "法学"
+      ],
+      "graduation_requirement": "国内外知名法学院2027届及以上的研究生优先考虑",
+      "major_requirement": "国内外知名法学院2027届及以上的研究生优先考虑；",
+      "major_status": "unknown",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 100,
+      "salary_max": 150,
+      "skills": [
+        "法学理论功底",
+        "法考",
+        "英文可作为工作语言"
+      ],
+      "posted_at": "2026-12-04T13:11:35",
+      "first_seen_at": "2026-12-04T21:34:46.435709",
+      "last_seen_at": "2026-12-17T22:04:39.958853"
+    },
+    {
+      "id": 1193216,
+      "title": "CD-Oracle Intern",
+      "company": "普华永道",
+      "brand": "普华永道",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/diSPA12eb1T1u1lbd2BIqWk.jpg",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://app.mokahr.com/social-recruitment/pwc/140014#/job/ae564d06-ec52-4ace-81a5-c37278ca1000",
+      "status": "open",
+      "cities": [
+        "成都"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "四川",
+          "city": "成都"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "咨询/翻译/法律",
+      "subcategory": "咨询/调研",
+      "category_l3": "IT咨询顾问",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "专业服务"
+      ],
+      "majors": [
+        "金融学类",
+        "计算机科学与技术",
+        "工商管理类",
+        "会计学",
+        "供应链管理"
+      ],
+      "graduation_requirement": "本科及以上学历（含在读）",
+      "major_requirement": "以下相关专业优先，例如：商科、金融、会计或供应链管理；信息系统或信息技术；计算机科学、数据分析或商业分析；其他前述相关学科。",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "中英文书面及口头表达能力"
+      ],
+      "posted_at": "2026-12-04T02:29:57",
+      "first_seen_at": "2026-12-04T21:02:04.487041",
+      "last_seen_at": "2026-12-17T20:00:31.273083"
+    },
+    {
+      "id": 1210987,
+      "title": "咨询实习生",
+      "company": "致同",
+      "brand": "致同",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3LeMneXZqIafZoFIml9hf.ico",
+      "company_tags": [],
+      "url": "https://grantthornton.zhiye.com",
+      "status": "open",
+      "cities": [
+        "上海",
+        "深圳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        },
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "咨询/翻译/法律",
+      "subcategory": "咨询/调研",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "专业服务"
+      ],
+      "majors": [
+        "金融学类",
+        "数学类",
+        "统计学",
+        "计算机类",
+        "管理科学与工程类",
+        "工商管理类",
+        "人力资源管理",
+        "审计学"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "金融、数学、统计学、财会、审计、计算机、数据分析、人力资源、管理等相关专业背景",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "office办公软件使用能力",
+        "沟通能力",
+        "分析能力",
+        "推理能力",
+        "文档编写能力"
+      ],
+      "posted_at": "2026-12-04T02:00:00",
+      "first_seen_at": "2026-12-16T05:23:51.875731",
+      "last_seen_at": "2026-12-16T05:25:28.732591"
+    },
+    {
+      "id": 1191436,
+      "title": "法务咨询实习生(J10946)",
+      "company": "同济咨询",
+      "brand": "同济咨询",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3ACFZP4AJmtXjdh9D49vLd0.ico",
+      "company_tags": [],
+      "url": "https://tongji-ec.zhiye.com/social/detail?jobAdId=681e9fee-24ee-4fde-b964-ad23c45186ea",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "咨询/翻译/法律",
+      "subcategory": "咨询/调研",
+      "category_l3": "工程咨询",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "建筑/房地产"
+      ],
+      "majors": [
+        "法学",
+        "土木工程",
+        "工程管理",
+        "工程造价"
+      ],
+      "graduation_requirement": "法学、工程管理、土木工程、工程造价等相关专业本科或硕士在读，具备法律与工程复合背景者优先；",
+      "major_requirement": "法学、工程管理、土木工程、工程造价等相关专业本科或硕士在读，具备法律与工程复合背景者优先；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "在读学生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 185,
+      "salary_max": 185,
+      "skills": [
+        "建设工程合同纠纷",
+        "工程索赔",
+        "结算争议",
+        "证据分析",
+        "法律检索能力",
+        "文字表达能力",
+        "阅读基础工程资料"
+      ],
+      "posted_at": "2026-12-03T01:34:34",
+      "first_seen_at": "2026-12-03T19:51:54.169851",
+      "last_seen_at": "2026-12-17T22:14:34.084707"
+    },
+    {
+      "id": 1186626,
+      "title": "印尼语翻译审校",
+      "company": "掌阅科技",
+      "brand": "掌阅科技",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/O09fQy55kh2qBIHl27L8Ol.svg",
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://q7w8vltyes.jobs.feishu.cn/zhangyue/position/7714989452841945398/detail",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "咨询/翻译/法律",
+      "subcategory": "翻译",
+      "category_l3": "其他语种翻译",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "文学"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "翻译（印尼语）专业本科及以上学历，持有印尼语相关语言证书",
+      "major_status": "required",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "印尼语相关语言证书"
+      ],
+      "posted_at": "2026-12-03T00:22:30.131000",
+      "first_seen_at": "2026-12-03T16:55:50.735236",
+      "last_seen_at": "2026-12-17T19:36:21.486285"
+    },
+    {
+      "id": 1186627,
+      "title": "韩语翻译审校",
+      "company": "掌阅科技",
+      "brand": "掌阅科技",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/O09fQy55kh2qBIHl27L8Ol.svg",
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://q7w8vltyes.jobs.feishu.cn/zhangyue/position/7714987967408621865/detail",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "咨询/翻译/法律",
+      "subcategory": "翻译",
+      "category_l3": "韩语/朝鲜语翻译",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "韩语能力",
+        "TOPIK 6级或专业八级",
+        "听、读、写能力",
+        "中文表达",
+        "韩国文化、流行语及网络用语"
+      ],
+      "posted_at": "2026-12-03T00:17:55.598000",
+      "first_seen_at": "2026-12-03T16:55:50.735236",
+      "last_seen_at": "2026-12-17T19:36:21.486285"
+    },
+    {
+      "id": 1186628,
+      "title": "日语翻译审校",
+      "company": "掌阅科技",
+      "brand": "掌阅科技",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/O09fQy55kh2qBIHl27L8Ol.svg",
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://q7w8vltyes.jobs.feishu.cn/zhangyue/position/7714987593083226378/detail",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "咨询/翻译/法律",
+      "subcategory": "翻译",
+      "category_l3": "日语翻译",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "n1",
+        "catti等级证书",
+        "日本日常口语表达及文化习惯",
+        "语言润色和创译能力",
+        "影视剧、短剧字幕翻译",
+        "文字审校能力"
+      ],
+      "posted_at": "2026-12-03T00:12:43.696000",
+      "first_seen_at": "2026-12-03T16:55:50.735236",
+      "last_seen_at": "2026-12-17T19:36:21.486285"
+    },
+    {
+      "id": 1186631,
+      "title": "西语AI译后编辑",
+      "company": "掌阅科技",
+      "brand": "掌阅科技",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/O09fQy55kh2qBIHl27L8Ol.svg",
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://q7w8vltyes.jobs.feishu.cn/zhangyue/position/7714985149424208137/detail",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "咨询/翻译/法律",
+      "subcategory": "翻译",
+      "category_l3": "西班牙语翻译",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "西语专四、专八或者B2及以上",
+        "英语能力",
+        "大学英语四级、六级"
+      ],
+      "posted_at": "2026-12-03T00:07:11.382000",
+      "first_seen_at": "2026-12-03T16:55:50.735236",
+      "last_seen_at": "2026-12-17T19:36:21.486285"
+    },
+    {
+      "id": 1189296,
+      "title": "CD Salesforce - Intern",
+      "company": "普华永道",
+      "brand": "普华永道",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/diSPA12eb1T1u1lbd2BIqWk.jpg",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://app.mokahr.com/social-recruitment/pwc/140014#/job/6a58bfc6-d9af-402d-803e-7e2d088e992e",
+      "status": "open",
+      "cities": [
+        "成都"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "四川",
+          "city": "成都"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "咨询/翻译/法律",
+      "subcategory": "咨询/调研",
+      "category_l3": null,
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "专业服务"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "actively listen",
+        "ask questions to check understanding",
+        "clearly express ideas",
+        "analyse facts and discern patterns",
+        "commercial awareness",
+        "professional and technical standards"
+      ],
+      "posted_at": "2026-12-02T09:21:43",
+      "first_seen_at": "2026-12-03T18:08:43.983403",
+      "last_seen_at": "2026-12-17T20:00:31.273083"
+    },
+    {
+      "id": 1187431,
+      "title": "【Intern】韩语/日语实习生（研发方向）",
+      "company": "均胜电子",
+      "brand": "均胜电子",
+      "company_logo_url": null,
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/joyson/94311#/job/cfc7cc26-5dd8-40a3-8e7f-b05dfb313878",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "intern",
+      "category": "咨询/翻译/法律",
+      "subcategory": "翻译",
+      "category_l3": "韩语/朝鲜语翻译",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "外国语言文学类",
+        "日语",
+        "翻译"
+      ],
+      "graduation_requirement": "本科及以上学历在读，翻译、日语、韩语、外国语言文学等相关专业优先。",
+      "major_requirement": "翻译、日语、韩语、外国语言文学等相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "韩语和日语听、说、读、写能力",
+        "语言表达和沟通协调能力"
+      ],
+      "posted_at": "2026-12-02T08:13:14",
+      "first_seen_at": "2026-12-03T17:35:27.370293",
+      "last_seen_at": "2026-12-17T19:43:23.189964"
+    },
+    {
+      "id": 1187559,
+      "title": "26/27 Off-cycle intern-ADV-Technology-Technology Enablement-Shanghai",
+      "company": "毕马威",
+      "brand": "毕马威",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/PnyDc3PEGnZ428fBr4ouv7v.png",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/kpmg/74356#/job/40a35a05-14c9-42f9-89b5-fe93d91ba1a7",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "咨询/翻译/法律",
+      "subcategory": "咨询/调研",
+      "category_l3": "IT咨询顾问",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "专业服务"
+      ],
+      "majors": [],
+      "graduation_requirement": "26/27 Off-cycle intern-ADV-Technology-Technology Enablement-Shanghai\n专业不限，大四或研二优先；",
+      "major_requirement": "专业不限，大四或研二优先；",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [
+        2026,
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "PPT",
+        "对标分析能力",
+        "计算机操作",
+        "Excel",
+        "问题分析能力"
+      ],
+      "posted_at": "2026-12-02T03:00:00",
+      "first_seen_at": "2026-12-03T17:41:28.653518",
+      "last_seen_at": "2026-12-17T19:49:40.037821"
+    },
+    {
+      "id": 1189565,
+      "title": "日常实习-商业分析实习生-网约车【MJ020949】",
+      "company": "滴滴",
+      "brand": "滴滴",
+      "company_logo_url": null,
+      "company_tags": [
+        "internet",
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/social-recruitment/didiglobal/6222#/job/f8f8ad6a-0599-42b6-a60a-1ceb248910d2",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "咨询/翻译/法律",
+      "subcategory": "咨询/调研",
+      "category_l3": "市场调研",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": "985/211或海外名校教育背景，大三/大四或研究生在读",
+      "major_requirement": "专业背景以经济/商科/工科优先",
+      "major_status": "unknown",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "商业分析方法",
+        "AI工具"
+      ],
+      "posted_at": "2026-12-02T02:31:25",
+      "first_seen_at": "2026-12-03T18:15:58.957010",
+      "last_seen_at": "2026-12-17T19:33:15.384698"
+    },
+    {
+      "id": 1190249,
+      "title": "咨询 - 网络安全、数据与技术风险咨询 - 冬季实习生",
+      "company": "普华永道",
+      "brand": "普华永道",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/diSPA12eb1T1u1lbd2BIqWk.jpg",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/pwc/148260#/job/05900107-2e4e-4bd9-80b0-e84cf33fe4af",
+      "status": "open",
+      "cities": [
+        "上海",
+        "广州",
+        "深圳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        },
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "广州"
+        },
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "咨询/翻译/法律",
+      "subcategory": "咨询/调研",
+      "category_l3": "IT咨询顾问",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "专业服务"
+      ],
+      "majors": [],
+      "graduation_requirement": "我们正在寻找来自任何学科、充满动力和热情、渴望与我们一起学习和成长的毕业生。",
+      "major_requirement": "我们正在寻找来自任何学科、充满动力和热情、渴望与我们一起学习和成长的毕业生。",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "商业洞察力",
+        "IT系统、技术基础设施及云计算的应用",
+        "分析能力",
+        "沟通与人际交往能力",
+        "组织能力",
+        "英语",
+        "普通话",
+        "粤语",
+        "日语"
+      ],
+      "posted_at": "2026-12-01T07:04:14",
+      "first_seen_at": "2026-12-03T18:44:44.053542",
+      "last_seen_at": "2026-12-17T20:35:42.068566"
+    },
+    {
+      "id": 1189320,
+      "title": "咨询 - 网络安全、数据与技术风险咨询 - 冬季实习生",
+      "company": "普华永道",
+      "brand": "普华永道",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/diSPA12eb1T1u1lbd2BIqWk.jpg",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/pwc/148260#/job/05900107-2e4e-4bd9-80b0-e84cf33fe4af",
+      "status": "open",
+      "cities": [
+        "上海",
+        "广州",
+        "深圳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        },
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "广州"
+        },
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "咨询/翻译/法律",
+      "subcategory": "咨询/调研",
+      "category_l3": "IT咨询顾问",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "专业服务"
+      ],
+      "majors": [],
+      "graduation_requirement": "我们正在寻找来自任何学科、充满动力和热情、渴望与我们一起学习和成长的毕业生。",
+      "major_requirement": "我们正在寻找来自任何学科、充满动力和热情、渴望与我们一起学习和成长的毕业生。",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "客户服务相关的经验",
+        "商业洞察力",
+        "分析能力",
+        "沟通与人际交往能力",
+        "组织能力",
+        "英语",
+        "普通话",
+        "粤语",
+        "日语"
+      ],
+      "posted_at": "2026-12-01T07:04:14",
+      "first_seen_at": "2026-12-03T18:09:04.288904",
+      "last_seen_at": "2026-12-17T20:00:49.280463"
+    },
+    {
+      "id": 1180282,
+      "title": "产业链供应链实习生",
+      "company": "中国机电设备招标中心（工业和信息化部政府采购中心）",
+      "brand": "中国机电设备招标中心",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3ACFZP4AJmtXjdh9D49vLd0.ico",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=229377200997011448",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "咨询/翻译/法律",
+      "subcategory": "咨询/调研",
+      "category_l3": "市场调研",
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "公共事业",
+        "政府/事业单位"
+      ],
+      "majors": [
+        "机械工程",
+        "车辆工程",
+        "生物医学工程"
+      ],
+      "graduation_requirement": "在校生",
+      "major_requirement": "专业方向：机械工程、车辆工程、生物医学工程等",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "在校生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 150,
+      "salary_max": 180,
+      "skills": [
+        "文字功底"
+      ],
+      "posted_at": "2026-11-30T17:37:34",
+      "first_seen_at": "2026-11-30T19:00:18.136778",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1181494,
+      "title": "AI战略实习生",
+      "company": "哔哩哔哩",
+      "brand": "哔哩哔哩",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4qYxCi2zMBQd2BNVnt48jDJi.png",
+      "company_tags": [
+        "internet",
+        "listed"
+      ],
+      "url": "https://jobs.bilibili.com/campus/positions/31551",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "咨询/翻译/法律",
+      "subcategory": "咨询/调研",
+      "category_l3": "战略咨询",
+      "education_min": null,
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "前沿技术和产品应用",
+        "AI 工具",
+        "经营分析",
+        "财务测算",
+        "数据分析",
+        "表达能力"
+      ],
+      "posted_at": "2026-11-30T16:46:43",
+      "first_seen_at": "2026-11-30T19:28:59.149768",
+      "last_seen_at": "2026-12-17T19:36:21.263993"
+    },
+    {
+      "id": 1190487,
+      "title": "【实习】区域国别研究实习生",
+      "company": "上海人工智能实验室",
+      "brand": "上海人工智能实验室",
+      "company_logo_url": "https://apply-bucket-prod.jinliqiuzhi.com/company-logos/409c95cc5f4bf46ca7dd44ee3c792565e0e22e4e7c65da16fa1feaaf86c0ac83.ico",
+      "company_tags": [],
+      "url": "https://www.shlab.org.cn/joinus/detail/7714250176583977225?mode=campus",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "咨询/翻译/法律",
+      "subcategory": "咨询/调研",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "经济学",
+        "国际政治",
+        "外交学",
+        "外国语言文学类",
+        "区域国别学",
+        "新闻传播学类",
+        "世界史",
+        "交叉学科"
+      ],
+      "graduation_requirement": "区域国别学、国际关系、国际政治、外交学、世界史、外国语言文学、经济学、新闻传播等相关专业在校本科生或研究生",
+      "major_requirement": "区域国别学、国际关系、国际政治、外交学、世界史、外国语言文学、经济学、新闻传播等相关专业在校本科生或研究生",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "资料检索",
+        "阅读理解",
+        "中文写作能力",
+        "英语阅读能力",
+        "Excel、Word 等常用办公工具",
+        "基础数据整理",
+        "文献归档",
+        "报告撰写",
+        "事实核查与引用规范"
+      ],
+      "posted_at": "2026-11-30T16:00:00",
+      "first_seen_at": "2026-12-03T18:49:59.200194",
+      "last_seen_at": "2026-12-17T21:00:22.606631"
+    },
+    {
+      "id": 1187779,
+      "title": "Consulting Internship, Europe Campus, Greater China",
+      "company": "Boston Consulting Group",
+      "brand": "Boston Consulting Group",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1mLfVVeIYX63BrzUz4ajPsj.jpg",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://careers.bcg.com/global/en/job/BCG1US68264EXTERNALENGLOBAL/Consulting-Internship-Europe-Campus-Greater-China",
+      "status": "open",
+      "cities": [
+        "上海",
+        "北京",
+        "深圳",
+        "香港"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        },
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        },
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        },
+        {
+          "country": "HK",
+          "province": "香港特别行政区",
+          "city": "香港"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "咨询/翻译/法律",
+      "subcategory": "咨询/调研",
+      "category_l3": "战略咨询",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "专业服务"
+      ],
+      "majors": [],
+      "graduation_requirement": "Undergraduate, Masters, PhD, MD, JD, and MBA students from Europe campus with graduation dates between October 2027 – September 2028",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [
+        2027,
+        2028
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Strategic thinking",
+        "analytical skills",
+        "hypothesis-driven problem solving approach",
+        "numerical skills",
+        "communication skills",
+        "Business proficiency in both Mandarin and English"
+      ],
+      "posted_at": "2026-11-30T16:00:00",
+      "first_seen_at": "2026-12-03T17:49:44.029665",
+      "last_seen_at": "2026-12-17T20:45:25.590863"
+    },
+    {
+      "id": 1190255,
+      "title": "咨询 - 战略运营咨询  - 冬季实习生",
+      "company": "普华永道",
+      "brand": "普华永道",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/diSPA12eb1T1u1lbd2BIqWk.jpg",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/pwc/148260#/job/f5e61f20-c032-46b7-a005-17f081cbef42",
+      "status": "open",
+      "cities": [
+        "北京",
+        "上海",
+        "深圳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        },
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        },
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "咨询/翻译/法律",
+      "subcategory": "咨询/调研",
+      "category_l3": "战略咨询",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "专业服务"
+      ],
+      "majors": [],
+      "graduation_requirement": "各种专业背景的2028年本科或者硕士、MBA和博士毕业生",
+      "major_requirement": "各种专业背景的2028年本科或者硕士、MBA和博士毕业生",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [
+        2028
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "分析、决策和解决问题的能力",
+        "英语书面及口语水平"
+      ],
+      "posted_at": "2026-11-30T08:19:32",
+      "first_seen_at": "2026-12-03T18:44:44.053542",
+      "last_seen_at": "2026-12-17T20:35:42.068566"
+    },
+    {
+      "id": 1180440,
+      "title": "战略分析实习生 - TikTok Shop",
+      "company": "字节跳动",
+      "brand": "字节跳动",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4DiWEy4C2xx52vsNXM2llCPW.ico",
+      "company_tags": [
+        "internet",
+        "unicorn"
+      ],
+      "url": "https://jobs.bytedance.com/campus/position/7713797189373724933/detail",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "咨询/翻译/法律",
+      "subcategory": "咨询/调研",
+      "category_l3": "战略咨询",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "统计学类",
+        "管理学",
+        "管理科学与工程类"
+      ],
+      "graduation_requirement": "日常实习：面向全体在校生，为符合岗位要求的同学提供为期3个月及以上的项目实践机会。\n本科及以上学历在读，统计/经济/管理等相关专业优先；",
+      "major_requirement": "本科及以上学历在读，统计/经济/管理等相关专业优先；",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Office",
+        "模型搭建",
+        "数据分析",
+        "问题拆解",
+        "行业研究分析"
+      ],
+      "posted_at": "2026-11-30T03:13:43.664000",
+      "first_seen_at": "2026-11-30T19:00:18.141420",
+      "last_seen_at": "2026-12-17T19:11:01.081552"
+    },
+    {
+      "id": 1181553,
+      "title": "【27届实习留用生】前沿技术战略研究（AI 能力评估与趋势预测方向）-战略研究中心",
+      "company": "上海人工智能实验室",
+      "brand": "上海人工智能实验室",
+      "company_logo_url": "https://apply-bucket-prod.jinliqiuzhi.com/company-logos/409c95cc5f4bf46ca7dd44ee3c792565e0e22e4e7c65da16fa1feaaf86c0ac83.ico",
+      "company_tags": [],
+      "url": "https://www.shlab.org.cn/joinus/detail/7713876378618693929?mode=campus",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "咨询/翻译/法律",
+      "subcategory": "咨询/调研",
+      "category_l3": "战略咨询",
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "金融学类",
+        "投资学",
+        "物理学",
+        "人工智能",
+        "计算机类"
+      ],
+      "graduation_requirement": "【27届实习留用生】前沿技术战略研究（AI 能力评估与趋势预测方向）-战略研究中心\n国内外重点高校硕士及以上学历，应届毕业生或即将毕业的在读学生",
+      "major_requirement": "金融、投资、经济、计算机、人工智能、物理学等相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "信息筛选与逻辑分析能力",
+        "数据分析与证据评估能力",
+        "文字功底"
+      ],
+      "posted_at": "2026-11-30T00:00:00",
+      "first_seen_at": "2026-11-30T19:32:36.566692",
+      "last_seen_at": "2026-12-17T21:00:22.606631"
+    },
+    {
+      "id": 1178438,
+      "title": "法规数据库英语翻译实习生",
+      "company": "SGS中国",
+      "brand": "SGS中国",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1MiDMI2CE9Po3D1gjz1FWbKC.ico",
+      "company_tags": [],
+      "url": "https://app.mokahr.com/social-recruitment/sgs/74103#/job/b7dd3d2c-70dc-475b-96b7-08002f0385f9",
+      "status": "open",
+      "cities": [
+        "天津"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "天津",
+          "city": "天津"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "咨询/翻译/法律",
+      "subcategory": "咨询/调研",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "专业服务"
+      ],
+      "majors": [
+        "英语",
+        "法律英语",
+        "计算机科学与技术"
+      ],
+      "graduation_requirement": "本科在读或应届毕业生，英语、法律、计算机科学或相关专业优先；",
+      "major_requirement": "本科在读或应届毕业生，英语、法律、计算机科学或相关专业优先；",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "英语听、说、读、写能力",
+        "Office办公软件（如Excel）",
+        "基础数据库操作技能"
+      ],
+      "posted_at": "2026-11-27T11:03:15",
+      "first_seen_at": "2026-11-27T20:54:27.450440",
+      "last_seen_at": "2026-12-17T20:26:47.588434"
+    },
+    {
+      "id": 1177877,
+      "title": "Consulting internship, Shanghai, Beijing, Shenzhen, Hong Kong, Taipei",
+      "company": "Boston Consulting Group",
+      "brand": "Boston Consulting Group",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1mLfVVeIYX63BrzUz4ajPsj.jpg",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://careers.bcg.com/global/en/job/BCG1US67637EXTERNALENGLOBAL/Consulting-internship-Shanghai-Beijing-Shenzhen-Hong-Kong-Taipei",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "intern",
+      "category": "咨询/翻译/法律",
+      "subcategory": "咨询/调研",
+      "category_l3": null,
+      "education_min": null,
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "专业服务"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Strategic thinking",
+        "analytical skills",
+        "hypothesis-driven problem solving approach",
+        "numerical skills",
+        "communication skills",
+        "Business proficiency in both Mandarin and English"
+      ],
+      "posted_at": "2026-11-27T00:00:00",
+      "first_seen_at": "2026-11-27T20:15:52.696158",
+      "last_seen_at": "2026-12-17T20:45:25.590863"
+    },
+    {
+      "id": 1175910,
+      "title": "游戏本地化实习生（繁体中文）-杭州",
+      "company": "英雄游戏",
+      "brand": "英雄游戏",
+      "company_logo_url": null,
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://herogames.jobs.feishu.cn/campus/position/7712285837840615699/detail",
+      "status": "open",
+      "cities": [
+        "杭州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "杭州"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "咨询/翻译/法律",
+      "subcategory": "翻译",
+      "category_l3": "其他语种翻译",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "文学",
+        "汉语言文学",
+        "语言学",
+        "翻译"
+      ],
+      "graduation_requirement": "本科及以上学历在读，中文、语言学、翻译、文学等相关专业优先；",
+      "major_requirement": "本科及以上学历在读，中文、语言学、翻译、文学等相关专业优先；",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "中文语言功底",
+        "繁体中文",
+        "台湾地区的用词习惯、语法表达及标点规范",
+        "简体中文至繁体中文的本地化适配",
+        "二次元、RPG类游戏及常见游戏术语"
+      ],
+      "posted_at": "2026-11-26T01:30:50.286000",
+      "first_seen_at": "2026-11-26T21:39:51.652971",
+      "last_seen_at": "2026-12-17T19:11:11.184074"
+    },
+    {
+      "id": 1170180,
+      "title": "Intern, Strategy & Planning",
+      "company": "万豪",
+      "brand": "万豪",
+      "company_logo_url": "https://apply-bucket-prod.jinliqiuzhi.com/company-logos/dd73a26a14dbe4c22b9606359b7b91cb2029210f0375ce23c87436c077c6006f.ico",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://app.mokahr.com/social-recruitment/marriott/141002#/job/6ec35085-31b4-4053-b0c7-dc3921701e11",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "咨询/翻译/法律",
+      "subcategory": "咨询/调研",
+      "category_l3": "战略咨询",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "专业服务"
+      ],
+      "majors": [
+        "管理学"
+      ],
+      "graduation_requirement": "Currently enrolled as an undergraduate or graduate student.",
+      "major_requirement": "Studying Business, Economics, Finance, or another quantitative or business-related discipline",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 3200,
+      "salary_max": 3200,
+      "skills": [
+        "written and verbal communication skills in English and Mandarin",
+        "Microsoft Office, particularly PowerPoint and Excel"
+      ],
+      "posted_at": "2026-11-25T11:41:03",
+      "first_seen_at": "2026-11-25T19:00:17.248059",
+      "last_seen_at": "2026-12-17T20:01:00.385987"
+    },
+    {
+      "id": 1170457,
+      "title": "海外本地化PM实习生",
+      "company": "网易",
+      "brand": "网易",
+      "company_logo_url": null,
+      "company_tags": [
+        "internet",
+        "listed"
+      ],
+      "url": "https://hr.163.com/job-detail.html?id=80120",
+      "status": "open",
+      "cities": [
+        "杭州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "杭州"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "咨询/翻译/法律",
+      "subcategory": "翻译",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "文学"
+      ],
+      "graduation_requirement": "本科及以上学历在读",
+      "major_requirement": "要求语言专业或留学经历",
+      "major_status": "required",
+      "overseas_students": true,
+      "experience_level": "unlimited",
+      "experience_requirement": "不限",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "中文+英文能力",
+        "CAT/TMS工具",
+        "时间管理能力",
+        "多任务处理能力"
+      ],
+      "posted_at": "2026-11-25T03:17:58",
+      "first_seen_at": "2026-11-25T19:03:26.620491",
+      "last_seen_at": "2026-12-17T19:41:14.230131"
+    },
+    {
+      "id": 1166533,
+      "title": "Project Intern - Strategy and Capital Investment - Merger &amp; Acquisition - Consulting - BJ",
+      "company": "Deloitte China",
+      "brand": "Deloitte China",
+      "company_logo_url": null,
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://wecruit.hotjob.cn/SU6520c8568ac1ca0dbbbf9db4/mc/position/detail?postId=6b03fec1e71196a618f386f4&recruitType=12",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "咨询/翻译/法律",
+      "subcategory": "咨询/调研",
+      "category_l3": "战略咨询",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "专业服务"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": "Bachelor degree or above, major in Accounting, Finance, Economics, Business Administration, Computer Science, Mathematics, Data Science, Information Technology, Management, Science, Engineering, Economics, Environmental Studies and Information Systems Management.  Other degree major will also be considered",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "written and oral communication skills in both English and Chinese",
+        "technical and business writing",
+        "documentation and presentation skills",
+        "computer applications, especially office"
+      ],
+      "posted_at": "2026-11-23T16:51:15",
+      "first_seen_at": "2026-11-23T23:53:40.832484",
+      "last_seen_at": "2026-12-11T17:03:34.074419"
+    },
+    {
+      "id": 1166090,
+      "title": "狼爪-战略实习生",
+      "company": "斐乐FILA",
+      "brand": "斐乐FILA",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3gA56Q3EIjbkDuhny1eVGUV.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/social-recruitment/antahr/140444#/job/35ce482f-75e8-4b84-8ccc-ace63b43c65b",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "咨询/翻译/法律",
+      "subcategory": "咨询/调研",
+      "category_l3": "战略咨询",
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "消费/零售"
+      ],
+      "majors": [],
+      "graduation_requirement": "研究生在读（2027年或2028年毕业）",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [
+        2027,
+        2028
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "数据分析",
+        "咨询、行研、互联网战略/商分"
+      ],
+      "posted_at": "2026-11-23T11:24:45",
+      "first_seen_at": "2026-11-23T22:03:31.369266",
+      "last_seen_at": "2026-12-17T19:07:17.393349"
+    },
+    {
+      "id": 1163155,
+      "title": "标准工作实习岗位",
+      "company": "中国国际贸易促进委员会商业行业委员会",
+      "brand": "中国国际贸易促进委员会商业行业委员会",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=228361753354833054",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "咨询/翻译/法律",
+      "subcategory": "咨询/调研",
+      "category_l3": null,
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "政府/事业单位"
+      ],
+      "majors": [
+        "数字经济",
+        "管理科学与工程类"
+      ],
+      "graduation_requirement": "在读硕士、博士研究生",
+      "major_requirement": "在读硕士、博士研究生，1201 管理科学与工程、0258 数字经济专业优先，相关经管、商贸、信息类专业也可酌情考虑",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "在校生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "英文听说读写、笔译能力",
+        "大学英语六级",
+        "独立阅读、翻译 ISO 英文标准、国际会议文件",
+        "中外文献检索",
+        "逻辑思辨能力",
+        "学术研究功底",
+        "公文与研究文稿撰写能力",
+        "Word",
+        "Excel",
+        "PPT",
+        "业务理解能力"
+      ],
+      "posted_at": "2026-11-23T00:00:00",
+      "first_seen_at": "2026-11-23T19:00:18.922099",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1162776,
+      "title": "Intern_MB Mgt Consulting奔驰管理咨询实习生",
+      "company": "梅赛德斯-奔驰",
+      "brand": "梅赛德斯-奔驰",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/lzjA82HyWam2s7MpZ1Uqy5h.ico",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://career.mercedes-benz.com.cn/job-detail-new/223410/c",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "咨询/翻译/法律",
+      "subcategory": "咨询/调研",
+      "category_l3": "企业管理咨询",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "-1",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "PowerPoint",
+        "Excel",
+        "written and spoken English"
+      ],
+      "posted_at": "2026-11-22T00:00:00",
+      "first_seen_at": "2026-11-22T19:49:02.620580",
+      "last_seen_at": "2026-12-17T20:56:20.759714"
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+# 2027 咨询翻译法律实习岗位清单（每日更新）
+
+最近 30 天企业官网新发布的咨询翻译法律方向的实习岗位（含管理咨询、调研分析、翻译与律师岗位），共 57 个，每天自动更新。
+
+最近更新：2026-12-18（北京时间）
+
+> 一份简历批量投递这些岗位：[锦鲤求职 AI 自动网申](https://jinliqiuzhi.com/auto-apply.html?utm_source=github&utm_medium=readme_cta&utm_campaign=2027_consulting_internship)，AI 帮你在企业官网填表，登录、验证码和最终提交由你本人确认。
+
+按城市筛选更多咨询翻译法律实习岗位：[锦鲤求职 · 咨询翻译法律实习岗位](https://jinliqiuzhi.com/jobs/industries/consulting.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_consulting_internship)
+
+## 按方向看
+
+| 方向 | 校招 | 实习 |
+|---|---|---|
+| 软件开发 | [软件开发校招](https://github.com/jinliqiuzhi/2027-Software-Engineer-Campus) | [软件开发实习](https://github.com/jinliqiuzhi/2027-Software-Engineer-Internship) |
+| 人工智能 | [人工智能校招](https://github.com/jinliqiuzhi/2027-AI-Campus) | [人工智能实习](https://github.com/jinliqiuzhi/2027-AI-Internship) |
+| 数据 | [数据校招](https://github.com/jinliqiuzhi/2027-Data-Campus) | [数据实习](https://github.com/jinliqiuzhi/2027-Data-Internship) |
+| 测试 | [测试校招](https://github.com/jinliqiuzhi/2027-QA-Campus) | [测试实习](https://github.com/jinliqiuzhi/2027-QA-Internship) |
+| 运维技术支持 | [运维技术支持校招](https://github.com/jinliqiuzhi/2027-DevOps-Campus) | [运维技术支持实习](https://github.com/jinliqiuzhi/2027-DevOps-Internship) |
+| 电子硬件 | [电子硬件校招](https://github.com/jinliqiuzhi/2027-Hardware-Campus) | [电子硬件实习](https://github.com/jinliqiuzhi/2027-Hardware-Internship) |
+| 产品经理 | [产品经理校招](https://github.com/jinliqiuzhi/2027-Product-Manager-Campus) | [产品经理实习](https://github.com/jinliqiuzhi/2027-Product-Manager-Internship) |
+| 运营客服 | [运营客服校招](https://github.com/jinliqiuzhi/2027-Operations-Campus) | [运营客服实习](https://github.com/jinliqiuzhi/2027-Operations-Internship) |
+| 市场营销 | [市场营销校招](https://github.com/jinliqiuzhi/2027-Marketing-Campus) | [市场营销实习](https://github.com/jinliqiuzhi/2027-Marketing-Internship) |
+| 财务 | [财务校招](https://github.com/jinliqiuzhi/2027-Accounting-Campus) | [财务实习](https://github.com/jinliqiuzhi/2027-Accounting-Internship) |
+| 销售 | [销售校招](https://github.com/jinliqiuzhi/2027-Sales-Campus) | [销售实习](https://github.com/jinliqiuzhi/2027-Sales-Internship) |
+| 证券基金期货 | — | [证券基金期货实习](https://github.com/jinliqiuzhi/2027-Securities-Internship) |
+| 机械 | [机械校招](https://github.com/jinliqiuzhi/2027-Mechanical-Campus) | — |
+| 电气自动化 | [电气自动化校招](https://github.com/jinliqiuzhi/2027-Electrical-Campus) | — |
+| 汽车 | [汽车校招](https://github.com/jinliqiuzhi/2027-Automotive-Campus) | — |
+| 生物医药 | [生物医药校招](https://github.com/jinliqiuzhi/2027-Biopharma-Campus) | — |
+| 技术项目管理 | [技术项目管理校招](https://github.com/jinliqiuzhi/2027-Project-Management-Campus) | — |
+| 人力资源 | [人力资源校招](https://github.com/jinliqiuzhi/2027-HR-Campus) | [人力资源实习](https://github.com/jinliqiuzhi/2027-HR-Internship) |
+| 行政 | [行政校招](https://github.com/jinliqiuzhi/2027-Admin-Campus) | [行政实习](https://github.com/jinliqiuzhi/2027-Admin-Internship) |
+| 法务 | [法务校招](https://github.com/jinliqiuzhi/2027-Legal-Campus) | — |
+| 金融银行保险 | [金融银行保险校招](https://github.com/jinliqiuzhi/2027-Finance-Campus) | [金融银行保险实习](https://github.com/jinliqiuzhi/2027-Finance-Internship) |
+| 设计 | — | [设计实习](https://github.com/jinliqiuzhi/2027-Design-Internship) |
+| 质量安全 | [质量安全校招](https://github.com/jinliqiuzhi/2027-Quality-Safety-Campus) | [质量安全实习](https://github.com/jinliqiuzhi/2027-Quality-Safety-Internship) |
+| 生产营运 | [生产营运校招](https://github.com/jinliqiuzhi/2027-Manufacturing-Ops-Campus) | — |
+| 化工 | [化工校招](https://github.com/jinliqiuzhi/2027-Chemical-Campus) | — |
+| 能源环保 | [能源环保校招](https://github.com/jinliqiuzhi/2027-Energy-Environment-Campus) | — |
+| 医疗临床 | [医疗临床校招](https://github.com/jinliqiuzhi/2027-Medical-Campus) | — |
+| 建筑工程 | [建筑工程校招](https://github.com/jinliqiuzhi/2027-Construction-Campus) | — |
+| 供应链物流 | [供应链物流校招](https://github.com/jinliqiuzhi/2027-Supply-Chain-Campus) | — |
+| 采购贸易 | [采购贸易校招](https://github.com/jinliqiuzhi/2027-Procurement-Trade-Campus) | — |
+| 教育培训 | [教育培训校招](https://github.com/jinliqiuzhi/2027-Education-Campus) | — |
+| 传媒影视直播 | [传媒影视直播校招](https://github.com/jinliqiuzhi/2027-Media-Campus) | [传媒影视直播实习](https://github.com/jinliqiuzhi/2027-Media-Internship) |
+| 咨询翻译法律 | [咨询翻译法律校招](https://github.com/jinliqiuzhi/2027-Consulting-Campus) | **本页** |
+| 零售餐饮服务 | [零售餐饮服务校招](https://github.com/jinliqiuzhi/2027-Service-Campus) | [零售餐饮服务实习](https://github.com/jinliqiuzhi/2027-Service-Internship) |
+| 全部方向 | [近 7 天新岗位汇总（校招/社招/实习）](https://github.com/jinliqiuzhi/2027-Jobs) | |
+
+## 目录
+
+- [咨询/调研](#咨询调研)（45）
+- [翻译](#翻译)（10）
+- [律师](#律师)（2）
+
+## 咨询/调研
+
+| 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
+|---|---|---|---|---|---|
+| 毕马威 | 26/27 Winter intern-Audit-ESG-Beijing | 北京 | 2026-12-17 | — | [投递](https://jinliqiuzhi.com/jobs/1214192.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94) |
+| Infineon | Strategy Analyst Intern | 上海 | 2026-12-17 | — | [投递](https://jinliqiuzhi.com/jobs/1213407.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94) |
+| 哔哩哔哩 | 商业化战略实习生 | 上海 | 2026-12-16 | — | [投递](https://jinliqiuzhi.com/jobs/1211604.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94) |
+| 亚信科技 | 业务分析咨询类实习生_智营事业部 | 武汉 | 2026-12-16 | — | [投递](https://jinliqiuzhi.com/jobs/1211964.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94) |
+| 网易云音乐 | 战略分析实习生 | 杭州 | 2026-12-16 | — | [投递](https://jinliqiuzhi.com/jobs/1212489.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94) |
+| 网易 | 战略分析实习生 | 杭州 | 2026-12-16 | — | [投递](https://jinliqiuzhi.com/jobs/1212479.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94) |
+| 中咨管理顾问 | 项目助理 | 北京 | 2026-12-16 | — | [投递](https://jinliqiuzhi.com/jobs/1211394.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94) |
+| 中咨管理顾问 | 管理咨询实习生（日常实习） | 北京 | 2026-12-16 | — | [投递](https://jinliqiuzhi.com/jobs/1211393.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94) |
+| 百度 | 战略规划实习（J107974） | 北京 | 2026-12-16 | — | [投递](https://jinliqiuzhi.com/jobs/1211183.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94) |
+| 滴滴 | 日常实习-商业分析实习生-网约车平台公司【MJ021039】 | 北京 | 2026-12-14 | — | [投递](https://jinliqiuzhi.com/jobs/1207689.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94) |
+| 百度 | 百度移动生态事业群战略规划部 战略分析实习（J107938） | 北京 | 2026-12-14 | — | [投递](https://jinliqiuzhi.com/jobs/1207395.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94) |
+| DEKRA | Intern - Engineer | 深圳 | 2026-12-14 | — | [投递](https://jinliqiuzhi.com/jobs/1207074.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94) |
+| 毕马威 | 26/27 Off-cycle intern-ADV-Transformation-Life Sciences-Beijing | 北京 | 2026-12-11 | — | [投递](https://jinliqiuzhi.com/jobs/1204724.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94) |
+| Allianz Insurance | 2027 Winter Internship Program - CEO Office Intern | — | 2026-12-10 | — | [投递](https://jinliqiuzhi.com/jobs/1202191.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94) |
+| 字节跳动 | 战略分析实习生 - TikTok Shop | 上海 | 2026-12-09 | — | [投递](https://jinliqiuzhi.com/jobs/1198900.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94) |
+| 百度 | 战略行研实习生（J107873） | 北京 | 2026-12-09 | — | [投递](https://jinliqiuzhi.com/jobs/1200051.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94) |
+| 百度 | 战略分析实习生（J107880） | 北京 | 2026-12-09 | — | [投递](https://jinliqiuzhi.com/jobs/1200048.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94) |
+| 快手 | 海外商业分析实习生-【海外】 | 北京 | 2026-12-08 | — | [投递](https://jinliqiuzhi.com/jobs/1198561.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94) |
+| 博世 | 创新与商业战略实习生-M | 上海 | 2026-12-08 | — | [投递](https://jinliqiuzhi.com/jobs/1197795.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94) |
+| 上海人工智能实验室 | 【实习】AI创新与政策实习生-战略研究中心 | 上海 | 2026-12-08 | — | [投递](https://jinliqiuzhi.com/jobs/1212329.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94) |
+| 百度 | 战略规划实习生（J107852） | 北京 | 2026-12-08 | — | [投递](https://jinliqiuzhi.com/jobs/1197941.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94) |
+| 滴滴 | 商业分析实习生-网约车平台公司-MJ020988 | 北京 | 2026-12-07 | — | [投递](https://jinliqiuzhi.com/jobs/1195653.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94) |
+| 亚信科技 | 行业分析师咨询类实习生_研究业务二部 | 北京 | 2026-12-07 | — | [投递](https://jinliqiuzhi.com/jobs/1195421.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94) |
+| 普华永道 | CD-Oracle Intern | 成都 | 2026-12-04 | — | [投递](https://jinliqiuzhi.com/jobs/1193216.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94) |
+| 致同 | 咨询实习生 | 上海、深圳 | 2026-12-04 | — | [投递](https://jinliqiuzhi.com/jobs/1210987.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94) |
+| 同济咨询 | 法务咨询实习生(J10946) | 上海 | 2026-12-03 | — | [投递](https://jinliqiuzhi.com/jobs/1191436.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94) |
+| 普华永道 | CD Salesforce - Intern | 成都 | 2026-12-02 | — | [投递](https://jinliqiuzhi.com/jobs/1189296.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94) |
+| 毕马威 | 26/27 Off-cycle intern-ADV-Technology-Technology Enablement-Shanghai | 上海 | 2026-12-02 | — | [投递](https://jinliqiuzhi.com/jobs/1187559.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94) |
+| 滴滴 | 日常实习-商业分析实习生-网约车【MJ020949】 | 北京 | 2026-12-02 | — | [投递](https://jinliqiuzhi.com/jobs/1189565.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94) |
+| 普华永道 | 咨询 - 网络安全、数据与技术风险咨询 - 冬季实习生 | 上海、广州、深圳 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1190249.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94) |
+| 普华永道 | 咨询 - 网络安全、数据与技术风险咨询 - 冬季实习生 | 上海、广州、深圳 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1189320.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94) |
+| 中国机电设备招标中心 | 产业链供应链实习生 | 北京 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1180282.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94) |
+| 哔哩哔哩 | AI战略实习生 | 上海 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1181494.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94) |
+| 上海人工智能实验室 | 【实习】区域国别研究实习生 | 上海 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1190487.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94) |
+| Boston Consulting Group | Consulting Internship, Europe Campus, Greater China | 上海、北京、深圳 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1187779.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94) |
+| 普华永道 | 咨询 - 战略运营咨询 - 冬季实习生 | 北京、上海、深圳 | 2026-11-30 | — | [投递](https://jinliqiuzhi.com/jobs/1190255.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94) |
+| 字节跳动 | 战略分析实习生 - TikTok Shop | 北京 | 2026-11-30 | — | [投递](https://jinliqiuzhi.com/jobs/1180440.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94) |
+| 上海人工智能实验室 | 【27届实习留用生】前沿技术战略研究（AI 能力评估与趋势预测方向）-战略研究中心 | 上海 | 2026-11-30 | — | [投递](https://jinliqiuzhi.com/jobs/1181553.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94) |
+| SGS中国 | 法规数据库英语翻译实习生 | 天津 | 2026-11-27 | — | [投递](https://jinliqiuzhi.com/jobs/1178438.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94) |
+| Boston Consulting Group | Consulting internship, Shanghai, Beijing, Shenzhen, Hong Kong, Taipei | — | 2026-11-27 | — | [投递](https://jinliqiuzhi.com/jobs/1177877.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94) |
+| 万豪 | Intern, Strategy & Planning | 上海 | 2026-11-25 | — | [投递](https://jinliqiuzhi.com/jobs/1170180.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94) |
+| Deloitte China | Project Intern - Strategy and Capital Investment - Merger &amp; Acquisition - Consulting - BJ | 北京 | 2026-11-24 | — | [投递](https://jinliqiuzhi.com/jobs/1166533.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94) |
+| 斐乐FILA | 狼爪-战略实习生 | 上海 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1166090.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94) |
+| 中国国际贸易促进委员会商业行业委员会 | 标准工作实习岗位 | 北京 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1163155.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94) |
+| 梅赛德斯-奔驰 | Intern_MB Mgt Consulting奔驰管理咨询实习生 | 北京 | 2026-11-22 | — | [投递](https://jinliqiuzhi.com/jobs/1162776.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94) |
+
+## 翻译
+
+| 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
+|---|---|---|---|---|---|
+| 字节跳动 | 翻译项目管理实习生 - TikTok Shop | 上海 | 2026-12-17 | — | [投递](https://jinliqiuzhi.com/jobs/1213325.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E7%BF%BB%E8%AF%91) |
+| 大众汽车自动变速器 | Dalian_Translation Intern_683010000286 | 大连 | 2026-12-14 | — | [投递](https://jinliqiuzhi.com/jobs/1207699.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E7%BF%BB%E8%AF%91) |
+| 掌阅科技 | 阿拉伯语翻译审校 | 北京 | 2026-12-11 | — | [投递](https://jinliqiuzhi.com/jobs/1204570.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E7%BF%BB%E8%AF%91) |
+| 掌阅科技 | 印尼语翻译审校 | 北京 | 2026-12-03 | — | [投递](https://jinliqiuzhi.com/jobs/1186626.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E7%BF%BB%E8%AF%91) |
+| 掌阅科技 | 韩语翻译审校 | 北京 | 2026-12-03 | — | [投递](https://jinliqiuzhi.com/jobs/1186627.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E7%BF%BB%E8%AF%91) |
+| 掌阅科技 | 日语翻译审校 | 北京 | 2026-12-03 | — | [投递](https://jinliqiuzhi.com/jobs/1186628.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E7%BF%BB%E8%AF%91) |
+| 掌阅科技 | 西语AI译后编辑 | 北京 | 2026-12-03 | — | [投递](https://jinliqiuzhi.com/jobs/1186631.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E7%BF%BB%E8%AF%91) |
+| 均胜电子 | 【Intern】韩语/日语实习生（研发方向） | — | 2026-12-02 | — | [投递](https://jinliqiuzhi.com/jobs/1187431.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E7%BF%BB%E8%AF%91) |
+| 英雄游戏 | 游戏本地化实习生（繁体中文）-杭州 | 杭州 | 2026-11-26 | — | [投递](https://jinliqiuzhi.com/jobs/1175910.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E7%BF%BB%E8%AF%91) |
+| 网易 | 海外本地化PM实习生 | 杭州 | 2026-11-25 | — | [投递](https://jinliqiuzhi.com/jobs/1170457.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E7%BF%BB%E8%AF%91) |
+
+## 律师
+
+| 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
+|---|---|---|---|---|---|
+| 北京植德律师事务所 | 反垄断与竞争法律实习生 | 北京 | 2026-12-11 | — | [投递](https://jinliqiuzhi.com/jobs/1205852.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E5%BE%8B%E5%B8%88) |
+| 北京植德律师事务所 | 项目实习生 | 青岛 | 2026-12-04 | — | [投递](https://jinliqiuzhi.com/jobs/1193474.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E5%BE%8B%E5%B8%88) |
+
+## 说明
+
+- 岗位来自企业官网和官方招聘系统公开发布的信息，只列在招岗位。投递以企业官网为准。
+- 每天北京时间 9 点左右更新，超过 30 天或已停招的岗位会移出。
+- 岗位信息有误、需要下架，请提 Issue。
