@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-18",
-  "from": "2026-11-19",
+  "updated": "2026-12-19",
+  "from": "2026-11-20",
   "jobs": [
     {
       "id": 1214192,
@@ -60,7 +60,7 @@
       ],
       "posted_at": "2026-12-17T09:38:05",
       "first_seen_at": "2026-12-17T19:49:40.037821",
-      "last_seen_at": "2026-12-17T19:50:16.309602"
+      "last_seen_at": "2026-12-18T19:51:56.443035"
     },
     {
       "id": 1213325,
@@ -115,7 +115,7 @@
       ],
       "posted_at": "2026-12-17T01:36:43.666000",
       "first_seen_at": "2026-12-17T19:11:01.081552",
-      "last_seen_at": "2026-12-17T20:35:25.273090"
+      "last_seen_at": "2026-12-18T19:14:44.660808"
     },
     {
       "id": 1213407,
@@ -171,7 +171,7 @@
       ],
       "posted_at": "2026-12-16T21:40:40",
       "first_seen_at": "2026-12-17T19:11:55.056934",
-      "last_seen_at": "2026-12-17T19:15:37.435372"
+      "last_seen_at": "2026-12-18T19:55:47.890079"
     },
     {
       "id": 1211604,
@@ -226,7 +226,7 @@
       ],
       "posted_at": "2026-12-16T04:17:35",
       "first_seen_at": "2026-12-16T19:35:15.046577",
-      "last_seen_at": "2026-12-17T19:36:21.263993"
+      "last_seen_at": "2026-12-18T20:28:45.790455"
     },
     {
       "id": 1211964,
@@ -283,7 +283,7 @@
       ],
       "posted_at": "2026-12-16T02:20:01",
       "first_seen_at": "2026-12-16T20:09:35.475194",
-      "last_seen_at": "2026-12-17T19:30:21.047604"
+      "last_seen_at": "2026-12-18T19:31:17.634069"
     },
     {
       "id": 1212489,
@@ -341,7 +341,7 @@
       ],
       "posted_at": "2026-12-15T18:26:56",
       "first_seen_at": "2026-12-16T20:54:20.694102",
-      "last_seen_at": "2026-12-17T20:49:14.864790"
+      "last_seen_at": "2026-12-18T20:56:23.898974"
     },
     {
       "id": 1212479,
@@ -398,7 +398,7 @@
       ],
       "posted_at": "2026-12-15T18:26:56",
       "first_seen_at": "2026-12-16T20:53:15.235281",
-      "last_seen_at": "2026-12-17T19:41:14.230131"
+      "last_seen_at": "2026-12-18T21:02:23.998008"
     },
     {
       "id": 1211394,
@@ -454,7 +454,7 @@
       ],
       "posted_at": "2026-12-15T16:00:00",
       "first_seen_at": "2026-12-16T19:19:28.464261",
-      "last_seen_at": "2026-12-17T19:19:22.992252"
+      "last_seen_at": "2026-12-18T19:19:33.233823"
     },
     {
       "id": 1211393,
@@ -513,7 +513,7 @@
       ],
       "posted_at": "2026-12-15T16:00:00",
       "first_seen_at": "2026-12-16T19:19:28.464261",
-      "last_seen_at": "2026-12-17T19:19:22.992252"
+      "last_seen_at": "2026-12-18T19:19:33.233823"
     },
     {
       "id": 1211183,
@@ -580,7 +580,7 @@
       ],
       "posted_at": "2026-12-15T16:00:00",
       "first_seen_at": "2026-12-16T19:05:07.887108",
-      "last_seen_at": "2026-12-17T19:32:20.928280"
+      "last_seen_at": "2026-12-18T20:26:35.755973"
     },
     {
       "id": 1207689,
@@ -635,7 +635,7 @@
       "skills": [],
       "posted_at": "2026-12-14T09:28:49",
       "first_seen_at": "2026-12-14T20:58:36.327268",
-      "last_seen_at": "2026-12-17T19:33:15.384698"
+      "last_seen_at": "2026-12-18T20:42:23.450034"
     },
     {
       "id": 1207699,
@@ -693,7 +693,7 @@
       ],
       "posted_at": "2026-12-14T03:02:47",
       "first_seen_at": "2026-12-14T21:00:28.028542",
-      "last_seen_at": "2026-12-17T20:57:01.776147"
+      "last_seen_at": "2026-12-18T21:02:37.472920"
     },
     {
       "id": 1207395,
@@ -749,72 +749,7 @@
       ],
       "posted_at": "2026-12-13T16:00:00",
       "first_seen_at": "2026-12-14T20:28:53.027173",
-      "last_seen_at": "2026-12-17T19:32:20.928280"
-    },
-    {
-      "id": 1207074,
-      "title": "Intern - Engineer",
-      "company": "DEKRA",
-      "brand": "DEKRA",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3JV8Qr2lOGJt3o2ZGn2qKjRS.png",
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://careers.dekra.com/job/Shenzhen-Office-Intern-Engineer/1380863455",
-      "status": "open",
-      "cities": [
-        "深圳"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "深圳"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "咨询/翻译/法律",
-      "subcategory": "咨询/调研",
-      "category_l3": "IT咨询顾问",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "专业服务"
-      ],
-      "majors": [
-        "工学"
-      ],
-      "graduation_requirement": "Relevant project, internship, or work experience in at least one of the following: AI technology, software development, information security, data governance, or compliance research (outstanding recent graduates are welcome to apply).",
-      "major_requirement": "Bachelor's degree or above in artificial intelligence, computer science, software engineering, information security, data science, law, or another relevant discipline.",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "AI technologies",
-        "software development",
-        "information security",
-        "data governance",
-        "compliance research",
-        "machine learning",
-        "large language models (LLMs)",
-        "AI system development, testing, or evaluation processes",
-        "English reading and writing skills",
-        "basic English communication",
-        "analytical thinking",
-        "writing skills",
-        "communication, coordination, and teamwork skills"
-      ],
-      "posted_at": "2026-12-13T16:00:00",
-      "first_seen_at": "2026-12-14T19:52:39.904684",
-      "last_seen_at": "2026-12-17T20:03:39.522501"
+      "last_seen_at": "2026-12-18T20:26:35.755973"
     },
     {
       "id": 1205852,
@@ -872,7 +807,7 @@
       ],
       "posted_at": "2026-12-11T06:35:21",
       "first_seen_at": "2026-12-12T04:54:58.358683",
-      "last_seen_at": "2026-12-17T22:04:39.958853"
+      "last_seen_at": "2026-12-18T22:14:51.605132"
     },
     {
       "id": 1204724,
@@ -934,7 +869,7 @@
       ],
       "posted_at": "2026-12-11T06:25:54",
       "first_seen_at": "2026-12-11T20:22:48.057916",
-      "last_seen_at": "2026-12-17T19:49:40.037821"
+      "last_seen_at": "2026-12-18T19:51:56.443035"
     },
     {
       "id": 1204570,
@@ -987,7 +922,7 @@
       ],
       "posted_at": "2026-12-10T21:54:14.934000",
       "first_seen_at": "2026-12-11T19:55:30.608773",
-      "last_seen_at": "2026-12-17T19:36:21.486285"
+      "last_seen_at": "2026-12-18T19:38:56.859380"
     },
     {
       "id": 1202191,
@@ -1030,7 +965,7 @@
       ],
       "posted_at": "2026-12-09T21:36:55",
       "first_seen_at": "2026-12-10T20:06:11.917647",
-      "last_seen_at": "2026-12-17T20:34:12.383900"
+      "last_seen_at": "2026-12-18T20:08:23.866585"
     },
     {
       "id": 1198900,
@@ -1088,7 +1023,7 @@
       ],
       "posted_at": "2026-12-08T19:25:55.473000",
       "first_seen_at": "2026-12-09T19:07:03.471708",
-      "last_seen_at": "2026-12-17T19:11:01.081552"
+      "last_seen_at": "2026-12-18T19:14:44.660808"
     },
     {
       "id": 1200051,
@@ -1144,7 +1079,7 @@
       ],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-09T20:15:57.880960",
-      "last_seen_at": "2026-12-17T19:32:20.928280"
+      "last_seen_at": "2026-12-18T20:26:35.755973"
     },
     {
       "id": 1200048,
@@ -1199,7 +1134,7 @@
       ],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-09T20:15:57.880960",
-      "last_seen_at": "2026-12-17T19:32:20.928280"
+      "last_seen_at": "2026-12-18T20:26:35.755973"
     },
     {
       "id": 1198561,
@@ -1258,7 +1193,7 @@
       ],
       "posted_at": "2026-12-08T02:57:06",
       "first_seen_at": "2026-12-08T21:10:51.430924",
-      "last_seen_at": "2026-12-17T19:35:14.967514"
+      "last_seen_at": "2026-12-18T21:00:23.718690"
     },
     {
       "id": 1197795,
@@ -1321,7 +1256,7 @@
       ],
       "posted_at": "2026-12-08T01:41:43",
       "first_seen_at": "2026-12-08T20:19:54.968783",
-      "last_seen_at": "2026-12-17T21:15:03.565150"
+      "last_seen_at": "2026-12-18T21:22:01.017928"
     },
     {
       "id": 1212329,
@@ -1376,7 +1311,7 @@
       ],
       "posted_at": "2026-12-07T16:00:00",
       "first_seen_at": "2026-12-16T20:38:43.621994",
-      "last_seen_at": "2026-12-17T21:00:22.606631"
+      "last_seen_at": "2026-12-18T20:43:15.138854"
     },
     {
       "id": 1197941,
@@ -1432,7 +1367,7 @@
       ],
       "posted_at": "2026-12-07T16:00:00",
       "first_seen_at": "2026-12-08T20:24:59.747513",
-      "last_seen_at": "2026-12-17T19:32:20.928280"
+      "last_seen_at": "2026-12-18T20:26:35.755973"
     },
     {
       "id": 1195653,
@@ -1487,7 +1422,7 @@
       ],
       "posted_at": "2026-12-07T10:04:15",
       "first_seen_at": "2026-12-07T20:43:51.541776",
-      "last_seen_at": "2026-12-17T19:33:15.384698"
+      "last_seen_at": "2026-12-18T20:42:23.450034"
     },
     {
       "id": 1195421,
@@ -1540,7 +1475,7 @@
       ],
       "posted_at": "2026-12-06T22:29:47",
       "first_seen_at": "2026-12-07T20:18:56.807134",
-      "last_seen_at": "2026-12-17T19:30:21.047604"
+      "last_seen_at": "2026-12-18T19:31:17.634069"
     },
     {
       "id": 1193474,
@@ -1595,7 +1530,7 @@
       ],
       "posted_at": "2026-12-04T13:11:35",
       "first_seen_at": "2026-12-04T21:34:46.435709",
-      "last_seen_at": "2026-12-17T22:04:39.958853"
+      "last_seen_at": "2026-12-18T22:14:51.605132"
     },
     {
       "id": 1193216,
@@ -1652,7 +1587,7 @@
       ],
       "posted_at": "2026-12-04T02:29:57",
       "first_seen_at": "2026-12-04T21:02:04.487041",
-      "last_seen_at": "2026-12-17T20:00:31.273083"
+      "last_seen_at": "2026-12-18T20:03:02.327588"
     },
     {
       "id": 1210987,
@@ -1780,7 +1715,7 @@
       ],
       "posted_at": "2026-12-03T01:34:34",
       "first_seen_at": "2026-12-03T19:51:54.169851",
-      "last_seen_at": "2026-12-17T22:14:34.084707"
+      "last_seen_at": "2026-12-18T22:23:04.925235"
     },
     {
       "id": 1186626,
@@ -1834,7 +1769,7 @@
       ],
       "posted_at": "2026-12-03T00:22:30.131000",
       "first_seen_at": "2026-12-03T16:55:50.735236",
-      "last_seen_at": "2026-12-17T19:36:21.486285"
+      "last_seen_at": "2026-12-18T19:38:56.859380"
     },
     {
       "id": 1186627,
@@ -1890,7 +1825,7 @@
       ],
       "posted_at": "2026-12-03T00:17:55.598000",
       "first_seen_at": "2026-12-03T16:55:50.735236",
-      "last_seen_at": "2026-12-17T19:36:21.486285"
+      "last_seen_at": "2026-12-18T19:38:56.859380"
     },
     {
       "id": 1186628,
@@ -1947,7 +1882,7 @@
       ],
       "posted_at": "2026-12-03T00:12:43.696000",
       "first_seen_at": "2026-12-03T16:55:50.735236",
-      "last_seen_at": "2026-12-17T19:36:21.486285"
+      "last_seen_at": "2026-12-18T19:38:56.859380"
     },
     {
       "id": 1186631,
@@ -2001,7 +1936,7 @@
       ],
       "posted_at": "2026-12-03T00:07:11.382000",
       "first_seen_at": "2026-12-03T16:55:50.735236",
-      "last_seen_at": "2026-12-17T19:36:21.486285"
+      "last_seen_at": "2026-12-18T19:38:56.859380"
     },
     {
       "id": 1189296,
@@ -2057,7 +1992,7 @@
       ],
       "posted_at": "2026-12-02T09:21:43",
       "first_seen_at": "2026-12-03T18:08:43.983403",
-      "last_seen_at": "2026-12-17T20:00:31.273083"
+      "last_seen_at": "2026-12-18T20:03:02.327588"
     },
     {
       "id": 1187431,
@@ -2106,7 +2041,7 @@
       ],
       "posted_at": "2026-12-02T08:13:14",
       "first_seen_at": "2026-12-03T17:35:27.370293",
-      "last_seen_at": "2026-12-17T19:43:23.189964"
+      "last_seen_at": "2026-12-18T19:45:37.129698"
     },
     {
       "id": 1187559,
@@ -2164,7 +2099,7 @@
       ],
       "posted_at": "2026-12-02T03:00:00",
       "first_seen_at": "2026-12-03T17:41:28.653518",
-      "last_seen_at": "2026-12-17T19:49:40.037821"
+      "last_seen_at": "2026-12-18T19:51:56.443035"
     },
     {
       "id": 1189565,
@@ -2218,7 +2153,7 @@
       ],
       "posted_at": "2026-12-02T02:31:25",
       "first_seen_at": "2026-12-03T18:15:58.957010",
-      "last_seen_at": "2026-12-17T19:33:15.384698"
+      "last_seen_at": "2026-12-18T20:42:23.450034"
     },
     {
       "id": 1190249,
@@ -2289,7 +2224,7 @@
       ],
       "posted_at": "2026-12-01T07:04:14",
       "first_seen_at": "2026-12-03T18:44:44.053542",
-      "last_seen_at": "2026-12-17T20:35:42.068566"
+      "last_seen_at": "2026-12-18T20:35:42.328817"
     },
     {
       "id": 1189320,
@@ -2360,7 +2295,7 @@
       ],
       "posted_at": "2026-12-01T07:04:14",
       "first_seen_at": "2026-12-03T18:09:04.288904",
-      "last_seen_at": "2026-12-17T20:00:49.280463"
+      "last_seen_at": "2026-12-18T20:03:27.214878"
     },
     {
       "id": 1180282,
@@ -2414,7 +2349,7 @@
       ],
       "posted_at": "2026-11-30T17:37:34",
       "first_seen_at": "2026-11-30T19:00:18.136778",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1181494,
@@ -2471,7 +2406,7 @@
       ],
       "posted_at": "2026-11-30T16:46:43",
       "first_seen_at": "2026-11-30T19:28:59.149768",
-      "last_seen_at": "2026-12-17T19:36:21.263993"
+      "last_seen_at": "2026-12-18T20:28:45.790455"
     },
     {
       "id": 1190487,
@@ -2537,7 +2472,7 @@
       ],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-03T18:49:59.200194",
-      "last_seen_at": "2026-12-17T21:00:22.606631"
+      "last_seen_at": "2026-12-18T20:43:15.138854"
     },
     {
       "id": 1187779,
@@ -2614,7 +2549,7 @@
       ],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-03T17:49:44.029665",
-      "last_seen_at": "2026-12-17T20:45:25.590863"
+      "last_seen_at": "2026-12-18T20:19:31.441218"
     },
     {
       "id": 1190255,
@@ -2680,7 +2615,7 @@
       ],
       "posted_at": "2026-11-30T08:19:32",
       "first_seen_at": "2026-12-03T18:44:44.053542",
-      "last_seen_at": "2026-12-17T20:35:42.068566"
+      "last_seen_at": "2026-12-18T20:35:42.328817"
     },
     {
       "id": 1180440,
@@ -2740,7 +2675,7 @@
       ],
       "posted_at": "2026-11-30T03:13:43.664000",
       "first_seen_at": "2026-11-30T19:00:18.141420",
-      "last_seen_at": "2026-12-17T19:11:01.081552"
+      "last_seen_at": "2026-12-18T19:14:44.660808"
     },
     {
       "id": 1181553,
@@ -2799,7 +2734,7 @@
       ],
       "posted_at": "2026-11-30T00:00:00",
       "first_seen_at": "2026-11-30T19:32:36.566692",
-      "last_seen_at": "2026-12-17T21:00:22.606631"
+      "last_seen_at": "2026-12-18T20:43:15.138854"
     },
     {
       "id": 1178438,
@@ -2854,7 +2789,7 @@
       ],
       "posted_at": "2026-11-27T11:03:15",
       "first_seen_at": "2026-11-27T20:54:27.450440",
-      "last_seen_at": "2026-12-17T20:26:47.588434"
+      "last_seen_at": "2026-12-18T20:30:29.957844"
     },
     {
       "id": 1177877,
@@ -2902,7 +2837,7 @@
       ],
       "posted_at": "2026-11-27T00:00:00",
       "first_seen_at": "2026-11-27T20:15:52.696158",
-      "last_seen_at": "2026-12-17T20:45:25.590863"
+      "last_seen_at": "2026-12-18T20:19:31.441218"
     },
     {
       "id": 1175910,
@@ -2963,7 +2898,7 @@
       ],
       "posted_at": "2026-11-26T01:30:50.286000",
       "first_seen_at": "2026-11-26T21:39:51.652971",
-      "last_seen_at": "2026-12-17T19:11:11.184074"
+      "last_seen_at": "2026-12-18T19:13:16.638486"
     },
     {
       "id": 1170180,
@@ -3017,7 +2952,7 @@
       ],
       "posted_at": "2026-11-25T11:41:03",
       "first_seen_at": "2026-11-25T19:00:17.248059",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1170457,
@@ -3074,7 +3009,7 @@
       ],
       "posted_at": "2026-11-25T03:17:58",
       "first_seen_at": "2026-11-25T19:03:26.620491",
-      "last_seen_at": "2026-12-17T19:41:14.230131"
+      "last_seen_at": "2026-12-18T21:02:23.998008"
     },
     {
       "id": 1166533,
@@ -3183,7 +3118,7 @@
       ],
       "posted_at": "2026-11-23T11:24:45",
       "first_seen_at": "2026-11-23T22:03:31.369266",
-      "last_seen_at": "2026-12-17T19:07:17.393349"
+      "last_seen_at": "2026-12-18T19:07:06.278024"
     },
     {
       "id": 1163155,
@@ -3245,60 +3180,7 @@
       ],
       "posted_at": "2026-11-23T00:00:00",
       "first_seen_at": "2026-11-23T19:00:18.922099",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
-    },
-    {
-      "id": 1162776,
-      "title": "Intern_MB Mgt Consulting奔驰管理咨询实习生",
-      "company": "梅赛德斯-奔驰",
-      "brand": "梅赛德斯-奔驰",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/lzjA82HyWam2s7MpZ1Uqy5h.ico",
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://career.mercedes-benz.com.cn/job-detail-new/223410/c",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "咨询/翻译/法律",
-      "subcategory": "咨询/调研",
-      "category_l3": "企业管理咨询",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "-1",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "PowerPoint",
-        "Excel",
-        "written and spoken English"
-      ],
-      "posted_at": "2026-11-22T00:00:00",
-      "first_seen_at": "2026-11-22T19:49:02.620580",
-      "last_seen_at": "2026-12-17T20:56:20.759714"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     }
   ]
 }
