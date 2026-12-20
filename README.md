@@ -1,8 +1,8 @@
 # 2027 咨询翻译法律实习岗位清单（每日更新）
 
-最近 30 天企业官网新发布的咨询翻译法律方向的实习岗位（含管理咨询、调研分析、翻译与律师岗位），共 55 个，每天自动更新。
+最近 30 天企业官网新发布的咨询翻译法律方向的实习岗位（含管理咨询、调研分析、翻译与律师岗位），共 54 个，每天自动更新。
 
-最近更新：2026-12-19（北京时间）
+最近更新：2026-12-20（北京时间）
 
 > 一份简历批量投递这些岗位：[锦鲤求职 AI 自动网申](https://jinliqiuzhi.com/auto-apply.html?utm_source=github&utm_medium=readme_cta&utm_campaign=2027_consulting_internship)，AI 帮你在企业官网填表，登录、验证码和最终提交由你本人确认。
 
@@ -50,7 +50,7 @@
 
 ## 目录
 
-- [咨询/调研](#咨询调研)（43）
+- [咨询/调研](#咨询调研)（42）
 - [翻译](#翻译)（10）
 - [律师](#律师)（2）
 
@@ -100,7 +100,6 @@
 | 万豪 | Intern, Strategy & Planning | 上海 | 2026-11-25 | — | [投递](https://jinliqiuzhi.com/jobs/1170180.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94) |
 | Deloitte China | Project Intern - Strategy and Capital Investment - Merger &amp; Acquisition - Consulting - BJ | 北京 | 2026-11-24 | — | [投递](https://jinliqiuzhi.com/jobs/1166533.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94) |
 | 斐乐FILA | 狼爪-战略实习生 | 上海 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1166090.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94) |
-| 中国国际贸易促进委员会商业行业委员会 | 标准工作实习岗位 | 北京 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1163155.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94) |
 
 ## 翻译
 
