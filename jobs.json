@@ -1,7 +1,305 @@
 {
-  "updated": "2026-12-21",
-  "from": "2026-11-22",
+  "updated": "2026-12-22",
+  "from": "2026-11-23",
   "jobs": [
+    {
+      "id": 1218414,
+      "title": "越南语语音数据与视频译制评测实习生",
+      "company": "哔哩哔哩",
+      "brand": "哔哩哔哩",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4qYxCi2zMBQd2BNVnt48jDJi.png",
+      "company_tags": [
+        "internet",
+        "listed"
+      ],
+      "url": "https://jobs.bilibili.com/campus/positions/31815",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "咨询/翻译/法律",
+      "subcategory": "翻译",
+      "category_l3": "其他语种翻译",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "越南语"
+      ],
+      "graduation_requirement": "越南语相关专业在校本科生或研究生，或具备同等越南语能力，听说读写能力优秀，能够独立理解和分析越南语原生音视频内容。",
+      "major_requirement": "越南语相关专业在校本科生或研究生，或具备同等越南语能力，听说读写能力优秀，能够独立理解和分析越南语原生音视频内容。",
+      "major_status": "required",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "越南语能力",
+        "听说读写能力",
+        "独立理解和分析越南语原生音视频内容",
+        "标准越南语基础",
+        "越南语发音、声调、口语表达及语言自然度",
+        "越南北部、中部、南部的口音及语言表达差异",
+        "自主研究和音频对比识别主要地域口音的能力",
+        "问题分析及归纳总结能力",
+        "资料检索、原生内容研究和案例对比"
+      ],
+      "posted_at": "2026-12-21T12:03:25",
+      "first_seen_at": "2026-12-21T20:20:23.648980",
+      "last_seen_at": "2026-12-21T20:21:48.427073"
+    },
+    {
+      "id": 1219431,
+      "title": "ESG研究实习生(J25681)",
+      "company": "药明康德",
+      "brand": "药明康德",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Yma5C2wdMJ42glRJ43dLoUs.ico",
+      "company_tags": [
+        "foreign",
+        "listed"
+      ],
+      "url": "https://wuxiapptec.zhiye.com/intern/detail?jobAdId=9df16a32-6a0d-41b9-a206-604687a16564",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "intern",
+      "category": "咨询/翻译/法律",
+      "subcategory": "咨询/调研",
+      "category_l3": "企业管理咨询",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "金融学类",
+        "环境科学与工程类",
+        "管理科学与工程类"
+      ],
+      "graduation_requirement": "在校研究生，环境、可持续发展、管理、金融、公共政策、新闻/外语等方向皆可；",
+      "major_requirement": "在校研究生，环境、可持续发展、管理、金融、公共政策、新闻/外语等方向皆可；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "AI 工具（如对话式大模型、检索与文档处理工具）",
+        "资料搜集、初稿生成与比对",
+        "AI 输出必须人工溯源核验",
+        "中英文读写",
+        "英文年报与评级方法论文档阅读",
+        "结构化与表格处理能力（Excel / Word）"
+      ],
+      "posted_at": "2026-12-21T08:53:13",
+      "first_seen_at": "2026-12-21T22:30:22.993222",
+      "last_seen_at": "2026-12-21T22:31:41.712882"
+    },
+    {
+      "id": 1218591,
+      "title": "日常实习-战略分析实习生-国际化【MJ016348】",
+      "company": "滴滴",
+      "brand": "滴滴",
+      "company_logo_url": "https://apply-bucket-prod.jinliqiuzhi.com/company-logos/c948f3e8c878fb3505d4327b1b32342641a20015e96ff70437b3921930031ad1.ico",
+      "company_tags": [
+        "internet",
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/social-recruitment/didiglobal/6222#/job/0c7b32b9-52b6-445e-9578-0309350351f9",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "咨询/翻译/法律",
+      "subcategory": "咨询/调研",
+      "category_l3": "战略咨询",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "管理学"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "Master’s degree or Bachelor’s degree in Business, Economics, Statistics / Data Science, Computer Science, or a related discipline",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "business acumen",
+        "PowerPoint",
+        "Word",
+        "analytical skills",
+        "data acumen",
+        "English",
+        "Mandarin"
+      ],
+      "posted_at": "2026-12-21T08:21:39",
+      "first_seen_at": "2026-12-21T20:40:41.637547",
+      "last_seen_at": "2026-12-21T20:51:35.348767"
+    },
+    {
+      "id": 1218523,
+      "title": "ESG实习生",
+      "company": "SGS中国",
+      "brand": "SGS中国",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/29p4nEDW6sv4bvnLhoJ81N.png",
+      "company_tags": [],
+      "url": "https://app.mokahr.com/social-recruitment/sgs/74103#/job/fd412af7-5dc6-47c8-8678-b0f34f9de239",
+      "status": "open",
+      "cities": [
+        "广州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "广州"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "咨询/翻译/法律",
+      "subcategory": "咨询/调研",
+      "category_l3": "企业管理咨询",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "专业服务"
+      ],
+      "majors": [
+        "经济学",
+        "金融学类",
+        "社会学",
+        "环境科学",
+        "管理学"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "本科及以上学历，环境科学、社会学、公共政策、管理学、金融、经济学或相关专业，有复合研究领域、有ESG相关项目经验或可持续发展类比赛经历者优先；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "主流披露框架",
+        "国内外相关政策趋势",
+        "英语读写能力",
+        "Office办公软件",
+        "PPT制作",
+        "Word文档排版",
+        "数据处理能力",
+        "Excel",
+        "数据整理、分析和可视化"
+      ],
+      "posted_at": "2026-12-21T01:04:42",
+      "first_seen_at": "2026-12-21T20:35:37.179764",
+      "last_seen_at": "2026-12-21T20:37:46.777538"
+    },
+    {
+      "id": 1218478,
+      "title": "Intern_Biz Analysis&Digital Enblmt/业务分析与数字化赋能实习生",
+      "company": "梅赛德斯-奔驰",
+      "brand": "梅赛德斯-奔驰",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/lzjA82HyWam2s7MpZ1Uqy5h.ico",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://career.mercedes-benz.com.cn/job-detail-new/225677/c",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "咨询/翻译/法律",
+      "subcategory": "咨询/调研",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": "Major: Open to social sciences, business, economics, data-related and technical disciplines",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "-1",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "GenAI tool experience with examples of completed work",
+        "analytical thinking",
+        "numerical reasoning",
+        "structure ambiguous business problems",
+        "PowerPoint storytelling",
+        "Chinese/English written communication skills",
+        "validate AI output against reliable sources",
+        "Chinese: Proficient",
+        "English: Conversational"
+      ],
+      "posted_at": "2026-12-20T16:00:00",
+      "first_seen_at": "2026-12-21T20:29:11.364631",
+      "last_seen_at": "2026-12-21T20:33:53.883311"
+    },
     {
       "id": 1217178,
       "title": "Intern_Innovation Ops Asst创新项目与运营助理实习生(大兴)",
@@ -62,7 +360,7 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-20T21:12:24.201819",
-      "last_seen_at": "2026-12-20T21:15:33.312151"
+      "last_seen_at": "2026-12-21T20:29:11.364631"
     },
     {
       "id": 1214192,
@@ -122,14 +420,14 @@
       ],
       "posted_at": "2026-12-17T09:38:05",
       "first_seen_at": "2026-12-17T19:49:40.037821",
-      "last_seen_at": "2026-12-20T20:46:29.396658"
+      "last_seen_at": "2026-12-21T19:51:39.975990"
     },
     {
       "id": 1213325,
       "title": "翻译项目管理实习生 - TikTok Shop",
       "company": "字节跳动",
       "brand": "字节跳动",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4DiWEy4C2xx52vsNXM2llCPW.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/33YlcY3exEpJ1aK8WQ2pkJdd.png",
       "company_tags": [
         "internet",
         "unicorn"
@@ -177,7 +475,7 @@
       ],
       "posted_at": "2026-12-17T01:36:43.666000",
       "first_seen_at": "2026-12-17T19:11:01.081552",
-      "last_seen_at": "2026-12-20T19:14:35.795987"
+      "last_seen_at": "2026-12-21T19:10:16.289244"
     },
     {
       "id": 1213407,
@@ -233,7 +531,7 @@
       ],
       "posted_at": "2026-12-16T21:40:40",
       "first_seen_at": "2026-12-17T19:11:55.056934",
-      "last_seen_at": "2026-12-20T19:11:50.033837"
+      "last_seen_at": "2026-12-21T19:39:57.411406"
     },
     {
       "id": 1211604,
@@ -288,7 +586,7 @@
       ],
       "posted_at": "2026-12-16T04:17:35",
       "first_seen_at": "2026-12-16T19:35:15.046577",
-      "last_seen_at": "2026-12-20T19:54:54.669016"
+      "last_seen_at": "2026-12-21T20:20:23.648980"
     },
     {
       "id": 1211964,
@@ -345,7 +643,7 @@
       ],
       "posted_at": "2026-12-16T02:20:01",
       "first_seen_at": "2026-12-16T20:09:35.475194",
-      "last_seen_at": "2026-12-20T19:32:24.293048"
+      "last_seen_at": "2026-12-21T20:03:04.133306"
     },
     {
       "id": 1212489,
@@ -403,7 +701,7 @@
       ],
       "posted_at": "2026-12-15T18:26:56",
       "first_seen_at": "2026-12-16T20:54:20.694102",
-      "last_seen_at": "2026-12-20T21:06:24.140302"
+      "last_seen_at": "2026-12-21T19:11:07.831970"
     },
     {
       "id": 1212479,
@@ -460,14 +758,14 @@
       ],
       "posted_at": "2026-12-15T18:26:56",
       "first_seen_at": "2026-12-16T20:53:15.235281",
-      "last_seen_at": "2026-12-20T19:25:18.091700"
+      "last_seen_at": "2026-12-21T21:02:23.740994"
     },
     {
       "id": 1211394,
       "title": "项目助理",
       "company": "中咨管理顾问有限责任公司",
       "brand": "中咨管理顾问",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/VVQqn3su8wE2oaamK1W8vl8.png",
       "company_tags": [
         "listed"
       ],
@@ -516,14 +814,14 @@
       ],
       "posted_at": "2026-12-15T16:00:00",
       "first_seen_at": "2026-12-16T19:19:28.464261",
-      "last_seen_at": "2026-12-20T19:19:32.959635"
+      "last_seen_at": "2026-12-21T19:19:40.928312"
     },
     {
       "id": 1211393,
       "title": "管理咨询实习生（日常实习）",
       "company": "中咨管理顾问有限责任公司",
       "brand": "中咨管理顾问",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/VVQqn3su8wE2oaamK1W8vl8.png",
       "company_tags": [
         "listed"
       ],
@@ -575,7 +873,7 @@
       ],
       "posted_at": "2026-12-15T16:00:00",
       "first_seen_at": "2026-12-16T19:19:28.464261",
-      "last_seen_at": "2026-12-20T19:19:32.959635"
+      "last_seen_at": "2026-12-21T19:19:40.928312"
     },
     {
       "id": 1211183,
@@ -642,7 +940,7 @@
       ],
       "posted_at": "2026-12-15T16:00:00",
       "first_seen_at": "2026-12-16T19:05:07.887108",
-      "last_seen_at": "2026-12-20T19:46:54.696004"
+      "last_seen_at": "2026-12-21T20:14:58.562681"
     },
     {
       "id": 1207689,
@@ -697,7 +995,7 @@
       "skills": [],
       "posted_at": "2026-12-14T09:28:49",
       "first_seen_at": "2026-12-14T20:58:36.327268",
-      "last_seen_at": "2026-12-20T20:50:23.350657"
+      "last_seen_at": "2026-12-21T20:40:41.637547"
     },
     {
       "id": 1207699,
@@ -755,7 +1053,7 @@
       ],
       "posted_at": "2026-12-14T03:02:47",
       "first_seen_at": "2026-12-14T21:00:28.028542",
-      "last_seen_at": "2026-12-20T23:44:21.863793"
+      "last_seen_at": "2026-12-21T21:05:13.376455"
     },
     {
       "id": 1207395,
@@ -811,7 +1109,7 @@
       ],
       "posted_at": "2026-12-13T16:00:00",
       "first_seen_at": "2026-12-14T20:28:53.027173",
-      "last_seen_at": "2026-12-20T19:46:54.696004"
+      "last_seen_at": "2026-12-21T20:14:58.562681"
     },
     {
       "id": 1205852,
@@ -869,7 +1167,7 @@
       ],
       "posted_at": "2026-12-11T06:35:21",
       "first_seen_at": "2026-12-12T04:54:58.358683",
-      "last_seen_at": "2026-12-20T22:12:53.288001"
+      "last_seen_at": "2026-12-21T22:15:20.476594"
     },
     {
       "id": 1204724,
@@ -931,7 +1229,7 @@
       ],
       "posted_at": "2026-12-11T06:25:54",
       "first_seen_at": "2026-12-11T20:22:48.057916",
-      "last_seen_at": "2026-12-20T20:46:29.396658"
+      "last_seen_at": "2026-12-21T19:51:39.975990"
     },
     {
       "id": 1204570,
@@ -984,57 +1282,14 @@
       ],
       "posted_at": "2026-12-10T21:54:14.934000",
       "first_seen_at": "2026-12-11T19:55:30.608773",
-      "last_seen_at": "2026-12-20T19:36:55.076154"
-    },
-    {
-      "id": 1202191,
-      "title": "2027 Winter Internship Program - CEO Office Intern",
-      "company": "Allianz Insurance",
-      "brand": "Allianz Insurance",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/JV7gZVIflVJLCdy3iJw2p.ico",
-      "company_tags": [],
-      "url": "https://careers.allianz.com/global/en/job/AISAIPGB111592EXTERNALENGLOBAL/2027-Winter-Internship-Program-CEO-Office-Intern",
-      "status": "open",
-      "cities": [],
-      "locations": [],
-      "recruit_type": "intern",
-      "category": "咨询/翻译/法律",
-      "subcategory": "咨询/调研",
-      "category_l3": "战略咨询",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "金融"
-      ],
-      "majors": [
-        "经济学"
-      ],
-      "graduation_requirement": "Current undergraduate or graduate students; both local and international students are welcome (international students must obtain a work permit in advance)",
-      "major_requirement": "Majors in Business, Economics, Finance, Actuarial Science, Statistics, Law, Political Science or related fields are preferred",
-      "major_status": "unknown",
-      "overseas_students": true,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 33000,
-      "salary_max": 33000,
-      "skills": [
-        "generative AI tool (e.g. ChatGPT)"
-      ],
-      "posted_at": "2026-12-09T21:36:55",
-      "first_seen_at": "2026-12-10T20:06:11.917647",
-      "last_seen_at": "2026-12-20T20:34:13.210709"
+      "last_seen_at": "2026-12-21T19:39:05.121197"
     },
     {
       "id": 1198900,
       "title": "战略分析实习生 - TikTok Shop",
       "company": "字节跳动",
       "brand": "字节跳动",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4DiWEy4C2xx52vsNXM2llCPW.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/33YlcY3exEpJ1aK8WQ2pkJdd.png",
       "company_tags": [
         "internet",
         "unicorn"
@@ -1085,7 +1340,7 @@
       ],
       "posted_at": "2026-12-08T19:25:55.473000",
       "first_seen_at": "2026-12-09T19:07:03.471708",
-      "last_seen_at": "2026-12-20T19:14:35.795987"
+      "last_seen_at": "2026-12-21T19:10:16.289244"
     },
     {
       "id": 1200051,
@@ -1141,7 +1396,7 @@
       ],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-09T20:15:57.880960",
-      "last_seen_at": "2026-12-20T19:46:54.696004"
+      "last_seen_at": "2026-12-21T20:14:58.562681"
     },
     {
       "id": 1200048,
@@ -1196,7 +1451,7 @@
       ],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-09T20:15:57.880960",
-      "last_seen_at": "2026-12-20T19:46:54.696004"
+      "last_seen_at": "2026-12-21T20:14:58.562681"
     },
     {
       "id": 1198561,
@@ -1255,7 +1510,7 @@
       ],
       "posted_at": "2026-12-08T02:57:06",
       "first_seen_at": "2026-12-08T21:10:51.430924",
-      "last_seen_at": "2026-12-20T21:10:22.968985"
+      "last_seen_at": "2026-12-21T20:35:14.272639"
     },
     {
       "id": 1197795,
@@ -1318,14 +1573,14 @@
       ],
       "posted_at": "2026-12-08T01:41:43",
       "first_seen_at": "2026-12-08T20:19:54.968783",
-      "last_seen_at": "2026-12-21T00:17:02.147250"
+      "last_seen_at": "2026-12-21T21:26:51.665763"
     },
     {
       "id": 1212329,
       "title": "【实习】AI创新与政策实习生-战略研究中心",
       "company": "上海人工智能实验室",
       "brand": "上海人工智能实验室",
-      "company_logo_url": "https://apply-bucket-prod.jinliqiuzhi.com/company-logos/409c95cc5f4bf46ca7dd44ee3c792565e0e22e4e7c65da16fa1feaaf86c0ac83.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1IQ5QS2puQE9tuCbSxu3PS.png",
       "company_tags": [],
       "url": "https://www.shlab.org.cn/joinus/detail/7716581280759269670?mode=campus",
       "status": "open",
@@ -1373,7 +1628,7 @@
       ],
       "posted_at": "2026-12-07T16:00:00",
       "first_seen_at": "2026-12-16T20:38:43.621994",
-      "last_seen_at": "2026-12-20T21:06:47.620053"
+      "last_seen_at": "2026-12-21T20:32:52.015643"
     },
     {
       "id": 1197941,
@@ -1429,7 +1684,7 @@
       ],
       "posted_at": "2026-12-07T16:00:00",
       "first_seen_at": "2026-12-08T20:24:59.747513",
-      "last_seen_at": "2026-12-20T19:46:54.696004"
+      "last_seen_at": "2026-12-21T20:14:58.562681"
     },
     {
       "id": 1195653,
@@ -1484,7 +1739,7 @@
       ],
       "posted_at": "2026-12-07T10:04:15",
       "first_seen_at": "2026-12-07T20:43:51.541776",
-      "last_seen_at": "2026-12-20T20:50:23.350657"
+      "last_seen_at": "2026-12-21T20:40:41.637547"
     },
     {
       "id": 1195421,
@@ -1537,7 +1792,7 @@
       ],
       "posted_at": "2026-12-06T22:29:47",
       "first_seen_at": "2026-12-07T20:18:56.807134",
-      "last_seen_at": "2026-12-20T19:32:24.293048"
+      "last_seen_at": "2026-12-21T20:03:04.133306"
     },
     {
       "id": 1193474,
@@ -1592,7 +1847,7 @@
       ],
       "posted_at": "2026-12-04T13:11:35",
       "first_seen_at": "2026-12-04T21:34:46.435709",
-      "last_seen_at": "2026-12-20T22:12:53.288001"
+      "last_seen_at": "2026-12-21T22:15:20.476594"
     },
     {
       "id": 1193216,
@@ -1649,7 +1904,7 @@
       ],
       "posted_at": "2026-12-04T02:29:57",
       "first_seen_at": "2026-12-04T21:02:04.487041",
-      "last_seen_at": "2026-12-20T21:34:34.872370"
+      "last_seen_at": "2026-12-21T20:09:21.088564"
     },
     {
       "id": 1210987,
@@ -1777,7 +2032,7 @@
       ],
       "posted_at": "2026-12-03T01:34:34",
       "first_seen_at": "2026-12-03T19:51:54.169851",
-      "last_seen_at": "2026-12-20T22:20:46.216231"
+      "last_seen_at": "2026-12-21T22:31:17.463946"
     },
     {
       "id": 1186626,
@@ -1831,7 +2086,7 @@
       ],
       "posted_at": "2026-12-03T00:22:30.131000",
       "first_seen_at": "2026-12-03T16:55:50.735236",
-      "last_seen_at": "2026-12-20T19:36:55.076154"
+      "last_seen_at": "2026-12-21T19:39:05.121197"
     },
     {
       "id": 1186627,
@@ -1887,7 +2142,7 @@
       ],
       "posted_at": "2026-12-03T00:17:55.598000",
       "first_seen_at": "2026-12-03T16:55:50.735236",
-      "last_seen_at": "2026-12-20T19:36:55.076154"
+      "last_seen_at": "2026-12-21T19:39:05.121197"
     },
     {
       "id": 1186628,
@@ -1944,7 +2199,7 @@
       ],
       "posted_at": "2026-12-03T00:12:43.696000",
       "first_seen_at": "2026-12-03T16:55:50.735236",
-      "last_seen_at": "2026-12-20T19:36:55.076154"
+      "last_seen_at": "2026-12-21T19:39:05.121197"
     },
     {
       "id": 1186631,
@@ -1998,7 +2253,7 @@
       ],
       "posted_at": "2026-12-03T00:07:11.382000",
       "first_seen_at": "2026-12-03T16:55:50.735236",
-      "last_seen_at": "2026-12-20T19:36:55.076154"
+      "last_seen_at": "2026-12-21T19:39:05.121197"
     },
     {
       "id": 1189296,
@@ -2054,7 +2309,7 @@
       ],
       "posted_at": "2026-12-02T09:21:43",
       "first_seen_at": "2026-12-03T18:08:43.983403",
-      "last_seen_at": "2026-12-20T21:34:34.872370"
+      "last_seen_at": "2026-12-21T20:09:21.088564"
     },
     {
       "id": 1187431,
@@ -2103,7 +2358,7 @@
       ],
       "posted_at": "2026-12-02T08:13:14",
       "first_seen_at": "2026-12-03T17:35:27.370293",
-      "last_seen_at": "2026-12-20T20:51:13.553734"
+      "last_seen_at": "2026-12-21T19:53:02.612564"
     },
     {
       "id": 1187559,
@@ -2161,7 +2416,7 @@
       ],
       "posted_at": "2026-12-02T03:00:00",
       "first_seen_at": "2026-12-03T17:41:28.653518",
-      "last_seen_at": "2026-12-20T20:46:29.396658"
+      "last_seen_at": "2026-12-21T19:51:39.975990"
     },
     {
       "id": 1189565,
@@ -2215,7 +2470,7 @@
       ],
       "posted_at": "2026-12-02T02:31:25",
       "first_seen_at": "2026-12-03T18:15:58.957010",
-      "last_seen_at": "2026-12-20T20:50:23.350657"
+      "last_seen_at": "2026-12-21T20:40:41.637547"
     },
     {
       "id": 1190249,
@@ -2286,7 +2541,7 @@
       ],
       "posted_at": "2026-12-01T07:04:14",
       "first_seen_at": "2026-12-03T18:44:44.053542",
-      "last_seen_at": "2026-12-20T22:34:32.098168"
+      "last_seen_at": "2026-12-21T20:43:39.891812"
     },
     {
       "id": 1189320,
@@ -2357,14 +2612,14 @@
       ],
       "posted_at": "2026-12-01T07:04:14",
       "first_seen_at": "2026-12-03T18:09:04.288904",
-      "last_seen_at": "2026-12-20T21:04:50.347005"
+      "last_seen_at": "2026-12-21T20:01:08.194658"
     },
     {
       "id": 1180282,
       "title": "产业链供应链实习生",
       "company": "中国机电设备招标中心（工业和信息化部政府采购中心）",
       "brand": "中国机电设备招标中心",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3ACFZP4AJmtXjdh9D49vLd0.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1c6Mqc1xzdMXPx0UR17JHVe.jpg",
       "company_tags": [],
       "url": "https://www.iguopin.com/job/detail?id=229377200997011448",
       "status": "open",
@@ -2411,7 +2666,7 @@
       ],
       "posted_at": "2026-11-30T17:37:34",
       "first_seen_at": "2026-11-30T19:00:18.136778",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1181494,
@@ -2468,14 +2723,14 @@
       ],
       "posted_at": "2026-11-30T16:46:43",
       "first_seen_at": "2026-11-30T19:28:59.149768",
-      "last_seen_at": "2026-12-20T19:54:54.669016"
+      "last_seen_at": "2026-12-21T20:20:23.648980"
     },
     {
       "id": 1190487,
       "title": "【实习】区域国别研究实习生",
       "company": "上海人工智能实验室",
       "brand": "上海人工智能实验室",
-      "company_logo_url": "https://apply-bucket-prod.jinliqiuzhi.com/company-logos/409c95cc5f4bf46ca7dd44ee3c792565e0e22e4e7c65da16fa1feaaf86c0ac83.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1IQ5QS2puQE9tuCbSxu3PS.png",
       "company_tags": [],
       "url": "https://www.shlab.org.cn/joinus/detail/7714250176583977225?mode=campus",
       "status": "open",
@@ -2534,7 +2789,7 @@
       ],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-03T18:49:59.200194",
-      "last_seen_at": "2026-12-20T21:06:47.620053"
+      "last_seen_at": "2026-12-21T20:32:52.015643"
     },
     {
       "id": 1187779,
@@ -2611,7 +2866,7 @@
       ],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-03T17:49:44.029665",
-      "last_seen_at": "2026-12-20T20:45:06.927766"
+      "last_seen_at": "2026-12-21T20:16:02.650265"
     },
     {
       "id": 1190255,
@@ -2677,14 +2932,14 @@
       ],
       "posted_at": "2026-11-30T08:19:32",
       "first_seen_at": "2026-12-03T18:44:44.053542",
-      "last_seen_at": "2026-12-20T22:34:32.098168"
+      "last_seen_at": "2026-12-21T20:43:39.891812"
     },
     {
       "id": 1180440,
       "title": "战略分析实习生 - TikTok Shop",
       "company": "字节跳动",
       "brand": "字节跳动",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4DiWEy4C2xx52vsNXM2llCPW.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/33YlcY3exEpJ1aK8WQ2pkJdd.png",
       "company_tags": [
         "internet",
         "unicorn"
@@ -2737,14 +2992,14 @@
       ],
       "posted_at": "2026-11-30T03:13:43.664000",
       "first_seen_at": "2026-11-30T19:00:18.141420",
-      "last_seen_at": "2026-12-20T19:14:35.795987"
+      "last_seen_at": "2026-12-21T19:10:16.289244"
     },
     {
       "id": 1181553,
       "title": "【27届实习留用生】前沿技术战略研究（AI 能力评估与趋势预测方向）-战略研究中心",
       "company": "上海人工智能实验室",
       "brand": "上海人工智能实验室",
-      "company_logo_url": "https://apply-bucket-prod.jinliqiuzhi.com/company-logos/409c95cc5f4bf46ca7dd44ee3c792565e0e22e4e7c65da16fa1feaaf86c0ac83.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1IQ5QS2puQE9tuCbSxu3PS.png",
       "company_tags": [],
       "url": "https://www.shlab.org.cn/joinus/detail/7713876378618693929?mode=campus",
       "status": "open",
@@ -2796,14 +3051,14 @@
       ],
       "posted_at": "2026-11-30T00:00:00",
       "first_seen_at": "2026-11-30T19:32:36.566692",
-      "last_seen_at": "2026-12-20T21:06:47.620053"
+      "last_seen_at": "2026-12-21T20:32:52.015643"
     },
     {
       "id": 1178438,
       "title": "法规数据库英语翻译实习生",
       "company": "SGS中国",
       "brand": "SGS中国",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1MiDMI2CE9Po3D1gjz1FWbKC.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/29p4nEDW6sv4bvnLhoJ81N.png",
       "company_tags": [],
       "url": "https://app.mokahr.com/social-recruitment/sgs/74103#/job/b7dd3d2c-70dc-475b-96b7-08002f0385f9",
       "status": "open",
@@ -2851,7 +3106,7 @@
       ],
       "posted_at": "2026-11-27T11:03:15",
       "first_seen_at": "2026-11-27T20:54:27.450440",
-      "last_seen_at": "2026-12-20T22:16:43.867815"
+      "last_seen_at": "2026-12-21T20:35:37.179764"
     },
     {
       "id": 1177877,
@@ -2899,7 +3154,7 @@
       ],
       "posted_at": "2026-11-27T00:00:00",
       "first_seen_at": "2026-11-27T20:15:52.696158",
-      "last_seen_at": "2026-12-20T20:45:06.927766"
+      "last_seen_at": "2026-12-21T20:16:02.650265"
     },
     {
       "id": 1175910,
@@ -2960,7 +3215,7 @@
       ],
       "posted_at": "2026-11-26T01:30:50.286000",
       "first_seen_at": "2026-11-26T21:39:51.652971",
-      "last_seen_at": "2026-12-20T19:11:17.236751"
+      "last_seen_at": "2026-12-21T19:13:24.630409"
     },
     {
       "id": 1170180,
@@ -3014,64 +3269,7 @@
       ],
       "posted_at": "2026-11-25T11:41:03",
       "first_seen_at": "2026-11-25T19:00:17.248059",
-      "last_seen_at": "2026-12-20T21:18:57.069379"
-    },
-    {
-      "id": 1170457,
-      "title": "海外本地化PM实习生",
-      "company": "网易",
-      "brand": "网易",
-      "company_logo_url": null,
-      "company_tags": [
-        "internet",
-        "listed"
-      ],
-      "url": "https://hr.163.com/job-detail.html?id=80120",
-      "status": "open",
-      "cities": [
-        "杭州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "浙江",
-          "city": "杭州"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "咨询/翻译/法律",
-      "subcategory": "翻译",
-      "category_l3": null,
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "文学"
-      ],
-      "graduation_requirement": "本科及以上学历在读",
-      "major_requirement": "要求语言专业或留学经历",
-      "major_status": "required",
-      "overseas_students": true,
-      "experience_level": "unlimited",
-      "experience_requirement": "不限",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "中文+英文能力",
-        "CAT/TMS工具",
-        "时间管理能力",
-        "多任务处理能力"
-      ],
-      "posted_at": "2026-11-25T03:17:58",
-      "first_seen_at": "2026-11-25T19:03:26.620491",
-      "last_seen_at": "2026-12-20T19:25:18.091700"
+      "last_seen_at": "2026-12-21T20:09:55.502667"
     },
     {
       "id": 1166533,
@@ -3180,7 +3378,69 @@
       ],
       "posted_at": "2026-11-23T11:24:45",
       "first_seen_at": "2026-11-23T22:03:31.369266",
-      "last_seen_at": "2026-12-20T19:13:56.642926"
+      "last_seen_at": "2026-12-21T19:08:03.311563"
+    },
+    {
+      "id": 1163155,
+      "title": "标准工作实习岗位",
+      "company": "中国国际贸易促进委员会商业行业委员会",
+      "brand": "中国国际贸易促进委员会商业行业委员会",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=228361753354833054",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "咨询/翻译/法律",
+      "subcategory": "咨询/调研",
+      "category_l3": null,
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "政府/事业单位"
+      ],
+      "majors": [
+        "数字经济",
+        "管理科学与工程类"
+      ],
+      "graduation_requirement": "在读硕士、博士研究生",
+      "major_requirement": "在读硕士、博士研究生，1201 管理科学与工程、0258 数字经济专业优先，相关经管、商贸、信息类专业也可酌情考虑",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "在校生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "英文听说读写、笔译能力",
+        "大学英语六级",
+        "独立阅读、翻译 ISO 英文标准、国际会议文件",
+        "中外文献检索",
+        "逻辑思辨能力",
+        "学术研究功底",
+        "公文与研究文稿撰写能力",
+        "Word",
+        "Excel",
+        "PPT",
+        "业务理解能力"
+      ],
+      "posted_at": "2026-11-23T00:00:00",
+      "first_seen_at": "2026-11-23T19:00:18.922099",
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     }
   ]
 }
