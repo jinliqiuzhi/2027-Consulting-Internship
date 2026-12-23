@@ -2,7 +2,7 @@
 
 最近 30 天企业官网新发布的咨询翻译法律方向的实习岗位（含管理咨询、调研分析、翻译与律师岗位），兼顾 2026 届春招补录与 2027 届实习，共 **59** 个，每天自动更新。
 
-最近更新：**2026-12-22**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2026-12-23**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -30,8 +30,8 @@
 
 ## 目录
 
-- [咨询/调研](#咨询调研)（47）
-- [翻译](#翻译)（10）
+- [咨询/调研](#咨询调研)（44）
+- [翻译](#翻译)（13）
 - [律师](#律师)（2）
 
 ## 咨询/调研
@@ -82,14 +82,14 @@
 | **SGS中国** | **[法规数据库英语翻译实习生](https://jinliqiuzhi.com/jobs/1178438.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94)** | 天津 | 2026-11-27 | — |
 | **Boston Consulting Group** | **[Consulting internship, Shanghai, Beijing, Shenzhen, Hong Kong, Taipei](https://jinliqiuzhi.com/jobs/1177877.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94)** | — | 2026-11-27 | — |
 | **万豪** | **[Intern, Strategy & Planning](https://jinliqiuzhi.com/jobs/1170180.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94)** | 上海 | 2026-11-25 | — |
-| **Deloitte China** | **[Project Intern - Strategy and Capital Investment - Merger &amp; Acquisition - Consulting - BJ](https://jinliqiuzhi.com/jobs/1166533.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94)** | 北京 | 2026-11-24 | — |
-| **斐乐FILA** | **[狼爪-战略实习生](https://jinliqiuzhi.com/jobs/1166090.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94)** | 上海 | 2026-11-23 | — |
-| **中国国际贸易促进委员会商业行业委员会** | **[标准工作实习岗位](https://jinliqiuzhi.com/jobs/1163155.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94)** | 北京 | 2026-11-23 | — |
 
 ## 翻译
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
+| **哔哩哔哩** | **[日语语音数据与视频译制评测实习生](https://jinliqiuzhi.com/jobs/1220772.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E7%BF%BB%E8%AF%91)** | 上海 | 2026-12-22 | — |
+| ↳ | **[韩语语音数据与视频译制评测实习生](https://jinliqiuzhi.com/jobs/1220773.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E7%BF%BB%E8%AF%91)** | 上海 | 2026-12-22 | — |
+| **易点天下** | **[出海短剧 AI翻译实习生(J12379)](https://jinliqiuzhi.com/jobs/1221163.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E7%BF%BB%E8%AF%91)** | 西安 | 2026-12-22 | — |
 | **哔哩哔哩** | **[越南语语音数据与视频译制评测实习生](https://jinliqiuzhi.com/jobs/1218414.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E7%BF%BB%E8%AF%91)** | 上海 | 2026-12-21 | — |
 | **字节跳动** | **[翻译项目管理实习生 - TikTok Shop](https://jinliqiuzhi.com/jobs/1213325.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E7%BF%BB%E8%AF%91)** | 上海 | 2026-12-17 | — |
 | **大众汽车自动变速器** | **[Dalian_Translation Intern_683010000286](https://jinliqiuzhi.com/jobs/1207699.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E7%BF%BB%E8%AF%91)** | 大连 | 2026-12-14 | — |
