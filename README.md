@@ -1,8 +1,8 @@
 # 2027 咨询翻译法律实习岗位清单（每日更新）· 锦鲤求职
 
-最近 30 天企业官网新发布的咨询翻译法律方向的实习岗位（含管理咨询、调研分析、翻译与律师岗位），兼顾 2026 届春招补录与 2027 届实习，共 **59** 个，每天自动更新。
+最近 30 天企业官网新发布的咨询翻译法律方向的实习岗位（含管理咨询、调研分析、翻译与律师岗位），兼顾 2026 届春招补录与 2027 届实习，共 **60** 个，每天自动更新。
 
-最近更新：**2026-12-23**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2026-12-24**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -16,7 +16,7 @@
   </a>
 </p>
 
-<p>本页仅展示最新 <b>59</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/industries/consulting.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_consulting_internship">锦鲤求职 · 咨询翻译法律实习全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
+<p>本页仅展示最新 <b>60</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/industries/consulting.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_consulting_internship">锦鲤求职 · 咨询翻译法律实习全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
 
 <p>
   <a href="https://jinliqiuzhi.com/jobs/industries/consulting.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_consulting_internship">
@@ -30,7 +30,7 @@
 
 ## 目录
 
-- [咨询/调研](#咨询调研)（44）
+- [咨询/调研](#咨询调研)（45）
 - [翻译](#翻译)（13）
 - [律师](#律师)（2）
 
@@ -38,7 +38,8 @@
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
-| **药明康德** | **[ESG研究实习生(J25681)](https://jinliqiuzhi.com/jobs/1219431.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94)** | — | 2026-12-21 | — |
+| **贝壳** | **[风险管理与商业分析【实习】(J73462)](https://jinliqiuzhi.com/jobs/1223254.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94)** | 北京 | 2026-12-23 | — |
+| **字节跳动** | **[AI技术战略实习生 - TikTok](https://jinliqiuzhi.com/jobs/1221802.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94)** | 北京 | 2026-12-23 | — |
 | **滴滴** | **[日常实习-战略分析实习生-国际化【MJ016348】](https://jinliqiuzhi.com/jobs/1218591.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94)** | 北京 | 2026-12-21 | — |
 | **SGS中国** | **[ESG实习生](https://jinliqiuzhi.com/jobs/1218523.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94)** | 广州 | 2026-12-21 | — |
 | **梅赛德斯-奔驰** | **[Intern_Biz Analysis&Digital Enblmt/业务分析与数字化赋能实习生](https://jinliqiuzhi.com/jobs/1218478.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94)** | 北京 | 2026-12-21 | — |
