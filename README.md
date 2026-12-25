@@ -2,7 +2,7 @@
 
 最近 30 天企业官网新发布的咨询翻译法律方向的实习岗位（含管理咨询、调研分析、翻译与律师岗位），兼顾 2026 届春招补录与 2027 届实习，共 **60** 个，每天自动更新。
 
-最近更新：**2026-12-24**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2026-12-25**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -77,12 +77,12 @@
 | **哔哩哔哩** | **[AI战略实习生](https://jinliqiuzhi.com/jobs/1181494.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94)** | 上海 | 2026-12-01 | — |
 | **上海人工智能实验室** | **[【实习】区域国别研究实习生](https://jinliqiuzhi.com/jobs/1190487.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94)** | 上海 | 2026-12-01 | — |
 | **Boston Consulting Group** | **[Consulting Internship, Europe Campus, Greater China](https://jinliqiuzhi.com/jobs/1187779.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94)** | 上海、北京、深圳 | 2026-12-01 | — |
+| **商汤科技** | **[行业研究实习生](https://jinliqiuzhi.com/jobs/1182947.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94)** | 深圳 | 2026-11-30 | — |
 | **普华永道** | **[咨询 - 战略运营咨询 - 冬季实习生](https://jinliqiuzhi.com/jobs/1190255.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94)** | 北京、上海、深圳 | 2026-11-30 | — |
 | **字节跳动** | **[战略分析实习生 - TikTok Shop](https://jinliqiuzhi.com/jobs/1180440.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94)** | 北京 | 2026-11-30 | — |
 | **上海人工智能实验室** | **[【27届实习留用生】前沿技术战略研究（AI 能力评估与趋势预测方向）-战略研究中心](https://jinliqiuzhi.com/jobs/1181553.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94)** | 上海 | 2026-11-30 | — |
 | **SGS中国** | **[法规数据库英语翻译实习生](https://jinliqiuzhi.com/jobs/1178438.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94)** | 天津 | 2026-11-27 | — |
 | **Boston Consulting Group** | **[Consulting internship, Shanghai, Beijing, Shenzhen, Hong Kong, Taipei](https://jinliqiuzhi.com/jobs/1177877.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94)** | — | 2026-11-27 | — |
-| **万豪** | **[Intern, Strategy & Planning](https://jinliqiuzhi.com/jobs/1170180.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94)** | 上海 | 2026-11-25 | — |
 
 ## 翻译
 
