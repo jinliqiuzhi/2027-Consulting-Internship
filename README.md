@@ -1,8 +1,8 @@
 # 2027 咨询翻译法律实习岗位清单（每日更新）· 锦鲤求职
 
-最近 30 天企业官网新发布的咨询翻译法律方向的实习岗位（含管理咨询、调研分析、翻译与律师岗位），兼顾 2026 届春招补录与 2027 届实习，共 **60** 个，每天自动更新。
+最近 30 天企业官网新发布的咨询翻译法律方向的实习岗位（含管理咨询、调研分析、翻译与律师岗位），兼顾 2026 届春招补录与 2027 届实习，共 **63** 个，每天自动更新。
 
-最近更新：**2026-12-25**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2026-12-26**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -16,7 +16,7 @@
   </a>
 </p>
 
-<p>本页仅展示最新 <b>60</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/industries/consulting.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_consulting_internship">锦鲤求职 · 咨询翻译法律实习全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
+<p>本页仅展示最新 <b>63</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/industries/consulting.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_consulting_internship">锦鲤求职 · 咨询翻译法律实习全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
 
 <p>
   <a href="https://jinliqiuzhi.com/jobs/industries/consulting.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_consulting_internship">
@@ -30,14 +30,15 @@
 
 ## 目录
 
-- [咨询/调研](#咨询调研)（45）
-- [翻译](#翻译)（13）
-- [律师](#律师)（2）
+- [咨询/调研](#咨询调研)（46）
+- [翻译](#翻译)（14）
+- [律师](#律师)（3）
 
 ## 咨询/调研
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
+| **华润三九** | **[行业研究实习生](https://jinliqiuzhi.com/jobs/1225503.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94)** | 深圳 | 2026-12-25 | — |
 | **贝壳** | **[风险管理与商业分析【实习】(J73462)](https://jinliqiuzhi.com/jobs/1223254.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94)** | 北京 | 2026-12-23 | — |
 | **字节跳动** | **[AI技术战略实习生 - TikTok](https://jinliqiuzhi.com/jobs/1221802.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94)** | 北京 | 2026-12-23 | — |
 | **滴滴** | **[日常实习-战略分析实习生-国际化【MJ016348】](https://jinliqiuzhi.com/jobs/1218591.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E5%92%A8%E8%AF%A2%2F%E8%B0%83%E7%A0%94)** | 北京 | 2026-12-21 | — |
@@ -88,6 +89,8 @@
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
+| **协鑫科技控股** | **[海外项目支持实习生（欧洲方向）](https://jinliqiuzhi.com/jobs/1225584.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E7%BF%BB%E8%AF%91)** | — | 2026-12-25 | — |
+| **叠纸游戏** | **[印尼语本地化实习生](https://jinliqiuzhi.com/jobs/1225758.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E7%BF%BB%E8%AF%91)** | 上海 | 2026-12-25 | — |
 | **哔哩哔哩** | **[日语语音数据与视频译制评测实习生](https://jinliqiuzhi.com/jobs/1220772.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E7%BF%BB%E8%AF%91)** | 上海 | 2026-12-22 | — |
 | ↳ | **[韩语语音数据与视频译制评测实习生](https://jinliqiuzhi.com/jobs/1220773.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E7%BF%BB%E8%AF%91)** | 上海 | 2026-12-22 | — |
 | **易点天下** | **[出海短剧 AI翻译实习生(J12379)](https://jinliqiuzhi.com/jobs/1221163.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E7%BF%BB%E8%AF%91)** | 西安 | 2026-12-22 | — |
@@ -100,13 +103,13 @@
 | ↳ | **[日语翻译审校](https://jinliqiuzhi.com/jobs/1186628.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E7%BF%BB%E8%AF%91)** | 北京 | 2026-12-03 | — |
 | ↳ | **[西语AI译后编辑](https://jinliqiuzhi.com/jobs/1186631.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E7%BF%BB%E8%AF%91)** | 北京 | 2026-12-03 | — |
 | **均胜电子** | **[【Intern】韩语/日语实习生（研发方向）](https://jinliqiuzhi.com/jobs/1187431.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E7%BF%BB%E8%AF%91)** | — | 2026-12-02 | — |
-| **英雄游戏** | **[游戏本地化实习生（繁体中文）-杭州](https://jinliqiuzhi.com/jobs/1175910.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E7%BF%BB%E8%AF%91)** | 杭州 | 2026-11-26 | — |
 
 ## 律师
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
-| **北京植德律师事务所** | **[反垄断与竞争法律实习生](https://jinliqiuzhi.com/jobs/1205852.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E5%BE%8B%E5%B8%88)** | 北京 | 2026-12-11 | — |
+| **北京植德律师事务所** | **[投资基金法律实习生](https://jinliqiuzhi.com/jobs/1226762.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E5%BE%8B%E5%B8%88)** | 杭州 | 2026-12-25 | — |
+| ↳ | **[反垄断与竞争法律实习生](https://jinliqiuzhi.com/jobs/1205852.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E5%BE%8B%E5%B8%88)** | 北京 | 2026-12-11 | — |
 | ↳ | **[项目实习生](https://jinliqiuzhi.com/jobs/1193474.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_consulting_internship&utm_content=%E5%BE%8B%E5%B8%88)** | 青岛 | 2026-12-04 | — |
 
 ## 按方向看（锦鲤求职全职类岗位矩阵）
