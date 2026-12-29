@@ -1,7 +1,307 @@
 {
-  "updated": "2026-12-28",
-  "from": "2026-11-29",
+  "updated": "2026-12-29",
+  "from": "2026-11-30",
   "jobs": [
+    {
+      "id": 1227528,
+      "title": "战略分析实习生 - TikTok Shop",
+      "company": "字节跳动",
+      "brand": "字节跳动",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/33YlcY3exEpJ1aK8WQ2pkJdd.png",
+      "company_tags": [
+        "internet",
+        "unicorn"
+      ],
+      "url": "https://jobs.bytedance.com/campus/position/7724342087351503109/detail",
+      "status": "open",
+      "cities": [
+        "上海",
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        },
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "咨询/翻译/法律",
+      "subcategory": "咨询/调研",
+      "category_l3": "战略咨询",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": "日常实习：面向全体在校生，为符合岗位要求的同学提供为期3个月及以上的项目实践机会。\n本科及以上学历在读",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "案头调研能力",
+        "快速扫描市场",
+        "构建分析框架",
+        "提炼有效信息",
+        "清晰表达分析逻辑和观点",
+        "结构化地撰写文档"
+      ],
+      "posted_at": "2026-12-28T05:16:27.552000",
+      "first_seen_at": "2026-12-28T19:14:50.893718",
+      "last_seen_at": "2026-12-28T19:19:24.159603"
+    },
+    {
+      "id": 1227847,
+      "title": "26/27 Off-cycle intern-ADV-Transformation-Life Sciences-Shanghai",
+      "company": "毕马威",
+      "brand": "毕马威",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2496on2okun31rBzha3AsfJq.png",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/kpmg/74356#/job/c49d9a41-1093-4f1b-bcff-e5ff842b8a1d",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "咨询/翻译/法律",
+      "subcategory": "咨询/调研",
+      "category_l3": "战略咨询",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "专业服务"
+      ],
+      "majors": [
+        "医学",
+        "生物医药数据科学"
+      ],
+      "graduation_requirement": "26/27 Off-cycle intern-ADV-Transformation-Life Sciences-Shanghai",
+      "major_requirement": "国内外全日制本科学历及以上，生物医药背景优先。",
+      "major_status": "unknown",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [
+        2026,
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "英语交流",
+        "英语读写听能力",
+        "文字表达能力",
+        "办公软件操作能力",
+        "Excel",
+        "PPT",
+        "Office 操作工具"
+      ],
+      "posted_at": "2026-12-28T01:59:29",
+      "first_seen_at": "2026-12-28T19:47:58.951818",
+      "last_seen_at": "2026-12-28T19:49:32.228175"
+    },
+    {
+      "id": 1227848,
+      "title": "26/27 Off-cycle intern-ADV-Technology-GBA ML-Shenzhen",
+      "company": "毕马威",
+      "brand": "毕马威",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2496on2okun31rBzha3AsfJq.png",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/kpmg/74356#/job/596ac832-24b4-43c1-9d68-6458b4ec9df1",
+      "status": "open",
+      "cities": [
+        "深圳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "咨询/翻译/法律",
+      "subcategory": "咨询/调研",
+      "category_l3": "IT咨询顾问",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "专业服务"
+      ],
+      "majors": [
+        "数据科学",
+        "管理学"
+      ],
+      "graduation_requirement": "26/27 Off-cycle intern-ADV-Technology-GBA ML-Shenzhen",
+      "major_requirement": "目前正在攻读战略管理、商业分析、数据科学或相关科技和商业领域的学士及以上。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [
+        2026,
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "数字化转型",
+        "行业研究和分析洞察能力",
+        "Microsoft Office套件",
+        "PowerPoint",
+        "沟通和人际交往能力"
+      ],
+      "posted_at": "2026-12-28T01:53:33",
+      "first_seen_at": "2026-12-28T19:47:58.951818",
+      "last_seen_at": "2026-12-28T19:49:40.740562"
+    },
+    {
+      "id": 1228430,
+      "title": "IT 用户文档翻译实习生",
+      "company": "小红书",
+      "brand": "小红书",
+      "company_logo_url": null,
+      "company_tags": [
+        "unicorn"
+      ],
+      "url": "https://job.xiaohongshu.com/campus/position/18514",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "咨询/翻译/法律",
+      "subcategory": "翻译",
+      "category_l3": "英语翻译",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "英语",
+        "语言学",
+        "翻译"
+      ],
+      "graduation_requirement": "本科及以上在读或应届毕业生，专业不限，英语、翻译、语言学等相关专业优先。",
+      "major_requirement": "专业不限，英语、翻译、语言学等相关专业优先。",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "中英文语言功底",
+        "英文书面表达能力",
+        "中译英",
+        "英译中",
+        "文字组织能力",
+        "语言敏感度",
+        "翻译与润色",
+        "文档排版",
+        "操作截图制作",
+        "图片处理",
+        "AI 及翻译辅助工具",
+        "校对与质量检查",
+        "本地化适配",
+        "IT 中英文术语对照表及翻译规范"
+      ],
+      "posted_at": "2026-12-27T16:00:00",
+      "first_seen_at": "2026-12-28T20:46:43.396479",
+      "last_seen_at": "2026-12-28T20:50:27.884718"
+    },
+    {
+      "id": 1228618,
+      "title": "企业技术咨询（实习）",
+      "company": "上海礼遇佳楠科技有限公司",
+      "brand": "上海礼遇佳楠科技",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=233107023443528301",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "咨询/翻译/法律",
+      "subcategory": "咨询/调研",
+      "category_l3": "企业管理咨询",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [],
+      "majors": [],
+      "graduation_requirement": "在校生",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "在校生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 150,
+      "salary_max": 250,
+      "skills": [],
+      "posted_at": "2026-12-26T03:10:13",
+      "first_seen_at": "2026-12-28T20:58:36.149212",
+      "last_seen_at": "2026-12-28T21:11:11.803943"
+    },
     {
       "id": 1226762,
       "title": "投资基金法律实习生",
@@ -55,7 +355,7 @@
       ],
       "posted_at": "2026-12-25T07:20:36",
       "first_seen_at": "2026-12-25T22:20:43.053513",
-      "last_seen_at": "2026-12-27T22:22:57.522919"
+      "last_seen_at": "2026-12-28T22:24:45.609614"
     },
     {
       "id": 1225584,
@@ -108,7 +408,7 @@
       ],
       "posted_at": "2026-12-25T06:12:46",
       "first_seen_at": "2026-12-25T19:18:57.536794",
-      "last_seen_at": "2026-12-27T19:33:05.393070"
+      "last_seen_at": "2026-12-28T19:19:05.212132"
     },
     {
       "id": 1225758,
@@ -165,14 +465,14 @@
       ],
       "posted_at": "2026-12-24T19:15:25.778000",
       "first_seen_at": "2026-12-25T19:29:08.690114",
-      "last_seen_at": "2026-12-27T19:24:57.897625"
+      "last_seen_at": "2026-12-28T19:29:04.332405"
     },
     {
       "id": 1225503,
       "title": "行业研究实习生",
       "company": "华润三九",
       "brand": "华润三九",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3mTSch1AR9bA3UWk442oILMa.png",
       "company_tags": [
         "listed"
       ],
@@ -221,7 +521,7 @@
       ],
       "posted_at": "2026-12-24T16:00:00",
       "first_seen_at": "2026-12-25T19:11:36.817141",
-      "last_seen_at": "2026-12-27T19:11:33.995333"
+      "last_seen_at": "2026-12-28T19:11:18.178551"
     },
     {
       "id": 1223254,
@@ -288,7 +588,7 @@
       ],
       "posted_at": "2026-12-23T10:07:22",
       "first_seen_at": "2026-12-23T21:32:22.475469",
-      "last_seen_at": "2026-12-27T21:14:23.456290"
+      "last_seen_at": "2026-12-28T21:34:23.164579"
     },
     {
       "id": 1221802,
@@ -349,7 +649,7 @@
       ],
       "posted_at": "2026-12-23T00:10:33.082000",
       "first_seen_at": "2026-12-23T19:16:46.497887",
-      "last_seen_at": "2026-12-27T19:15:50.749656"
+      "last_seen_at": "2026-12-28T19:14:50.893718"
     },
     {
       "id": 1220772,
@@ -410,7 +710,7 @@
       ],
       "posted_at": "2026-12-22T06:26:12",
       "first_seen_at": "2026-12-22T20:28:21.914421",
-      "last_seen_at": "2026-12-27T20:01:01.531184"
+      "last_seen_at": "2026-12-28T20:26:23.133330"
     },
     {
       "id": 1220773,
@@ -470,7 +770,7 @@
       ],
       "posted_at": "2026-12-22T06:12:38",
       "first_seen_at": "2026-12-22T20:28:21.914421",
-      "last_seen_at": "2026-12-27T20:01:01.531184"
+      "last_seen_at": "2026-12-28T20:26:23.133330"
     },
     {
       "id": 1221163,
@@ -526,7 +826,7 @@
       ],
       "posted_at": "2026-12-22T05:50:40",
       "first_seen_at": "2026-12-22T21:05:32.534926",
-      "last_seen_at": "2026-12-27T20:41:22.488883"
+      "last_seen_at": "2026-12-28T21:08:35.298992"
     },
     {
       "id": 1218414,
@@ -588,7 +888,7 @@
       ],
       "posted_at": "2026-12-21T12:03:25",
       "first_seen_at": "2026-12-21T20:20:23.648980",
-      "last_seen_at": "2026-12-27T20:01:01.531184"
+      "last_seen_at": "2026-12-28T20:26:23.133330"
     },
     {
       "id": 1218591,
@@ -649,7 +949,7 @@
       ],
       "posted_at": "2026-12-21T08:21:39",
       "first_seen_at": "2026-12-21T20:40:41.637547",
-      "last_seen_at": "2026-12-27T20:46:23.989879"
+      "last_seen_at": "2026-12-28T20:46:22.655715"
     },
     {
       "id": 1218523,
@@ -712,7 +1012,7 @@
       ],
       "posted_at": "2026-12-21T01:04:42",
       "first_seen_at": "2026-12-21T20:35:37.179764",
-      "last_seen_at": "2026-12-27T22:32:49.223008"
+      "last_seen_at": "2026-12-28T20:47:35.352615"
     },
     {
       "id": 1218478,
@@ -771,7 +1071,7 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T20:29:11.364631",
-      "last_seen_at": "2026-12-27T21:06:23.952289"
+      "last_seen_at": "2026-12-28T21:00:35.409963"
     },
     {
       "id": 1217178,
@@ -833,7 +1133,7 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-20T21:12:24.201819",
-      "last_seen_at": "2026-12-27T21:06:23.952289"
+      "last_seen_at": "2026-12-28T21:00:35.409963"
     },
     {
       "id": 1214192,
@@ -893,7 +1193,7 @@
       ],
       "posted_at": "2026-12-17T09:38:05",
       "first_seen_at": "2026-12-17T19:49:40.037821",
-      "last_seen_at": "2026-12-27T20:37:04.761321"
+      "last_seen_at": "2026-12-28T19:47:58.951818"
     },
     {
       "id": 1213325,
@@ -948,7 +1248,7 @@
       ],
       "posted_at": "2026-12-17T01:36:43.666000",
       "first_seen_at": "2026-12-17T19:11:01.081552",
-      "last_seen_at": "2026-12-27T19:15:50.749656"
+      "last_seen_at": "2026-12-28T19:14:50.893718"
     },
     {
       "id": 1213407,
@@ -1004,7 +1304,7 @@
       ],
       "posted_at": "2026-12-16T21:40:40",
       "first_seen_at": "2026-12-17T19:11:55.056934",
-      "last_seen_at": "2026-12-27T19:20:18.378181"
+      "last_seen_at": "2026-12-28T19:33:42.446248"
     },
     {
       "id": 1211604,
@@ -1059,64 +1359,7 @@
       ],
       "posted_at": "2026-12-16T04:17:35",
       "first_seen_at": "2026-12-16T19:35:15.046577",
-      "last_seen_at": "2026-12-27T20:01:01.531184"
-    },
-    {
-      "id": 1211964,
-      "title": "业务分析咨询类实习生_智营事业部",
-      "company": "亚信科技",
-      "brand": "亚信科技",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/49S4grkfLqz32Fu4Z3FdKdo.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://xin.asiainfo.com:19583/webapps/ai-hr-tam-office-web/isLogin/job-details/71883",
-      "status": "open",
-      "cities": [
-        "武汉"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "湖北",
-          "city": "武汉"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "咨询/翻译/法律",
-      "subcategory": "咨询/调研",
-      "category_l3": null,
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "unlimited",
-      "experience_requirement": "不限",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "统计分析",
-        "同环比分析",
-        "趋势分析",
-        "Excel（VLOOKUP、数据透视表、函数嵌套等）",
-        "数据清洗、整合与报表制作",
-        "Word",
-        "PPT"
-      ],
-      "posted_at": "2026-12-16T02:20:01",
-      "first_seen_at": "2026-12-16T20:09:35.475194",
-      "last_seen_at": "2026-12-27T19:46:54.103807"
+      "last_seen_at": "2026-12-28T20:26:23.133330"
     },
     {
       "id": 1212489,
@@ -1174,7 +1417,7 @@
       ],
       "posted_at": "2026-12-15T18:26:56",
       "first_seen_at": "2026-12-16T20:54:20.694102",
-      "last_seen_at": "2026-12-27T20:58:58.288779"
+      "last_seen_at": "2026-12-28T21:00:22.741694"
     },
     {
       "id": 1212479,
@@ -1231,7 +1474,7 @@
       ],
       "posted_at": "2026-12-15T18:26:56",
       "first_seen_at": "2026-12-16T20:53:15.235281",
-      "last_seen_at": "2026-12-27T21:08:24.016811"
+      "last_seen_at": "2026-12-28T20:35:17.071502"
     },
     {
       "id": 1211394,
@@ -1287,7 +1530,7 @@
       ],
       "posted_at": "2026-12-15T16:00:00",
       "first_seen_at": "2026-12-16T19:19:28.464261",
-      "last_seen_at": "2026-12-27T19:22:10.388622"
+      "last_seen_at": "2026-12-28T19:21:40.482309"
     },
     {
       "id": 1211393,
@@ -1346,7 +1589,7 @@
       ],
       "posted_at": "2026-12-15T16:00:00",
       "first_seen_at": "2026-12-16T19:19:28.464261",
-      "last_seen_at": "2026-12-27T19:22:10.388622"
+      "last_seen_at": "2026-12-28T19:21:40.482309"
     },
     {
       "id": 1211183,
@@ -1413,7 +1656,7 @@
       ],
       "posted_at": "2026-12-15T16:00:00",
       "first_seen_at": "2026-12-16T19:05:07.887108",
-      "last_seen_at": "2026-12-27T19:54:59.199969"
+      "last_seen_at": "2026-12-28T20:24:23.407052"
     },
     {
       "id": 1207689,
@@ -1468,7 +1711,7 @@
       "skills": [],
       "posted_at": "2026-12-14T09:28:49",
       "first_seen_at": "2026-12-14T20:58:36.327268",
-      "last_seen_at": "2026-12-27T20:46:23.989879"
+      "last_seen_at": "2026-12-28T20:46:22.655715"
     },
     {
       "id": 1207699,
@@ -1526,7 +1769,7 @@
       ],
       "posted_at": "2026-12-14T03:02:47",
       "first_seen_at": "2026-12-14T21:00:28.028542",
-      "last_seen_at": "2026-12-27T23:58:42.865234"
+      "last_seen_at": "2026-12-28T21:08:56.331769"
     },
     {
       "id": 1207395,
@@ -1582,7 +1825,7 @@
       ],
       "posted_at": "2026-12-13T16:00:00",
       "first_seen_at": "2026-12-14T20:28:53.027173",
-      "last_seen_at": "2026-12-27T19:54:59.199969"
+      "last_seen_at": "2026-12-28T20:24:23.407052"
     },
     {
       "id": 1205852,
@@ -1640,7 +1883,7 @@
       ],
       "posted_at": "2026-12-11T06:35:21",
       "first_seen_at": "2026-12-12T04:54:58.358683",
-      "last_seen_at": "2026-12-27T22:22:57.522919"
+      "last_seen_at": "2026-12-28T22:24:45.609614"
     },
     {
       "id": 1204724,
@@ -1702,14 +1945,14 @@
       ],
       "posted_at": "2026-12-11T06:25:54",
       "first_seen_at": "2026-12-11T20:22:48.057916",
-      "last_seen_at": "2026-12-27T20:37:04.761321"
+      "last_seen_at": "2026-12-28T19:47:58.951818"
     },
     {
       "id": 1204570,
       "title": "阿拉伯语翻译审校",
       "company": "掌阅科技",
       "brand": "掌阅科技",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/O09fQy55kh2qBIHl27L8Ol.svg",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/RLD2ZJW4ETaG8kf1X6m5u.png",
       "company_tags": [
         "unicorn",
         "listed"
@@ -1755,7 +1998,7 @@
       ],
       "posted_at": "2026-12-10T21:54:14.934000",
       "first_seen_at": "2026-12-11T19:55:30.608773",
-      "last_seen_at": "2026-12-27T19:40:55.731237"
+      "last_seen_at": "2026-12-28T19:39:03.537695"
     },
     {
       "id": 1198900,
@@ -1813,7 +2056,7 @@
       ],
       "posted_at": "2026-12-08T19:25:55.473000",
       "first_seen_at": "2026-12-09T19:07:03.471708",
-      "last_seen_at": "2026-12-27T19:15:50.749656"
+      "last_seen_at": "2026-12-28T19:14:50.893718"
     },
     {
       "id": 1200051,
@@ -1869,7 +2112,7 @@
       ],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-09T20:15:57.880960",
-      "last_seen_at": "2026-12-27T19:54:59.199969"
+      "last_seen_at": "2026-12-28T20:24:23.407052"
     },
     {
       "id": 1200048,
@@ -1924,7 +2167,7 @@
       ],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-09T20:15:57.880960",
-      "last_seen_at": "2026-12-27T19:54:59.199969"
+      "last_seen_at": "2026-12-28T20:24:23.407052"
     },
     {
       "id": 1198561,
@@ -1983,7 +2226,7 @@
       ],
       "posted_at": "2026-12-08T02:57:06",
       "first_seen_at": "2026-12-08T21:10:51.430924",
-      "last_seen_at": "2026-12-27T19:57:17.822049"
+      "last_seen_at": "2026-12-28T21:04:22.741356"
     },
     {
       "id": 1197795,
@@ -2046,7 +2289,7 @@
       ],
       "posted_at": "2026-12-08T01:41:43",
       "first_seen_at": "2026-12-08T20:19:54.968783",
-      "last_seen_at": "2026-12-28T00:07:24.528410"
+      "last_seen_at": "2026-12-28T21:20:37.044587"
     },
     {
       "id": 1212329,
@@ -2101,7 +2344,7 @@
       ],
       "posted_at": "2026-12-07T16:00:00",
       "first_seen_at": "2026-12-16T20:38:43.621994",
-      "last_seen_at": "2026-12-27T20:55:05.517077"
+      "last_seen_at": "2026-12-28T20:59:14.205099"
     },
     {
       "id": 1197941,
@@ -2157,62 +2400,7 @@
       ],
       "posted_at": "2026-12-07T16:00:00",
       "first_seen_at": "2026-12-08T20:24:59.747513",
-      "last_seen_at": "2026-12-27T19:54:59.199969"
-    },
-    {
-      "id": 1195653,
-      "title": "商业分析实习生-网约车平台公司-MJ020988",
-      "company": "滴滴",
-      "brand": "滴滴",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4wZ2dD3xstX22vT4WA1M8bux.png",
-      "company_tags": [
-        "internet",
-        "unicorn",
-        "listed"
-      ],
-      "url": "https://app.mokahr.com/social-recruitment/didiglobal/6222#/job/94322b6e-c29c-4e53-8cab-e1a1d6e31f4c",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "咨询/翻译/法律",
-      "subcategory": "咨询/调研",
-      "category_l3": "战略咨询",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "统计学类"
-      ],
-      "graduation_requirement": "大三/大四或研究生在读",
-      "major_requirement": "专业背景以经济/商科/工科优先（商业分析、统计等方向为plus）",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "Excel"
-      ],
-      "posted_at": "2026-12-07T10:04:15",
-      "first_seen_at": "2026-12-07T20:43:51.541776",
-      "last_seen_at": "2026-12-27T20:46:23.989879"
+      "last_seen_at": "2026-12-28T20:24:23.407052"
     },
     {
       "id": 1195421,
@@ -2265,7 +2453,7 @@
       ],
       "posted_at": "2026-12-06T22:29:47",
       "first_seen_at": "2026-12-07T20:18:56.807134",
-      "last_seen_at": "2026-12-27T19:46:54.103807"
+      "last_seen_at": "2026-12-28T19:07:00.704614"
     },
     {
       "id": 1193474,
@@ -2320,7 +2508,7 @@
       ],
       "posted_at": "2026-12-04T13:11:35",
       "first_seen_at": "2026-12-04T21:34:46.435709",
-      "last_seen_at": "2026-12-27T22:22:57.522919"
+      "last_seen_at": "2026-12-28T22:24:45.609614"
     },
     {
       "id": 1193216,
@@ -2377,7 +2565,7 @@
       ],
       "posted_at": "2026-12-04T02:29:57",
       "first_seen_at": "2026-12-04T21:02:04.487041",
-      "last_seen_at": "2026-12-27T21:07:58.495705"
+      "last_seen_at": "2026-12-28T20:03:08.099896"
     },
     {
       "id": 1210987,
@@ -2505,14 +2693,14 @@
       ],
       "posted_at": "2026-12-03T01:34:34",
       "first_seen_at": "2026-12-03T19:51:54.169851",
-      "last_seen_at": "2026-12-27T22:32:48.337798"
+      "last_seen_at": "2026-12-28T22:34:45.003314"
     },
     {
       "id": 1186626,
       "title": "印尼语翻译审校",
       "company": "掌阅科技",
       "brand": "掌阅科技",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/O09fQy55kh2qBIHl27L8Ol.svg",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/RLD2ZJW4ETaG8kf1X6m5u.png",
       "company_tags": [
         "unicorn",
         "listed"
@@ -2559,14 +2747,14 @@
       ],
       "posted_at": "2026-12-03T00:22:30.131000",
       "first_seen_at": "2026-12-03T16:55:50.735236",
-      "last_seen_at": "2026-12-27T19:40:55.731237"
+      "last_seen_at": "2026-12-28T19:39:03.537695"
     },
     {
       "id": 1186627,
       "title": "韩语翻译审校",
       "company": "掌阅科技",
       "brand": "掌阅科技",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/O09fQy55kh2qBIHl27L8Ol.svg",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/RLD2ZJW4ETaG8kf1X6m5u.png",
       "company_tags": [
         "unicorn",
         "listed"
@@ -2615,14 +2803,14 @@
       ],
       "posted_at": "2026-12-03T00:17:55.598000",
       "first_seen_at": "2026-12-03T16:55:50.735236",
-      "last_seen_at": "2026-12-27T19:40:55.731237"
+      "last_seen_at": "2026-12-28T19:39:03.537695"
     },
     {
       "id": 1186628,
       "title": "日语翻译审校",
       "company": "掌阅科技",
       "brand": "掌阅科技",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/O09fQy55kh2qBIHl27L8Ol.svg",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/RLD2ZJW4ETaG8kf1X6m5u.png",
       "company_tags": [
         "unicorn",
         "listed"
@@ -2672,14 +2860,14 @@
       ],
       "posted_at": "2026-12-03T00:12:43.696000",
       "first_seen_at": "2026-12-03T16:55:50.735236",
-      "last_seen_at": "2026-12-27T19:40:55.731237"
+      "last_seen_at": "2026-12-28T19:39:03.537695"
     },
     {
       "id": 1186631,
       "title": "西语AI译后编辑",
       "company": "掌阅科技",
       "brand": "掌阅科技",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/O09fQy55kh2qBIHl27L8Ol.svg",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/RLD2ZJW4ETaG8kf1X6m5u.png",
       "company_tags": [
         "unicorn",
         "listed"
@@ -2726,7 +2914,7 @@
       ],
       "posted_at": "2026-12-03T00:07:11.382000",
       "first_seen_at": "2026-12-03T16:55:50.735236",
-      "last_seen_at": "2026-12-27T19:40:55.731237"
+      "last_seen_at": "2026-12-28T19:39:03.537695"
     },
     {
       "id": 1189296,
@@ -2782,7 +2970,7 @@
       ],
       "posted_at": "2026-12-02T09:21:43",
       "first_seen_at": "2026-12-03T18:08:43.983403",
-      "last_seen_at": "2026-12-27T21:07:58.495705"
+      "last_seen_at": "2026-12-28T20:03:08.099896"
     },
     {
       "id": 1187431,
@@ -2831,7 +3019,7 @@
       ],
       "posted_at": "2026-12-02T08:13:14",
       "first_seen_at": "2026-12-03T17:35:27.370293",
-      "last_seen_at": "2026-12-27T20:42:04.260568"
+      "last_seen_at": "2026-12-28T19:51:13.665044"
     },
     {
       "id": 1187559,
@@ -2889,7 +3077,7 @@
       ],
       "posted_at": "2026-12-02T03:00:00",
       "first_seen_at": "2026-12-03T17:41:28.653518",
-      "last_seen_at": "2026-12-27T20:37:04.761321"
+      "last_seen_at": "2026-12-28T19:47:58.951818"
     },
     {
       "id": 1189565,
@@ -2943,7 +3131,7 @@
       ],
       "posted_at": "2026-12-02T02:31:25",
       "first_seen_at": "2026-12-03T18:15:58.957010",
-      "last_seen_at": "2026-12-27T20:46:23.989879"
+      "last_seen_at": "2026-12-28T20:46:22.655715"
     },
     {
       "id": 1190249,
@@ -3014,7 +3202,7 @@
       ],
       "posted_at": "2026-12-01T07:04:14",
       "first_seen_at": "2026-12-03T18:44:44.053542",
-      "last_seen_at": "2026-12-27T22:52:28.500383"
+      "last_seen_at": "2026-12-28T20:43:54.475746"
     },
     {
       "id": 1189320,
@@ -3085,7 +3273,7 @@
       ],
       "posted_at": "2026-12-01T07:04:14",
       "first_seen_at": "2026-12-03T18:09:04.288904",
-      "last_seen_at": "2026-12-27T21:02:57.504874"
+      "last_seen_at": "2026-12-28T20:04:45.870718"
     },
     {
       "id": 1180282,
@@ -3139,7 +3327,7 @@
       ],
       "posted_at": "2026-11-30T17:37:34",
       "first_seen_at": "2026-11-30T19:00:18.136778",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1181494,
@@ -3196,7 +3384,7 @@
       ],
       "posted_at": "2026-11-30T16:46:43",
       "first_seen_at": "2026-11-30T19:28:59.149768",
-      "last_seen_at": "2026-12-27T20:01:01.531184"
+      "last_seen_at": "2026-12-28T20:26:23.133330"
     },
     {
       "id": 1190487,
@@ -3262,7 +3450,7 @@
       ],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-03T18:49:59.200194",
-      "last_seen_at": "2026-12-27T20:55:05.517077"
+      "last_seen_at": "2026-12-28T20:59:14.205099"
     },
     {
       "id": 1187779,
@@ -3339,7 +3527,7 @@
       ],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-03T17:49:44.029665",
-      "last_seen_at": "2026-12-27T20:37:57.791786"
+      "last_seen_at": "2026-12-28T20:18:54.599241"
     },
     {
       "id": 1182947,
@@ -3402,7 +3590,7 @@
       ],
       "posted_at": "2026-11-30T09:49:17.730000",
       "first_seen_at": "2026-11-30T21:19:27.259911",
-      "last_seen_at": "2026-12-27T19:30:53.181302"
+      "last_seen_at": "2026-12-28T19:29:31.950498"
     },
     {
       "id": 1190255,
@@ -3468,67 +3656,7 @@
       ],
       "posted_at": "2026-11-30T08:19:32",
       "first_seen_at": "2026-12-03T18:44:44.053542",
-      "last_seen_at": "2026-12-27T22:52:28.500383"
-    },
-    {
-      "id": 1180440,
-      "title": "战略分析实习生 - TikTok Shop",
-      "company": "字节跳动",
-      "brand": "字节跳动",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/33YlcY3exEpJ1aK8WQ2pkJdd.png",
-      "company_tags": [
-        "internet",
-        "unicorn"
-      ],
-      "url": "https://jobs.bytedance.com/campus/position/7713797189373724933/detail",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "咨询/翻译/法律",
-      "subcategory": "咨询/调研",
-      "category_l3": "战略咨询",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "统计学类",
-        "管理学",
-        "管理科学与工程类"
-      ],
-      "graduation_requirement": "日常实习：面向全体在校生，为符合岗位要求的同学提供为期3个月及以上的项目实践机会。\n本科及以上学历在读，统计/经济/管理等相关专业优先；",
-      "major_requirement": "本科及以上学历在读，统计/经济/管理等相关专业优先；",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "Office",
-        "模型搭建",
-        "数据分析",
-        "问题拆解",
-        "行业研究分析"
-      ],
-      "posted_at": "2026-11-30T03:13:43.664000",
-      "first_seen_at": "2026-11-30T19:00:18.141420",
-      "last_seen_at": "2026-12-27T19:15:50.749656"
+      "last_seen_at": "2026-12-28T20:43:54.475746"
     },
     {
       "id": 1181553,
@@ -3587,7 +3715,7 @@
       ],
       "posted_at": "2026-11-30T00:00:00",
       "first_seen_at": "2026-11-30T19:32:36.566692",
-      "last_seen_at": "2026-12-27T20:55:05.517077"
+      "last_seen_at": "2026-12-28T20:59:14.205099"
     }
   ]
 }
