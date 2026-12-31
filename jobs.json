@@ -1,7 +1,59 @@
 {
-  "updated": "2026-12-30",
-  "from": "2026-12-01",
+  "updated": "2026-12-31",
+  "from": "2026-12-02",
   "jobs": [
+    {
+      "id": 1232771,
+      "title": "【实习】地质科学领域知识实习生-智能体系统中心",
+      "company": "上海人工智能实验室",
+      "brand": "上海人工智能实验室",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1IQ5QS2puQE9tuCbSxu3PS.png",
+      "company_tags": [],
+      "url": "https://www.shlab.org.cn/joinus/detail/7724948169130035519?mode=campus",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "咨询/翻译/法律",
+      "subcategory": "咨询/调研",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "地质学",
+        "资源勘查工程"
+      ],
+      "graduation_requirement": "地质学、地球科学、资源勘查等相关专业在读本科生或研究生。",
+      "major_requirement": "地质学、地球科学、资源勘查等相关专业在读本科生或研究生。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "文档整理能力"
+      ],
+      "posted_at": "2026-12-29T16:00:00",
+      "first_seen_at": "2026-12-30T21:16:24.471317",
+      "last_seen_at": "2026-12-30T21:18:22.413072"
+    },
     {
       "id": 1230480,
       "title": "日常实习—商业分析实习生—CTO【MJ021147】",
@@ -61,7 +113,7 @@
       ],
       "posted_at": "2026-12-29T07:44:16",
       "first_seen_at": "2026-12-29T20:48:39.411025",
-      "last_seen_at": "2026-12-29T20:50:46.368055"
+      "last_seen_at": "2026-12-30T20:50:23.025960"
     },
     {
       "id": 1229913,
@@ -127,7 +179,7 @@
       ],
       "posted_at": "2026-12-29T02:13:16",
       "first_seen_at": "2026-12-29T19:48:06.207809",
-      "last_seen_at": "2026-12-29T19:49:29.913100"
+      "last_seen_at": "2026-12-30T19:50:49.825083"
     },
     {
       "id": 1227528,
@@ -190,7 +242,7 @@
       ],
       "posted_at": "2026-12-28T05:16:27.552000",
       "first_seen_at": "2026-12-28T19:14:50.893718",
-      "last_seen_at": "2026-12-29T19:30:54.362034"
+      "last_seen_at": "2026-12-30T19:16:41.243905"
     },
     {
       "id": 1227847,
@@ -253,7 +305,7 @@
       ],
       "posted_at": "2026-12-28T01:59:29",
       "first_seen_at": "2026-12-28T19:47:58.951818",
-      "last_seen_at": "2026-12-29T19:48:06.207809"
+      "last_seen_at": "2026-12-30T19:50:49.825083"
     },
     {
       "id": 1227848,
@@ -314,7 +366,7 @@
       ],
       "posted_at": "2026-12-28T01:53:33",
       "first_seen_at": "2026-12-28T19:47:58.951818",
-      "last_seen_at": "2026-12-29T19:48:06.207809"
+      "last_seen_at": "2026-12-30T19:50:49.825083"
     },
     {
       "id": 1228430,
@@ -382,7 +434,7 @@
       ],
       "posted_at": "2026-12-27T16:00:00",
       "first_seen_at": "2026-12-28T20:46:43.396479",
-      "last_seen_at": "2026-12-29T19:55:01.140820"
+      "last_seen_at": "2026-12-30T20:56:42.225981"
     },
     {
       "id": 1228618,
@@ -427,7 +479,7 @@
       "skills": [],
       "posted_at": "2026-12-26T03:10:13",
       "first_seen_at": "2026-12-28T20:58:36.149212",
-      "last_seen_at": "2026-12-29T20:45:08.029599"
+      "last_seen_at": "2026-12-30T21:04:33.230334"
     },
     {
       "id": 1226762,
@@ -482,7 +534,7 @@
       ],
       "posted_at": "2026-12-25T07:20:36",
       "first_seen_at": "2026-12-25T22:20:43.053513",
-      "last_seen_at": "2026-12-29T22:28:45.350883"
+      "last_seen_at": "2026-12-30T22:22:50.332626"
     },
     {
       "id": 1225584,
@@ -535,7 +587,7 @@
       ],
       "posted_at": "2026-12-25T06:12:46",
       "first_seen_at": "2026-12-25T19:18:57.536794",
-      "last_seen_at": "2026-12-29T19:19:18.337543"
+      "last_seen_at": "2026-12-30T19:19:07.435792"
     },
     {
       "id": 1225758,
@@ -592,7 +644,7 @@
       ],
       "posted_at": "2026-12-24T19:15:25.778000",
       "first_seen_at": "2026-12-25T19:29:08.690114",
-      "last_seen_at": "2026-12-29T19:51:01.808009"
+      "last_seen_at": "2026-12-30T19:43:04.387454"
     },
     {
       "id": 1225503,
@@ -648,7 +700,7 @@
       ],
       "posted_at": "2026-12-24T16:00:00",
       "first_seen_at": "2026-12-25T19:11:36.817141",
-      "last_seen_at": "2026-12-29T19:23:34.308680"
+      "last_seen_at": "2026-12-30T19:13:38.108624"
     },
     {
       "id": 1223254,
@@ -715,7 +767,7 @@
       ],
       "posted_at": "2026-12-23T10:07:22",
       "first_seen_at": "2026-12-23T21:32:22.475469",
-      "last_seen_at": "2026-12-29T21:32:23.555644"
+      "last_seen_at": "2026-12-30T21:16:23.221466"
     },
     {
       "id": 1221802,
@@ -776,7 +828,7 @@
       ],
       "posted_at": "2026-12-23T00:10:33.082000",
       "first_seen_at": "2026-12-23T19:16:46.497887",
-      "last_seen_at": "2026-12-29T19:30:54.362034"
+      "last_seen_at": "2026-12-30T19:16:41.243905"
     },
     {
       "id": 1220772,
@@ -837,7 +889,7 @@
       ],
       "posted_at": "2026-12-22T06:26:12",
       "first_seen_at": "2026-12-22T20:28:21.914421",
-      "last_seen_at": "2026-12-29T20:30:57.543527"
+      "last_seen_at": "2026-12-30T20:12:25.850735"
     },
     {
       "id": 1220773,
@@ -897,7 +949,7 @@
       ],
       "posted_at": "2026-12-22T06:12:38",
       "first_seen_at": "2026-12-22T20:28:21.914421",
-      "last_seen_at": "2026-12-29T20:30:57.543527"
+      "last_seen_at": "2026-12-30T20:12:25.850735"
     },
     {
       "id": 1221163,
@@ -953,7 +1005,7 @@
       ],
       "posted_at": "2026-12-22T05:50:40",
       "first_seen_at": "2026-12-22T21:05:32.534926",
-      "last_seen_at": "2026-12-29T20:58:34.331080"
+      "last_seen_at": "2026-12-30T20:44:52.697069"
     },
     {
       "id": 1218414,
@@ -1015,7 +1067,7 @@
       ],
       "posted_at": "2026-12-21T12:03:25",
       "first_seen_at": "2026-12-21T20:20:23.648980",
-      "last_seen_at": "2026-12-29T20:30:57.543527"
+      "last_seen_at": "2026-12-30T20:12:25.850735"
     },
     {
       "id": 1218591,
@@ -1076,7 +1128,7 @@
       ],
       "posted_at": "2026-12-21T08:21:39",
       "first_seen_at": "2026-12-21T20:40:41.637547",
-      "last_seen_at": "2026-12-29T20:48:39.411025"
+      "last_seen_at": "2026-12-30T20:50:23.025960"
     },
     {
       "id": 1218523,
@@ -1139,7 +1191,7 @@
       ],
       "posted_at": "2026-12-21T01:04:42",
       "first_seen_at": "2026-12-21T20:35:37.179764",
-      "last_seen_at": "2026-12-29T20:51:48.323773"
+      "last_seen_at": "2026-12-30T20:46:57.694243"
     },
     {
       "id": 1218478,
@@ -1198,7 +1250,7 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T20:29:11.364631",
-      "last_seen_at": "2026-12-29T21:10:22.583798"
+      "last_seen_at": "2026-12-30T21:10:25.245863"
     },
     {
       "id": 1217178,
@@ -1260,7 +1312,7 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-20T21:12:24.201819",
-      "last_seen_at": "2026-12-29T21:10:22.583798"
+      "last_seen_at": "2026-12-30T21:10:25.245863"
     },
     {
       "id": 1214192,
@@ -1320,7 +1372,7 @@
       ],
       "posted_at": "2026-12-17T09:38:05",
       "first_seen_at": "2026-12-17T19:49:40.037821",
-      "last_seen_at": "2026-12-29T19:48:06.207809"
+      "last_seen_at": "2026-12-30T19:50:49.825083"
     },
     {
       "id": 1213325,
@@ -1375,7 +1427,7 @@
       ],
       "posted_at": "2026-12-17T01:36:43.666000",
       "first_seen_at": "2026-12-17T19:11:01.081552",
-      "last_seen_at": "2026-12-29T19:30:54.362034"
+      "last_seen_at": "2026-12-30T19:16:41.243905"
     },
     {
       "id": 1213407,
@@ -1431,7 +1483,7 @@
       ],
       "posted_at": "2026-12-16T21:40:40",
       "first_seen_at": "2026-12-17T19:11:55.056934",
-      "last_seen_at": "2026-12-29T20:01:35.622190"
+      "last_seen_at": "2026-12-30T19:31:21.779695"
     },
     {
       "id": 1211604,
@@ -1486,7 +1538,7 @@
       ],
       "posted_at": "2026-12-16T04:17:35",
       "first_seen_at": "2026-12-16T19:35:15.046577",
-      "last_seen_at": "2026-12-29T20:30:57.543527"
+      "last_seen_at": "2026-12-30T20:12:25.850735"
     },
     {
       "id": 1212489,
@@ -1544,7 +1596,7 @@
       ],
       "posted_at": "2026-12-15T18:26:56",
       "first_seen_at": "2026-12-16T20:54:20.694102",
-      "last_seen_at": "2026-12-29T21:06:23.421372"
+      "last_seen_at": "2026-12-30T20:55:17.428141"
     },
     {
       "id": 1212479,
@@ -1601,7 +1653,7 @@
       ],
       "posted_at": "2026-12-15T18:26:56",
       "first_seen_at": "2026-12-16T20:53:15.235281",
-      "last_seen_at": "2026-12-29T21:03:17.293160"
+      "last_seen_at": "2026-12-30T20:54:59.703675"
     },
     {
       "id": 1211394,
@@ -1657,7 +1709,7 @@
       ],
       "posted_at": "2026-12-15T16:00:00",
       "first_seen_at": "2026-12-16T19:19:28.464261",
-      "last_seen_at": "2026-12-29T19:19:48.086202"
+      "last_seen_at": "2026-12-30T19:21:42.267968"
     },
     {
       "id": 1211393,
@@ -1716,7 +1768,7 @@
       ],
       "posted_at": "2026-12-15T16:00:00",
       "first_seen_at": "2026-12-16T19:19:28.464261",
-      "last_seen_at": "2026-12-29T19:19:48.086202"
+      "last_seen_at": "2026-12-30T19:21:42.267968"
     },
     {
       "id": 1211183,
@@ -1783,7 +1835,7 @@
       ],
       "posted_at": "2026-12-15T16:00:00",
       "first_seen_at": "2026-12-16T19:05:07.887108",
-      "last_seen_at": "2026-12-29T20:26:57.312187"
+      "last_seen_at": "2026-12-30T20:08:23.193399"
     },
     {
       "id": 1207689,
@@ -1838,7 +1890,7 @@
       "skills": [],
       "posted_at": "2026-12-14T09:28:49",
       "first_seen_at": "2026-12-14T20:58:36.327268",
-      "last_seen_at": "2026-12-29T20:48:39.411025"
+      "last_seen_at": "2026-12-30T20:50:23.025960"
     },
     {
       "id": 1207699,
@@ -1896,7 +1948,7 @@
       ],
       "posted_at": "2026-12-14T03:02:47",
       "first_seen_at": "2026-12-14T21:00:28.028542",
-      "last_seen_at": "2026-12-29T21:16:06.150846"
+      "last_seen_at": "2026-12-30T21:11:12.250812"
     },
     {
       "id": 1207395,
@@ -1952,7 +2004,7 @@
       ],
       "posted_at": "2026-12-13T16:00:00",
       "first_seen_at": "2026-12-14T20:28:53.027173",
-      "last_seen_at": "2026-12-29T20:26:57.312187"
+      "last_seen_at": "2026-12-30T20:08:23.193399"
     },
     {
       "id": 1205852,
@@ -2010,7 +2062,7 @@
       ],
       "posted_at": "2026-12-11T06:35:21",
       "first_seen_at": "2026-12-12T04:54:58.358683",
-      "last_seen_at": "2026-12-29T22:28:45.350883"
+      "last_seen_at": "2026-12-30T22:22:50.332626"
     },
     {
       "id": 1204724,
@@ -2072,7 +2124,7 @@
       ],
       "posted_at": "2026-12-11T06:25:54",
       "first_seen_at": "2026-12-11T20:22:48.057916",
-      "last_seen_at": "2026-12-29T19:48:06.207809"
+      "last_seen_at": "2026-12-30T19:50:49.825083"
     },
     {
       "id": 1204570,
@@ -2125,7 +2177,7 @@
       ],
       "posted_at": "2026-12-10T21:54:14.934000",
       "first_seen_at": "2026-12-11T19:55:30.608773",
-      "last_seen_at": "2026-12-29T19:43:04.600956"
+      "last_seen_at": "2026-12-30T19:43:05.017888"
     },
     {
       "id": 1198900,
@@ -2183,7 +2235,7 @@
       ],
       "posted_at": "2026-12-08T19:25:55.473000",
       "first_seen_at": "2026-12-09T19:07:03.471708",
-      "last_seen_at": "2026-12-29T19:30:54.362034"
+      "last_seen_at": "2026-12-30T19:16:41.243905"
     },
     {
       "id": 1200051,
@@ -2239,7 +2291,7 @@
       ],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-09T20:15:57.880960",
-      "last_seen_at": "2026-12-29T20:26:57.312187"
+      "last_seen_at": "2026-12-30T20:08:23.193399"
     },
     {
       "id": 1200048,
@@ -2294,7 +2346,7 @@
       ],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-09T20:15:57.880960",
-      "last_seen_at": "2026-12-29T20:26:57.312187"
+      "last_seen_at": "2026-12-30T20:08:23.193399"
     },
     {
       "id": 1198561,
@@ -2353,70 +2405,7 @@
       ],
       "posted_at": "2026-12-08T02:57:06",
       "first_seen_at": "2026-12-08T21:10:51.430924",
-      "last_seen_at": "2026-12-29T20:49:05.435255"
-    },
-    {
-      "id": 1197795,
-      "title": "创新与商业战略实习生-M",
-      "company": "博世(中国)投资有限公司",
-      "brand": "博世",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/48cocE30inch2ndwNd2ycOw5.png",
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://app.mokahr.com/campus-recruitment/bosch/75909#/job/1cb95c03-a1f9-4f6b-9977-ef831769108f",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "咨询/翻译/法律",
-      "subcategory": "咨询/调研",
-      "category_l3": "战略咨询",
-      "education_min": "master",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [
-        "金融学类",
-        "管理科学与工程类",
-        "工商管理",
-        "商业人工智能"
-      ],
-      "graduation_requirement": "教育背景：硕士或博士在读，商业、管理、金融、数据分析或相关工科专业优先。",
-      "major_requirement": "教育背景：硕士或博士在读，商业、管理、金融、数据分析或相关工科专业优先。",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "搜集、核验和整理多来源信息",
-        "结构化分析能力",
-        "数据分析及财务测算能力",
-        "Excel",
-        "PowerPoint",
-        "中文和英语口语及书面沟通能力",
-        "商业敏锐度",
-        "结构化思维"
-      ],
-      "posted_at": "2026-12-08T01:41:43",
-      "first_seen_at": "2026-12-08T20:19:54.968783",
-      "last_seen_at": "2026-12-29T21:27:51.036766"
+      "last_seen_at": "2026-12-30T21:05:11.881025"
     },
     {
       "id": 1212329,
@@ -2471,7 +2460,7 @@
       ],
       "posted_at": "2026-12-07T16:00:00",
       "first_seen_at": "2026-12-16T20:38:43.621994",
-      "last_seen_at": "2026-12-29T20:55:17.078827"
+      "last_seen_at": "2026-12-30T21:16:24.471317"
     },
     {
       "id": 1197941,
@@ -2527,7 +2516,7 @@
       ],
       "posted_at": "2026-12-07T16:00:00",
       "first_seen_at": "2026-12-08T20:24:59.747513",
-      "last_seen_at": "2026-12-29T20:26:57.312187"
+      "last_seen_at": "2026-12-30T20:08:23.193399"
     },
     {
       "id": 1195421,
@@ -2580,7 +2569,7 @@
       ],
       "posted_at": "2026-12-06T22:29:47",
       "first_seen_at": "2026-12-07T20:18:56.807134",
-      "last_seen_at": "2026-12-29T20:22:23.461974"
+      "last_seen_at": "2026-12-30T20:06:23.269687"
     },
     {
       "id": 1193474,
@@ -2635,7 +2624,7 @@
       ],
       "posted_at": "2026-12-04T13:11:35",
       "first_seen_at": "2026-12-04T21:34:46.435709",
-      "last_seen_at": "2026-12-29T22:28:45.350883"
+      "last_seen_at": "2026-12-30T22:22:50.332626"
     },
     {
       "id": 1193216,
@@ -2692,7 +2681,7 @@
       ],
       "posted_at": "2026-12-04T02:29:57",
       "first_seen_at": "2026-12-04T21:02:04.487041",
-      "last_seen_at": "2026-12-29T20:02:04.802256"
+      "last_seen_at": "2026-12-30T20:03:50.226932"
     },
     {
       "id": 1210987,
@@ -2820,61 +2809,7 @@
       ],
       "posted_at": "2026-12-03T01:34:34",
       "first_seen_at": "2026-12-03T19:51:54.169851",
-      "last_seen_at": "2026-12-29T22:38:27.785196"
-    },
-    {
-      "id": 1186626,
-      "title": "印尼语翻译审校",
-      "company": "掌阅科技",
-      "brand": "掌阅科技",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/RLD2ZJW4ETaG8kf1X6m5u.png",
-      "company_tags": [
-        "unicorn",
-        "listed"
-      ],
-      "url": "https://q7w8vltyes.jobs.feishu.cn/zhangyue/position/7714989452841945398/detail",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "咨询/翻译/法律",
-      "subcategory": "翻译",
-      "category_l3": "其他语种翻译",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "文学"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "翻译（印尼语）专业本科及以上学历，持有印尼语相关语言证书",
-      "major_status": "required",
-      "overseas_students": true,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "印尼语相关语言证书"
-      ],
-      "posted_at": "2026-12-03T00:22:30.131000",
-      "first_seen_at": "2026-12-03T16:55:50.735236",
-      "last_seen_at": "2026-12-29T19:43:04.600956"
+      "last_seen_at": "2026-12-30T22:32:44.595262"
     },
     {
       "id": 1186627,
@@ -2930,7 +2865,7 @@
       ],
       "posted_at": "2026-12-03T00:17:55.598000",
       "first_seen_at": "2026-12-03T16:55:50.735236",
-      "last_seen_at": "2026-12-29T19:43:04.600956"
+      "last_seen_at": "2026-12-30T19:43:05.017888"
     },
     {
       "id": 1186628,
@@ -2987,7 +2922,7 @@
       ],
       "posted_at": "2026-12-03T00:12:43.696000",
       "first_seen_at": "2026-12-03T16:55:50.735236",
-      "last_seen_at": "2026-12-29T19:43:04.600956"
+      "last_seen_at": "2026-12-30T19:43:05.017888"
     },
     {
       "id": 1186631,
@@ -3041,7 +2976,65 @@
       ],
       "posted_at": "2026-12-03T00:07:11.382000",
       "first_seen_at": "2026-12-03T16:55:50.735236",
-      "last_seen_at": "2026-12-29T19:43:04.600956"
+      "last_seen_at": "2026-12-30T19:43:05.017888"
+    },
+    {
+      "id": 1186633,
+      "title": "法语AI译后编辑",
+      "company": "掌阅科技",
+      "brand": "掌阅科技",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/RLD2ZJW4ETaG8kf1X6m5u.png",
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://q7w8vltyes.jobs.feishu.cn/zhangyue/position/7714982962995579179/detail",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "咨询/翻译/法律",
+      "subcategory": "翻译",
+      "category_l3": "法语翻译",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "法语"
+      ],
+      "graduation_requirement": "法语相关专业本科及以上学历，面向2027届毕业生，具备扎实的法语语言功底，持有法语专业八级、DALF C1/C2 等语言证书。\n面向2027届毕业生，实习期间表现优秀的同学可转正。",
+      "major_requirement": "法语相关专业本科及以上学历",
+      "major_status": "required",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "法语语言功底",
+        "法语专业八级",
+        "DALF C1/C2"
+      ],
+      "posted_at": "2026-12-02T23:58:14.245000",
+      "first_seen_at": "2026-12-03T16:55:50.735236",
+      "last_seen_at": "2026-12-30T19:43:05.017888"
     },
     {
       "id": 1189296,
@@ -3097,7 +3090,7 @@
       ],
       "posted_at": "2026-12-02T09:21:43",
       "first_seen_at": "2026-12-03T18:08:43.983403",
-      "last_seen_at": "2026-12-29T20:02:04.802256"
+      "last_seen_at": "2026-12-30T20:03:50.226932"
     },
     {
       "id": 1187431,
@@ -3146,7 +3139,7 @@
       ],
       "posted_at": "2026-12-02T08:13:14",
       "first_seen_at": "2026-12-03T17:35:27.370293",
-      "last_seen_at": "2026-12-29T19:51:13.934500"
+      "last_seen_at": "2026-12-30T19:52:49.051260"
     },
     {
       "id": 1189565,
@@ -3200,149 +3193,7 @@
       ],
       "posted_at": "2026-12-02T02:31:25",
       "first_seen_at": "2026-12-03T18:15:58.957010",
-      "last_seen_at": "2026-12-29T20:48:39.411025"
-    },
-    {
-      "id": 1190249,
-      "title": "咨询 - 网络安全、数据与技术风险咨询 - 冬季实习生",
-      "company": "普华永道",
-      "brand": "普华永道",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/diSPA12eb1T1u1lbd2BIqWk.jpg",
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://app.mokahr.com/campus-recruitment/pwc/148260#/job/05900107-2e4e-4bd9-80b0-e84cf33fe4af",
-      "status": "open",
-      "cities": [
-        "上海",
-        "广州",
-        "深圳"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        },
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "广州"
-        },
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "深圳"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "咨询/翻译/法律",
-      "subcategory": "咨询/调研",
-      "category_l3": "IT咨询顾问",
-      "education_min": null,
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "专业服务"
-      ],
-      "majors": [],
-      "graduation_requirement": "我们正在寻找来自任何学科、充满动力和热情、渴望与我们一起学习和成长的毕业生。",
-      "major_requirement": "我们正在寻找来自任何学科、充满动力和热情、渴望与我们一起学习和成长的毕业生。",
-      "major_status": "unrestricted",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "商业洞察力",
-        "IT系统、技术基础设施及云计算的应用",
-        "分析能力",
-        "沟通与人际交往能力",
-        "组织能力",
-        "英语",
-        "普通话",
-        "粤语",
-        "日语"
-      ],
-      "posted_at": "2026-12-01T07:04:14",
-      "first_seen_at": "2026-12-03T18:44:44.053542",
-      "last_seen_at": "2026-12-29T20:50:06.217416"
-    },
-    {
-      "id": 1189320,
-      "title": "咨询 - 网络安全、数据与技术风险咨询 - 冬季实习生",
-      "company": "普华永道",
-      "brand": "普华永道",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/diSPA12eb1T1u1lbd2BIqWk.jpg",
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://app.mokahr.com/campus-recruitment/pwc/148260#/job/05900107-2e4e-4bd9-80b0-e84cf33fe4af",
-      "status": "open",
-      "cities": [
-        "上海",
-        "广州",
-        "深圳"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        },
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "广州"
-        },
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "深圳"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "咨询/翻译/法律",
-      "subcategory": "咨询/调研",
-      "category_l3": "IT咨询顾问",
-      "education_min": null,
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "专业服务"
-      ],
-      "majors": [],
-      "graduation_requirement": "我们正在寻找来自任何学科、充满动力和热情、渴望与我们一起学习和成长的毕业生。",
-      "major_requirement": "我们正在寻找来自任何学科、充满动力和热情、渴望与我们一起学习和成长的毕业生。",
-      "major_status": "unrestricted",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "客户服务相关的经验",
-        "商业洞察力",
-        "分析能力",
-        "沟通与人际交往能力",
-        "组织能力",
-        "英语",
-        "普通话",
-        "粤语",
-        "日语"
-      ],
-      "posted_at": "2026-12-01T07:04:14",
-      "first_seen_at": "2026-12-03T18:09:04.288904",
-      "last_seen_at": "2026-12-29T20:06:35.193165"
+      "last_seen_at": "2026-12-30T20:50:23.025960"
     }
   ]
 }
