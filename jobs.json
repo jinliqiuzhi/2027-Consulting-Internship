@@ -1,7 +1,121 @@
 {
-  "updated": "2026-12-31",
-  "from": "2026-12-02",
+  "updated": "2027-01-01",
+  "from": "2026-12-03",
   "jobs": [
+    {
+      "id": 1233181,
+      "title": "【28届校招储备】本地化英语配音实习生",
+      "company": "莉莉丝",
+      "brand": "莉莉丝",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4fGSXLcUAcv6zCfUvH9Km.png",
+      "company_tags": [
+        "unicorn"
+      ],
+      "url": "https://lilithgames.jobs.feishu.cn/intern/position/7725284801204406566/detail",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "咨询/翻译/法律",
+      "subcategory": "翻译",
+      "category_l3": "英语翻译",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "语言学",
+        "翻译"
+      ],
+      "graduation_requirement": "【28届校招储备】本地化英语配音实习生\n本科或研究生在读，语言类、翻译、本地化、语言学等相关专业优先。",
+      "major_requirement": "本科或研究生在读，语言类、翻译、本地化、语言学等相关专业优先。",
+      "major_status": "unknown",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [
+        2028
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "中英文能力"
+      ],
+      "posted_at": "2026-12-30T18:12:39.880000",
+      "first_seen_at": "2026-12-31T19:23:08.296723",
+      "last_seen_at": "2026-12-31T19:25:19.705368"
+    },
+    {
+      "id": 1233179,
+      "title": "【28届校招储备】本地化英语配音实习生",
+      "company": "莉莉丝",
+      "brand": "莉莉丝",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4fGSXLcUAcv6zCfUvH9Km.png",
+      "company_tags": [
+        "unicorn"
+      ],
+      "url": "https://lilithgames.jobs.feishu.cn/campus/position/7725284801204406566/detail",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "咨询/翻译/法律",
+      "subcategory": "翻译",
+      "category_l3": "英语翻译",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "英语",
+        "语言学",
+        "翻译"
+      ],
+      "graduation_requirement": "【28届校招储备】本地化英语配音实习生\n本科或研究生在读，语言类、翻译、本地化、语言学等相关专业优先。",
+      "major_requirement": "本科或研究生在读，语言类、翻译、本地化、语言学等相关专业优先。",
+      "major_status": "unknown",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [
+        2028
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "中英文能力良好",
+        "配音、声优或音频制作流程"
+      ],
+      "posted_at": "2026-12-30T18:12:39.880000",
+      "first_seen_at": "2026-12-31T19:23:06.152781",
+      "last_seen_at": "2026-12-31T19:25:15.095859"
+    },
     {
       "id": 1232771,
       "title": "【实习】地质科学领域知识实习生-智能体系统中心",
@@ -52,7 +166,7 @@
       ],
       "posted_at": "2026-12-29T16:00:00",
       "first_seen_at": "2026-12-30T21:16:24.471317",
-      "last_seen_at": "2026-12-30T21:18:22.413072"
+      "last_seen_at": "2026-12-31T20:38:54.190583"
     },
     {
       "id": 1230480,
@@ -113,7 +227,7 @@
       ],
       "posted_at": "2026-12-29T07:44:16",
       "first_seen_at": "2026-12-29T20:48:39.411025",
-      "last_seen_at": "2026-12-30T20:50:23.025960"
+      "last_seen_at": "2026-12-31T20:56:24.016126"
     },
     {
       "id": 1229913,
@@ -179,7 +293,7 @@
       ],
       "posted_at": "2026-12-29T02:13:16",
       "first_seen_at": "2026-12-29T19:48:06.207809",
-      "last_seen_at": "2026-12-30T19:50:49.825083"
+      "last_seen_at": "2026-12-31T20:44:05.267375"
     },
     {
       "id": 1227528,
@@ -242,7 +356,7 @@
       ],
       "posted_at": "2026-12-28T05:16:27.552000",
       "first_seen_at": "2026-12-28T19:14:50.893718",
-      "last_seen_at": "2026-12-30T19:16:41.243905"
+      "last_seen_at": "2026-12-31T19:23:08.141415"
     },
     {
       "id": 1227847,
@@ -305,7 +419,7 @@
       ],
       "posted_at": "2026-12-28T01:59:29",
       "first_seen_at": "2026-12-28T19:47:58.951818",
-      "last_seen_at": "2026-12-30T19:50:49.825083"
+      "last_seen_at": "2026-12-31T20:44:05.267375"
     },
     {
       "id": 1227848,
@@ -366,7 +480,7 @@
       ],
       "posted_at": "2026-12-28T01:53:33",
       "first_seen_at": "2026-12-28T19:47:58.951818",
-      "last_seen_at": "2026-12-30T19:50:49.825083"
+      "last_seen_at": "2026-12-31T20:44:05.267375"
     },
     {
       "id": 1228430,
@@ -434,7 +548,7 @@
       ],
       "posted_at": "2026-12-27T16:00:00",
       "first_seen_at": "2026-12-28T20:46:43.396479",
-      "last_seen_at": "2026-12-30T20:56:42.225981"
+      "last_seen_at": "2026-12-31T20:57:09.948774"
     },
     {
       "id": 1228618,
@@ -479,7 +593,7 @@
       "skills": [],
       "posted_at": "2026-12-26T03:10:13",
       "first_seen_at": "2026-12-28T20:58:36.149212",
-      "last_seen_at": "2026-12-30T21:04:33.230334"
+      "last_seen_at": "2026-12-31T20:28:53.725168"
     },
     {
       "id": 1226762,
@@ -534,7 +648,7 @@
       ],
       "posted_at": "2026-12-25T07:20:36",
       "first_seen_at": "2026-12-25T22:20:43.053513",
-      "last_seen_at": "2026-12-30T22:22:50.332626"
+      "last_seen_at": "2026-12-31T22:47:11.720167"
     },
     {
       "id": 1225584,
@@ -587,7 +701,64 @@
       ],
       "posted_at": "2026-12-25T06:12:46",
       "first_seen_at": "2026-12-25T19:18:57.536794",
-      "last_seen_at": "2026-12-30T19:19:07.435792"
+      "last_seen_at": "2026-12-31T19:30:12.422490"
+    },
+    {
+      "id": 1233527,
+      "title": "俄语本地化实习生",
+      "company": "叠纸游戏",
+      "brand": "叠纸游戏",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2TPbfpiVKut1ZbO3l36vqan.png",
+      "company_tags": [
+        "unicorn"
+      ],
+      "url": "https://career.papegames.com/social/position/7723052858480740635/detail",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "咨询/翻译/法律",
+      "subcategory": "翻译",
+      "category_l3": "俄语翻译",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "俄语",
+        "翻译"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "俄语语言文学、翻译专业背景，或具备俄语国家留学经验者优先",
+      "major_status": "unknown",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "俄语理解与表达能力",
+        "Excel 等基础办公软件",
+        "Xbench 等 CAT/QA 工具",
+        "自主信息检索能力"
+      ],
+      "posted_at": "2026-12-24T19:19:49.070000",
+      "first_seen_at": "2026-12-31T19:48:57.084198",
+      "last_seen_at": "2026-12-31T19:50:39.183785"
     },
     {
       "id": 1225758,
@@ -644,7 +815,7 @@
       ],
       "posted_at": "2026-12-24T19:15:25.778000",
       "first_seen_at": "2026-12-25T19:29:08.690114",
-      "last_seen_at": "2026-12-30T19:43:04.387454"
+      "last_seen_at": "2026-12-31T19:48:57.084198"
     },
     {
       "id": 1225503,
@@ -700,7 +871,7 @@
       ],
       "posted_at": "2026-12-24T16:00:00",
       "first_seen_at": "2026-12-25T19:11:36.817141",
-      "last_seen_at": "2026-12-30T19:13:38.108624"
+      "last_seen_at": "2026-12-31T19:15:56.164164"
     },
     {
       "id": 1223254,
@@ -767,7 +938,7 @@
       ],
       "posted_at": "2026-12-23T10:07:22",
       "first_seen_at": "2026-12-23T21:32:22.475469",
-      "last_seen_at": "2026-12-30T21:16:23.221466"
+      "last_seen_at": "2026-12-31T21:36:23.570837"
     },
     {
       "id": 1221802,
@@ -828,7 +999,7 @@
       ],
       "posted_at": "2026-12-23T00:10:33.082000",
       "first_seen_at": "2026-12-23T19:16:46.497887",
-      "last_seen_at": "2026-12-30T19:16:41.243905"
+      "last_seen_at": "2026-12-31T19:23:08.141415"
     },
     {
       "id": 1220772,
@@ -889,7 +1060,7 @@
       ],
       "posted_at": "2026-12-22T06:26:12",
       "first_seen_at": "2026-12-22T20:28:21.914421",
-      "last_seen_at": "2026-12-30T20:12:25.850735"
+      "last_seen_at": "2026-12-31T20:27:45.506081"
     },
     {
       "id": 1220773,
@@ -949,7 +1120,7 @@
       ],
       "posted_at": "2026-12-22T06:12:38",
       "first_seen_at": "2026-12-22T20:28:21.914421",
-      "last_seen_at": "2026-12-30T20:12:25.850735"
+      "last_seen_at": "2026-12-31T20:27:45.506081"
     },
     {
       "id": 1221163,
@@ -1005,7 +1176,7 @@
       ],
       "posted_at": "2026-12-22T05:50:40",
       "first_seen_at": "2026-12-22T21:05:32.534926",
-      "last_seen_at": "2026-12-30T20:44:52.697069"
+      "last_seen_at": "2026-12-31T21:01:12.983690"
     },
     {
       "id": 1218414,
@@ -1067,7 +1238,7 @@
       ],
       "posted_at": "2026-12-21T12:03:25",
       "first_seen_at": "2026-12-21T20:20:23.648980",
-      "last_seen_at": "2026-12-30T20:12:25.850735"
+      "last_seen_at": "2026-12-31T20:27:45.506081"
     },
     {
       "id": 1218591,
@@ -1128,7 +1299,7 @@
       ],
       "posted_at": "2026-12-21T08:21:39",
       "first_seen_at": "2026-12-21T20:40:41.637547",
-      "last_seen_at": "2026-12-30T20:50:23.025960"
+      "last_seen_at": "2026-12-31T20:56:24.016126"
     },
     {
       "id": 1218523,
@@ -1191,7 +1362,7 @@
       ],
       "posted_at": "2026-12-21T01:04:42",
       "first_seen_at": "2026-12-21T20:35:37.179764",
-      "last_seen_at": "2026-12-30T20:46:57.694243"
+      "last_seen_at": "2026-12-31T23:16:02.533758"
     },
     {
       "id": 1218478,
@@ -1250,7 +1421,7 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T20:29:11.364631",
-      "last_seen_at": "2026-12-30T21:10:25.245863"
+      "last_seen_at": "2026-12-31T20:20:42.387811"
     },
     {
       "id": 1217178,
@@ -1312,7 +1483,7 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-20T21:12:24.201819",
-      "last_seen_at": "2026-12-30T21:10:25.245863"
+      "last_seen_at": "2026-12-31T20:20:42.387811"
     },
     {
       "id": 1214192,
@@ -1372,7 +1543,7 @@
       ],
       "posted_at": "2026-12-17T09:38:05",
       "first_seen_at": "2026-12-17T19:49:40.037821",
-      "last_seen_at": "2026-12-30T19:50:49.825083"
+      "last_seen_at": "2026-12-31T20:44:05.267375"
     },
     {
       "id": 1213325,
@@ -1427,7 +1598,7 @@
       ],
       "posted_at": "2026-12-17T01:36:43.666000",
       "first_seen_at": "2026-12-17T19:11:01.081552",
-      "last_seen_at": "2026-12-30T19:16:41.243905"
+      "last_seen_at": "2026-12-31T19:23:08.141415"
     },
     {
       "id": 1213407,
@@ -1483,7 +1654,7 @@
       ],
       "posted_at": "2026-12-16T21:40:40",
       "first_seen_at": "2026-12-17T19:11:55.056934",
-      "last_seen_at": "2026-12-30T19:31:21.779695"
+      "last_seen_at": "2026-12-31T20:03:39.190484"
     },
     {
       "id": 1211604,
@@ -1538,7 +1709,7 @@
       ],
       "posted_at": "2026-12-16T04:17:35",
       "first_seen_at": "2026-12-16T19:35:15.046577",
-      "last_seen_at": "2026-12-30T20:12:25.850735"
+      "last_seen_at": "2026-12-31T20:27:45.506081"
     },
     {
       "id": 1212489,
@@ -1596,7 +1767,7 @@
       ],
       "posted_at": "2026-12-15T18:26:56",
       "first_seen_at": "2026-12-16T20:54:20.694102",
-      "last_seen_at": "2026-12-30T20:55:17.428141"
+      "last_seen_at": "2026-12-31T21:12:23.484074"
     },
     {
       "id": 1212479,
@@ -1653,122 +1824,7 @@
       ],
       "posted_at": "2026-12-15T18:26:56",
       "first_seen_at": "2026-12-16T20:53:15.235281",
-      "last_seen_at": "2026-12-30T20:54:59.703675"
-    },
-    {
-      "id": 1211394,
-      "title": "项目助理",
-      "company": "中咨管理顾问有限责任公司",
-      "brand": "中咨管理顾问",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/VVQqn3su8wE2oaamK1W8vl8.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=231683886835303703",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "咨询/翻译/法律",
-      "subcategory": "咨询/调研",
-      "category_l3": "咨询项目管理",
-      "education_min": "master",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "专业服务"
-      ],
-      "majors": [],
-      "graduation_requirement": "在校生",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "在校生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 100,
-      "salary_max": 200,
-      "skills": [
-        "研究分析能力",
-        "信息检索、数据整理、逻辑分析能力",
-        "商务沟通、跨团队协作能力",
-        "文字功底",
-        "文案撰写和PPT制作能力",
-        "Excel、Word、PPT等办公软件"
-      ],
-      "posted_at": "2026-12-15T16:00:00",
-      "first_seen_at": "2026-12-16T19:19:28.464261",
-      "last_seen_at": "2026-12-30T19:21:42.267968"
-    },
-    {
-      "id": 1211393,
-      "title": "管理咨询实习生（日常实习）",
-      "company": "中咨管理顾问有限责任公司",
-      "brand": "中咨管理顾问",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/VVQqn3su8wE2oaamK1W8vl8.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=231684170252813584",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "咨询/翻译/法律",
-      "subcategory": "咨询/调研",
-      "category_l3": "企业管理咨询",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "专业服务"
-      ],
-      "majors": [
-        "经济学",
-        "金融学",
-        "管理学",
-        "工商管理"
-      ],
-      "graduation_requirement": "出勤要求：在校生需保证每周至少4天到岗，实习期3个月以上；",
-      "major_requirement": "学历背景：本科及以上学历，管理学、经济学、金融学、工商管理等相关专业优先；",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "在校生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 100,
-      "salary_max": 150,
-      "skills": [
-        "逻辑分析能力",
-        "沟通表达能力",
-        "PPT、Excel等办公软件",
-        "报告撰写与方案设计"
-      ],
-      "posted_at": "2026-12-15T16:00:00",
-      "first_seen_at": "2026-12-16T19:19:28.464261",
-      "last_seen_at": "2026-12-30T19:21:42.267968"
+      "last_seen_at": "2026-12-31T21:16:25.485603"
     },
     {
       "id": 1211183,
@@ -1835,7 +1891,7 @@
       ],
       "posted_at": "2026-12-15T16:00:00",
       "first_seen_at": "2026-12-16T19:05:07.887108",
-      "last_seen_at": "2026-12-30T20:08:23.193399"
+      "last_seen_at": "2026-12-31T20:20:23.367580"
     },
     {
       "id": 1207689,
@@ -1890,7 +1946,7 @@
       "skills": [],
       "posted_at": "2026-12-14T09:28:49",
       "first_seen_at": "2026-12-14T20:58:36.327268",
-      "last_seen_at": "2026-12-30T20:50:23.025960"
+      "last_seen_at": "2026-12-31T20:56:24.016126"
     },
     {
       "id": 1207699,
@@ -1948,7 +2004,7 @@
       ],
       "posted_at": "2026-12-14T03:02:47",
       "first_seen_at": "2026-12-14T21:00:28.028542",
-      "last_seen_at": "2026-12-30T21:11:12.250812"
+      "last_seen_at": "2027-01-01T00:19:01.479497"
     },
     {
       "id": 1207395,
@@ -2004,7 +2060,7 @@
       ],
       "posted_at": "2026-12-13T16:00:00",
       "first_seen_at": "2026-12-14T20:28:53.027173",
-      "last_seen_at": "2026-12-30T20:08:23.193399"
+      "last_seen_at": "2026-12-31T20:20:23.367580"
     },
     {
       "id": 1205852,
@@ -2062,7 +2118,7 @@
       ],
       "posted_at": "2026-12-11T06:35:21",
       "first_seen_at": "2026-12-12T04:54:58.358683",
-      "last_seen_at": "2026-12-30T22:22:50.332626"
+      "last_seen_at": "2026-12-31T22:47:11.720167"
     },
     {
       "id": 1204724,
@@ -2124,60 +2180,7 @@
       ],
       "posted_at": "2026-12-11T06:25:54",
       "first_seen_at": "2026-12-11T20:22:48.057916",
-      "last_seen_at": "2026-12-30T19:50:49.825083"
-    },
-    {
-      "id": 1204570,
-      "title": "阿拉伯语翻译审校",
-      "company": "掌阅科技",
-      "brand": "掌阅科技",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/RLD2ZJW4ETaG8kf1X6m5u.png",
-      "company_tags": [
-        "unicorn",
-        "listed"
-      ],
-      "url": "https://q7w8vltyes.jobs.feishu.cn/zhangyue/position/7717919831157492004/detail",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "咨询/翻译/法律",
-      "subcategory": "翻译",
-      "category_l3": "其他语种翻译",
-      "education_min": null,
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "阿语专四",
-        "双语互译能力"
-      ],
-      "posted_at": "2026-12-10T21:54:14.934000",
-      "first_seen_at": "2026-12-11T19:55:30.608773",
-      "last_seen_at": "2026-12-30T19:43:05.017888"
+      "last_seen_at": "2026-12-31T20:44:05.267375"
     },
     {
       "id": 1198900,
@@ -2235,7 +2238,7 @@
       ],
       "posted_at": "2026-12-08T19:25:55.473000",
       "first_seen_at": "2026-12-09T19:07:03.471708",
-      "last_seen_at": "2026-12-30T19:16:41.243905"
+      "last_seen_at": "2026-12-31T19:23:08.141415"
     },
     {
       "id": 1200051,
@@ -2291,7 +2294,7 @@
       ],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-09T20:15:57.880960",
-      "last_seen_at": "2026-12-30T20:08:23.193399"
+      "last_seen_at": "2026-12-31T20:20:23.367580"
     },
     {
       "id": 1200048,
@@ -2346,7 +2349,7 @@
       ],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-09T20:15:57.880960",
-      "last_seen_at": "2026-12-30T20:08:23.193399"
+      "last_seen_at": "2026-12-31T20:20:23.367580"
     },
     {
       "id": 1198561,
@@ -2405,7 +2408,7 @@
       ],
       "posted_at": "2026-12-08T02:57:06",
       "first_seen_at": "2026-12-08T21:10:51.430924",
-      "last_seen_at": "2026-12-30T21:05:11.881025"
+      "last_seen_at": "2026-12-31T21:13:10.698234"
     },
     {
       "id": 1212329,
@@ -2460,63 +2463,7 @@
       ],
       "posted_at": "2026-12-07T16:00:00",
       "first_seen_at": "2026-12-16T20:38:43.621994",
-      "last_seen_at": "2026-12-30T21:16:24.471317"
-    },
-    {
-      "id": 1197941,
-      "title": "战略规划实习生（J107852）",
-      "company": "百度",
-      "brand": "百度",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/kmj3A3Y0D8x2JXwAWICwNE.png",
-      "company_tags": [
-        "internet",
-        "listed"
-      ],
-      "url": "https://talent.baidu.com/jobs/detail/INTERN/65b11bc0-5d13-46ae-a23c-d8a03b6c17e5",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "咨询/翻译/法律",
-      "subcategory": "咨询/调研",
-      "category_l3": "战略咨询",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [],
-      "graduation_requirement": "本科及以上学历在校生",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "行业研究与市场洞察方法论与工具",
-        "市场规模测算逻辑",
-        "大模型",
-        "PPT",
-        "Excel"
-      ],
-      "posted_at": "2026-12-07T16:00:00",
-      "first_seen_at": "2026-12-08T20:24:59.747513",
-      "last_seen_at": "2026-12-30T20:08:23.193399"
+      "last_seen_at": "2026-12-31T20:38:54.190583"
     },
     {
       "id": 1195421,
@@ -2569,7 +2516,7 @@
       ],
       "posted_at": "2026-12-06T22:29:47",
       "first_seen_at": "2026-12-07T20:18:56.807134",
-      "last_seen_at": "2026-12-30T20:06:23.269687"
+      "last_seen_at": "2026-12-31T20:16:59.986002"
     },
     {
       "id": 1193474,
@@ -2624,7 +2571,7 @@
       ],
       "posted_at": "2026-12-04T13:11:35",
       "first_seen_at": "2026-12-04T21:34:46.435709",
-      "last_seen_at": "2026-12-30T22:22:50.332626"
+      "last_seen_at": "2026-12-31T22:47:11.720167"
     },
     {
       "id": 1193216,
@@ -2681,7 +2628,7 @@
       ],
       "posted_at": "2026-12-04T02:29:57",
       "first_seen_at": "2026-12-04T21:02:04.487041",
-      "last_seen_at": "2026-12-30T20:03:50.226932"
+      "last_seen_at": "2026-12-31T21:14:19.827998"
     },
     {
       "id": 1210987,
@@ -2809,63 +2756,7 @@
       ],
       "posted_at": "2026-12-03T01:34:34",
       "first_seen_at": "2026-12-03T19:51:54.169851",
-      "last_seen_at": "2026-12-30T22:32:44.595262"
-    },
-    {
-      "id": 1186627,
-      "title": "韩语翻译审校",
-      "company": "掌阅科技",
-      "brand": "掌阅科技",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/RLD2ZJW4ETaG8kf1X6m5u.png",
-      "company_tags": [
-        "unicorn",
-        "listed"
-      ],
-      "url": "https://q7w8vltyes.jobs.feishu.cn/zhangyue/position/7714987967408621865/detail",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "咨询/翻译/法律",
-      "subcategory": "翻译",
-      "category_l3": "韩语/朝鲜语翻译",
-      "education_min": null,
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "韩语能力",
-        "TOPIK 6级或专业八级",
-        "听、读、写能力",
-        "中文表达",
-        "韩国文化、流行语及网络用语"
-      ],
-      "posted_at": "2026-12-03T00:17:55.598000",
-      "first_seen_at": "2026-12-03T16:55:50.735236",
-      "last_seen_at": "2026-12-30T19:43:05.017888"
+      "last_seen_at": "2026-12-31T22:57:34.080396"
     },
     {
       "id": 1186628,
@@ -2922,7 +2813,7 @@
       ],
       "posted_at": "2026-12-03T00:12:43.696000",
       "first_seen_at": "2026-12-03T16:55:50.735236",
-      "last_seen_at": "2026-12-30T19:43:05.017888"
+      "last_seen_at": "2026-12-31T19:41:03.634746"
     },
     {
       "id": 1186631,
@@ -2976,224 +2867,7 @@
       ],
       "posted_at": "2026-12-03T00:07:11.382000",
       "first_seen_at": "2026-12-03T16:55:50.735236",
-      "last_seen_at": "2026-12-30T19:43:05.017888"
-    },
-    {
-      "id": 1186633,
-      "title": "法语AI译后编辑",
-      "company": "掌阅科技",
-      "brand": "掌阅科技",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/RLD2ZJW4ETaG8kf1X6m5u.png",
-      "company_tags": [
-        "unicorn",
-        "listed"
-      ],
-      "url": "https://q7w8vltyes.jobs.feishu.cn/zhangyue/position/7714982962995579179/detail",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "咨询/翻译/法律",
-      "subcategory": "翻译",
-      "category_l3": "法语翻译",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "法语"
-      ],
-      "graduation_requirement": "法语相关专业本科及以上学历，面向2027届毕业生，具备扎实的法语语言功底，持有法语专业八级、DALF C1/C2 等语言证书。\n面向2027届毕业生，实习期间表现优秀的同学可转正。",
-      "major_requirement": "法语相关专业本科及以上学历",
-      "major_status": "required",
-      "overseas_students": true,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "法语语言功底",
-        "法语专业八级",
-        "DALF C1/C2"
-      ],
-      "posted_at": "2026-12-02T23:58:14.245000",
-      "first_seen_at": "2026-12-03T16:55:50.735236",
-      "last_seen_at": "2026-12-30T19:43:05.017888"
-    },
-    {
-      "id": 1189296,
-      "title": "CD Salesforce - Intern",
-      "company": "普华永道",
-      "brand": "普华永道",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/diSPA12eb1T1u1lbd2BIqWk.jpg",
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://app.mokahr.com/social-recruitment/pwc/140014#/job/6a58bfc6-d9af-402d-803e-7e2d088e992e",
-      "status": "open",
-      "cities": [
-        "成都"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "四川",
-          "city": "成都"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "咨询/翻译/法律",
-      "subcategory": "咨询/调研",
-      "category_l3": null,
-      "education_min": null,
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "专业服务"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "actively listen",
-        "ask questions to check understanding",
-        "clearly express ideas",
-        "analyse facts and discern patterns",
-        "commercial awareness",
-        "professional and technical standards"
-      ],
-      "posted_at": "2026-12-02T09:21:43",
-      "first_seen_at": "2026-12-03T18:08:43.983403",
-      "last_seen_at": "2026-12-30T20:03:50.226932"
-    },
-    {
-      "id": 1187431,
-      "title": "【Intern】韩语/日语实习生（研发方向）",
-      "company": "均胜电子",
-      "brand": "均胜电子",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2Tr2YV4sISCrTxGcs48eF8D.png",
-      "company_tags": [
-        "unicorn",
-        "listed"
-      ],
-      "url": "https://app.mokahr.com/campus-recruitment/joyson/94311#/job/cfc7cc26-5dd8-40a3-8e7f-b05dfb313878",
-      "status": "open",
-      "cities": [],
-      "locations": [],
-      "recruit_type": "intern",
-      "category": "咨询/翻译/法律",
-      "subcategory": "翻译",
-      "category_l3": "韩语/朝鲜语翻译",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [
-        "外国语言文学类",
-        "日语",
-        "翻译"
-      ],
-      "graduation_requirement": "本科及以上学历在读，翻译、日语、韩语、外国语言文学等相关专业优先。",
-      "major_requirement": "翻译、日语、韩语、外国语言文学等相关专业优先",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "韩语和日语听、说、读、写能力",
-        "语言表达和沟通协调能力"
-      ],
-      "posted_at": "2026-12-02T08:13:14",
-      "first_seen_at": "2026-12-03T17:35:27.370293",
-      "last_seen_at": "2026-12-30T19:52:49.051260"
-    },
-    {
-      "id": 1189565,
-      "title": "日常实习-商业分析实习生-网约车【MJ020949】",
-      "company": "滴滴",
-      "brand": "滴滴",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4wZ2dD3xstX22vT4WA1M8bux.png",
-      "company_tags": [
-        "internet",
-        "unicorn",
-        "listed"
-      ],
-      "url": "https://app.mokahr.com/social-recruitment/didiglobal/6222#/job/f8f8ad6a-0599-42b6-a60a-1ceb248910d2",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "咨询/翻译/法律",
-      "subcategory": "咨询/调研",
-      "category_l3": "市场调研",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [],
-      "graduation_requirement": "985/211或海外名校教育背景，大三/大四或研究生在读",
-      "major_requirement": "专业背景以经济/商科/工科优先",
-      "major_status": "unknown",
-      "overseas_students": true,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "商业分析方法",
-        "AI工具"
-      ],
-      "posted_at": "2026-12-02T02:31:25",
-      "first_seen_at": "2026-12-03T18:15:58.957010",
-      "last_seen_at": "2026-12-30T20:50:23.025960"
+      "last_seen_at": "2026-12-31T19:41:03.634746"
     }
   ]
 }
